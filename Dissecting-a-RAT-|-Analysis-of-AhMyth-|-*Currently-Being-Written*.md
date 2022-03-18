@@ -1,3 +1,5 @@
+Not my work, this was copied from a website.
+
 # RAT Details and Execution Setup
 The goal of each of our RAT experiments is to use the RAT ourselves and to execute every possible action while capturing all traffic and storing all the logs. These RAT captures are functional and were used in real attacks.
 
