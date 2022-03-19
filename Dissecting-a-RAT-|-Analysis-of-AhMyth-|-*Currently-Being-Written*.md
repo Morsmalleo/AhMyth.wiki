@@ -1,5 +1,3 @@
-Not my work, this was copied from a website.
-
 # RAT Details and Execution Setup
 The goal of each of our RAT experiments is to use the RAT ourselves and to execute every possible action while capturing all traffic and storing all the logs. These RAT captures are functional and were used in real attacks.
 
@@ -239,6 +237,122 @@ PICTURE HERE
 
     Figure 15.  The ‘pong’ packet sent by the C&C with data ‘3’.
 
+PICTURE HERE
+
+    Figure 16. The exchange of ‘ping’ and ‘pong’ packets between the phone and the C&C with the setup interval of 25 seconds. 
+
+This process of establishing the connection between the phone and the C&C and switching protocols from HTTP to WebSocket was happening every time that the phone got disconnected from the C&C.
+
+# EXAMPLE C&C COMMANDS
+All the commands sent from the C&C were in plain text using the JSON-encoded format. The phone responded to the C&C command with plain text but masked by the WebSocket protocol.  Figure 17 shows an example of the C&C command ‘Camera List’ that aims to return the list of cameras in the phone.  
+
+    42["order",.{"order":"x0000ca","extra":"camList"}]
+
+Figure 17. The C&C command ‘Camera List’ that aims to retrieve the list of cameras in the phone.
+
+The structure of this packet can be explained as:
+
+    Data Meaning
+
+    4
+    Engine.IO "message" packet type
+
+    2           						                                    
+    Socket.IO "EVENT" packet type
+
+    ["order",{"order":"x0000ca","extra":"camList"}]	C&C JSON-encoded command
+
+The value of the key ‘order’ defines the command manager that will deal with the command given in the key ’extra’. In the case of the packet in Figure 17, the `order`:`x0000ca` stands for the Camera Manager, and the `extra`:`camList` means the `Camera List` command to perform in the Camera Manager. 
+
+The phone answers to the C&C command `CameraList` with the cameras available in the phone. The data sent from the phone is in plain text but masked by the WebSocket protocol (Figure 19). The data can be easily unmasked, because the packet contains a WebSocket masking-key that was used to mask the data. Wireshark representation of WebSocket packet is key provided in Figure 20. The Masking-Key is `e2e7b2dc`. According to RFC, the formula to mask and unmask the WebSocket data goes as follows:
+
+      j = i MOD 4
+      transformed-octet-i = original-octet-i XOR masking-key-octet-j
+Figure 18. RFC formula to mask and unmask the data of the packet sent using WebSocket protocol.
+
+     EÁº@@*
+
+     u Sæºª@m¨kgÛZjÔ¿
+
+     Ã½öTÖ¸ 7ÍÀ5¦f÷~´CÙhÚIËq´ÌwãE'úIËq´ã~´NÙhó'ÔAÛn´lò5ëÃ'øAÕ`´CäOÖq´lò4ë}ÅX
+
+Figure 19. The packet sent from the phone to the C&C as response to the `list camera` command. The data inside the packet is masked using the WebSocket protocol. 
+
+Wireshark performs the unmasking of WebSocket data automatically and puts the data in the key `Line-based text data`. The unmasked data is shown in Figure 21.
+
+PICTURE HERE
+    
+    Figure 20. Wireshark representation of a phone response on the `C&amp;C` command `Camera List` that aims to retrieve the list of cameras in the phone.
+
+    42["x0000ca",{"camList":true,"list":[{"name":"Back","id":0},{"name":"Front","id":1}]}]
+
+Figure 21. Unmasked data of the phone reply on the C&C command `Camera Manager`.
+
+The structure of the unmasked packet data in Figure 21 is similar to the packet structure in Figure 17:
+
+    Data Meaning
+
+    4           					 	                                    
+    Engine.IO "message" packet type
+
+    2           						                                    
+    Socket.IO "EVENT" packet type
+
+    ["order",.{"order":"x0000ca","extra":"camList"}]	C&C JSON-encoded command
+
+Overall, the C&C can control the following managers of the victim’s device:
+
+    Name Meaning
+
+    x0000ca = Camera Manager
+
+    x0000cl = Call Manager
+
+    x0000cn = Contacts Manager
+
+    x0000fm = Files Manager
+
+    x0000lm = Location Manager
+
+    x0000mc = Microphone Manager
+
+    x0000sm = SMS Manager
+
+It means that the C&C has a control over camera, calls, contacts, files, location, microphone and SMS.
+
+# LONG CONNECTION
+Compared to other RATs, AhMyth was acting very unstable. It kept disconnecting and connecting very often. This ended up generating a lot of connections between the phone and the C&C that are short (compared with other RATs that usually have one long connection). Using the Wireshark tool to analyse the traffic (menu “Conversations”, then “Statistics”, then “TCP”), as shown in Figure 22, we can see several connections to the C&C IP address 147.32.83.230 over port 8000/TCP. The longest connection established between the C&C and the phone is 1808.6655 seconds long (approximately 30 minutes).
+
+PICTURE HERE
+    
+    Figure 22. All the connections between the infected phone and the C&C. The longest connection has a duration of 1808.6655 seconds, which is approximately 30 minutes.
+
+However, it is important to notice that in this same capture the phone is doing several even longer normal connections with durations up to 3761.7117 seconds (approximately 62 minutes). This specific long connection was done from the phone during a normal operation to the IP address 157.240.30.34, which belongs to Facebook services.
+
 PICTURE HERE 
+
+    Figure 23. Top connections done by the phone sorted by the duration. The connection to Facebook IP address 157.240.30.34 is the longest.
+
+# Conclusion 
+In this blog we have analyzed the network traffic from a phone infected with AhMyth RAT. We were able to decode its connection and found the distinctive features of WebSocket protocol and a  heartbeat. The AhMyth RAT seems to be complex in its communication protocol but it doesn’t seem to be sophisticated in its work.
+
+To summarise, the details found in the network traffic of this RAT are:
+
+The phone connects directly to the IP address and ports specified in APK (default port and custom port).
+
+The protocol used for the connection is switched from the HTTP toWebSocket.
+
+There are several simultaneous connections established between the phone and the C&C over port 8000/TCP.
+
+There is a heartbeat between the controller and the phone over port 8000/TCP. ‘Ping’ and ‘pong’ packets are sent every 25 seconds, according to the parameters setup in the beginning of the connection.
+
+Packets sent from the C&C are in the plain text and JSON-encoded. 
+
+Packets sent from the phone are in the plain text, JSON-encoded but masked by the WebSocket protocol. This effectively hides their content from human eyes unless decoded. 
+
+The duration of the connection between the phone and the C&C is supposed to be long, but due to the RAT code being unstable, the connection breaks often, generating multiple short connections.
+
+# Special Thanks
+Big thank you to the author(s) of all this information over at [stratosphereips](https://www.stratosphereips.org/blog/2021/5/6/dissecting-a-rat-analysis-of-the-ahmyth)
 
     
