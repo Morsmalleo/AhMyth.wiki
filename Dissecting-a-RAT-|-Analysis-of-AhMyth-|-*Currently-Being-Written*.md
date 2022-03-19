@@ -179,8 +179,7 @@ After the C&C agrees to switch the protocol to WebSocket, the following exchange
     2: Socket.IO 
     "EVENT" packet type, 
 
-                      [“hello”]: 
-    content
+    [“hello”]: content
 
     > 42["world"]			             
     => 4: Engine.IO "message" packet type,
