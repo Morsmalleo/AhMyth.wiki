@@ -105,7 +105,8 @@ Packet type ID 0 in front of the JSON-encoded handshake data defines the ‘open
 After the ‘open’ packet was sent, the phone simultaneously established another connection with the C&C. It is important to notice that the phone started and established the second connection, even though the first connection is not finished yet.  Figure 7 shows the first connection from the phone to the C&C `10.8.0.117 port 47782/TCP > 147.32.83.230 port 8000/TCP (packet number 43577)`, and the second established connection `10.8.0.117 port 47786/TCP > 147.32.83.230 port 8000/TCP (packet number 43628)`.
 
 ![image](https://user-images.githubusercontent.com/64344168/159119379-7955a2d0-8a7a-45c5-bf5d-e82ce87539cd.png
-)###### Figure 7. Establishment of the second connection from the phone to the C&C after receiving the ‘open’ packet with the handshake data for the WebSocket protocol.
+)
+###### Figure 7. Establishment of the second connection from the phone to the C&C after receiving the ‘open’ packet with the handshake data for the WebSocket protocol.
 
 After the second connection between the phone and the C&C was established, the phone uses it to send an HTTP request with the GET method (Figure 8).
 
