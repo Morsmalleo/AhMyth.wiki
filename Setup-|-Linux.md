@@ -16,7 +16,7 @@
     $ pip3 install -r requirements.txt
     $ npm start
 #
-### From Source (Automatic) | Kali/Parrot
+### From Source | Automatically (Kali/Parrot)
 ### • Root
     $ git clone https://github.com/Morsmalleo/AhMyth
     $ cd AhMyth/AhMyth-Server/
