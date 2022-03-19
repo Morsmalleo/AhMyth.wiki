@@ -1,5 +1,5 @@
 # SETUP GUIDE | LINUX
-### From Source
+### From Source | Manually
 ### • Root
     $ git clone https://github.com/Morsmalleo/AhMyth
     $ npm install -g electron@9.4.4
