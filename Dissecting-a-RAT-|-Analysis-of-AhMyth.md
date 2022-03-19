@@ -341,5 +341,3 @@ The duration of the connection between the phone and the C&C is supposed to be l
 
 # Special Thanks
 Big thank you to the author(s) of all this information over at [stratosphereips](https://www.stratosphereips.org/blog/2021/5/6/dissecting-a-rat-analysis-of-the-ahmyth)
-
-    
