@@ -32,12 +32,6 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 
   <img width="600" src=https://user-images.githubusercontent.com/64344168/135562852-2c00f96f-67f2-49f4-8844-7a48512f70b4.png>
 
-###### Picture of AhMyth's Server GUI.
-
 </p>
 
 ![download](https://user-images.githubusercontent.com/64344168/135561374-1cb99670-284d-4e77-92fb-0915a338181f.png)
-###### Picture of AhMyth's Victims Lab.
-
-
-
