@@ -24,8 +24,8 @@
     $ npx electron ./app --no-sandbox start
 
 Alternatively edit the `ahmyth` script at `/use/local/sbin/`
-and replace `npm start` with `npx electron ./app --no-sandbox start`
-the type `ahmyth` anywhere in the terminal to launch AhMyth at will as root.
+and replace `npm start` with `npx electron ./app --no-sandbox start`,
+then type `ahmyth` anywhere in the terminal to launch AhMyth at will as root.
 
 ### • User
     $ git clone https://github.com/Morsmalleo/AhMyth
