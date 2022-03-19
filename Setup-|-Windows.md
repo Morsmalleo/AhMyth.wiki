@@ -1,2 +1,2 @@
 # SETUP GUIDE | WINDOWS 
-• Windows Setup Instructions Coming soon
+Windows Setup Instructions Coming soon!
