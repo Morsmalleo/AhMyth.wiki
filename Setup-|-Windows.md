@@ -1,2 +1,2 @@
-# Setup for Windows Machines
+# SETUP GUIDE | WINDOWS 
 • Windows Setup Instructions Coming soon
