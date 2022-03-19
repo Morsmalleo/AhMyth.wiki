@@ -16,9 +16,8 @@ The details about the network traffic capture are:
 Initial Communication and Infection
 Once the APK was installed in the phone, it directly tries to establish a TCP connection with the command and control (C&C) server. To connect, the phone uses the IP address and the port of the controller specified in the APK. In our case, the IP address of the controller is 147.32.83.230 and the port is 8000/TCP. The controller IP 147.32.83.230 is the IP address of the Windows 7 virtual machine in our lab computer, meaning that the IP address is not connected to any indicator of compromise (IoC).
 
-PICTURE HERE
-
-    Figure 1. The establishment of the first connection over TCP between the controller and the infected phone with AhMyth RAT.
+![image](https://user-images.githubusercontent.com/64344168/159119188-0f3cb041-1417-4b56-8e11-88a2dced37df.png)
+###### Figure 1. The establishment of the first connection over TCP between the controller and the infected phone with AhMyth RAT.
 
 First packet sent from the phone with a SYN flag was retransmitted 3 times. Afterwards, the connection over TCP was established successfully.
 
@@ -61,17 +60,15 @@ By using this request we can tell that both the infected phone and the controlle
 
 Therefore, the first HTTP request parameter `transport` is polling. Also, it sends the parameter `EIO=3` that defines the version of Engine.IO. Engine.IO is the implementation of transport-based cross-browser/cross-device bi-directional communication layer for Socket.IO. Other parameters, i.e. `model = unknown`, `id=3ad69a3e675271f`, `release=8.0.0| and `manf=unknown`, are the parameters of the phone. The C&C retrieves the phone parameters, stores them (Figure 3, Figure 4), and displays them in the C&C interface (Figure 5).
 
-PICTURE HERE
+![image](https://user-images.githubusercontent.com/64344168/159119251-adfd78ad-f2bc-4b9b-9638-8d3ee4634512.png)
+###### Figure 3.  The function IO.sockets.on that receives the HTTP request from the phone. The C&C parses phone parameters to the function addVictim.
 
-    Figure 3.  The function IO.sockets.on that receives the HTTP request from the phone. The C&C parses phone parameters to the function addVictim.
+![image](https://user-images.githubusercontent.com/64344168/159119273-27d01e54-992b-4aed-a714-e9cf1ca605ec.png)
+![image](https://user-images.githubusercontent.com/64344168/159119279-7a058d73-5baf-4a62-99fd-b543002e4af6.png)
+###### Figure 4. Function addVictim of the C&C that receives the parameters of the phone and stores them in the dictionary victimList.
 
-PICTURE HERE
-
-    Figure 4. Function addVictim of the C&C that receives the parameters of the phone and stores them in the dictionary victimList.
-
-PICTURE HERE
-
-    Figure 5. The C&C interface main window of AhMyth. It shows the connected infected victim with the parameters sent in the first HTTP request.
+![image](https://user-images.githubusercontent.com/64344168/159119356-e4c1f6dc-7135-451d-a8f9-558d0227ae12.png)
+###### Figure 5. The C&C interface main window of AhMyth. It shows the connected infected victim with the parameters sent in the first HTTP request.
 
 The C&C responds to the HTTP request of the phone by sending a `HTTP 200 OK` success status response. Figure 6 shows the HTTP 200 OK packet content: HTTP header and the packet data.
 
@@ -107,9 +104,8 @@ Packet type ID 0 in front of the JSON-encoded handshake data defines the ‘open
 
 After the ‘open’ packet was sent, the phone simultaneously established another connection with the C&C. It is important to notice that the phone started and established the second connection, even though the first connection is not finished yet.  Figure 7 shows the first connection from the phone to the C&C `10.8.0.117 port 47782/TCP > 147.32.83.230 port 8000/TCP (packet number 43577)`, and the second established connection `10.8.0.117 port 47786/TCP > 147.32.83.230 port 8000/TCP (packet number 43628)`.
 
-PICTURE HERE
-
-    Figure 7. Establishment of the second connection from the phone to the C&C after receiving the ‘open’ packet with the handshake data for the WebSocket protocol.
+![image](https://user-images.githubusercontent.com/64344168/159119379-7955a2d0-8a7a-45c5-bf5d-e82ce87539cd.png
+)###### Figure 7. Establishment of the second connection from the phone to the C&C after receiving the ‘open’ packet with the handshake data for the WebSocket protocol.
 
 After the second connection between the phone and the C&C was established, the phone uses it to send an HTTP request with the GET method (Figure 8).
 
@@ -216,29 +212,23 @@ The C&C sends a ‘pong’ packet with data ‘3’ (Figure 15).
 
 The C&C and the phone continue exchanging ‘ping’ and ‘pong’ packets while waiting for the C&C command (Figure 16). The ‘ping’ and ‘pong’ are sent every 25 seconds, as it was setup in the handshake data in Figure.
 
-PICTURE HERE
+![image](https://user-images.githubusercontent.com/64344168/159119401-b673d3ca-5766-43b1-96e9-a3dc9f94123e.png)
+###### Figure 11. The probe request sent by the infected phone with unmasked data ‘2probe’.
 
-    Figure 11. The probe request sent by the infected phone with unmasked data ‘2probe’.
+![image](https://user-images.githubusercontent.com/64344168/159119410-45602070-4262-40ab-950f-6fda4fbdbc6c.png)    
+###### Figure 12.  The probe request sent by the C&C with data ‘3probe’.
 
-PICTURE HERE 
-    
-    Figure 12.  The probe request sent by the C&C with data ‘3probe’.
+![image](https://user-images.githubusercontent.com/64344168/159119418-5c0f92fb-7ef5-4055-b839-485547cbb27a.png)
+###### Figure 13.  The ‘upgrade’ packet sent by the infected phone with unmasked data ‘5’.
 
-PICTURE HERE 
+![image](https://user-images.githubusercontent.com/64344168/159119437-6823b2cd-3c74-4c68-8e14-52aa9437bf3f.png)
+###### Figure 14.  The ‘ping’ packet sent by the infected phone with unmasked data ‘2’. 
 
-    Figure 13.  The ‘upgrade’ packet sent by the infected phone with unmasked data ‘5’.
+![image](https://user-images.githubusercontent.com/64344168/159119442-cf069277-793b-4e61-956d-79d5af33e013.png)
+###### Figure 15.  The ‘pong’ packet sent by the C&C with data ‘3’.
 
-PICTURE HERE 
-
-    Figure 14.  The ‘ping’ packet sent by the infected phone with unmasked data ‘2’. 
-
-PICTURE HERE
-
-    Figure 15.  The ‘pong’ packet sent by the C&C with data ‘3’.
-
-PICTURE HERE
-
-    Figure 16. The exchange of ‘ping’ and ‘pong’ packets between the phone and the C&C with the setup interval of 25 seconds. 
+![image](https://user-images.githubusercontent.com/64344168/159119451-1e90de12-c1bd-4eae-9554-0b4c2531eed7.png)
+###### Figure 16. The exchange of ‘ping’ and ‘pong’ packets between the phone and the C&C with the setup interval of 25 seconds. 
 
 This process of establishing the connection between the phone and the C&C and switching protocols from HTTP to WebSocket was happening every time that the phone got disconnected from the C&C.
 
@@ -279,9 +269,8 @@ Figure 19. The packet sent from the phone to the C&C as response to the `list ca
 
 Wireshark performs the unmasking of WebSocket data automatically and puts the data in the key `Line-based text data`. The unmasked data is shown in Figure 21.
 
-PICTURE HERE
-    
-    Figure 20. Wireshark representation of a phone response on the `C&amp;C` command `Camera List` that aims to retrieve the list of cameras in the phone.
+![image](https://user-images.githubusercontent.com/64344168/159119496-ff79a701-447a-40b4-9e82-031a6c661cc7.png)    
+###### Figure 20. Wireshark representation of a phone response on the `C&amp;C` command `Camera List` that aims to retrieve the list of cameras in the phone.
 
     42["x0000ca",{"camList":true,"list":[{"name":"Back","id":0},{"name":"Front","id":1}]}]
 
@@ -322,15 +311,13 @@ It means that the C&C has a control over camera, calls, contacts, files, locatio
 # LONG CONNECTION
 Compared to other RATs, AhMyth was acting very unstable. It kept disconnecting and connecting very often. This ended up generating a lot of connections between the phone and the C&C that are short (compared with other RATs that usually have one long connection). Using the Wireshark tool to analyse the traffic (menu “Conversations”, then “Statistics”, then “TCP”), as shown in Figure 22, we can see several connections to the C&C IP address 147.32.83.230 over port 8000/TCP. The longest connection established between the C&C and the phone is 1808.6655 seconds long (approximately 30 minutes).
 
-PICTURE HERE
-    
-    Figure 22. All the connections between the infected phone and the C&C. The longest connection has a duration of 1808.6655 seconds, which is approximately 30 minutes.
+![image](https://user-images.githubusercontent.com/64344168/159119510-068ae631-e6f6-47ee-ac66-973548335561.png)
+###### Figure 22. All the connections between the infected phone and the C&C. The longest connection has a duration of 1808.6655 seconds, which is approximately 30 minutes.
 
 However, it is important to notice that in this same capture the phone is doing several even longer normal connections with durations up to 3761.7117 seconds (approximately 62 minutes). This specific long connection was done from the phone during a normal operation to the IP address 157.240.30.34, which belongs to Facebook services.
 
-PICTURE HERE 
-
-    Figure 23. Top connections done by the phone sorted by the duration. The connection to Facebook IP address 157.240.30.34 is the longest.
+![image](https://user-images.githubusercontent.com/64344168/159119519-9153c595-d07b-440a-991a-16c9c2247131.png)
+###### Figure 23. Top connections done by the phone sorted by the duration. The connection to Facebook IP address 157.240.30.34 is the longest.
 
 # Conclusion 
 In this blog we have analyzed the network traffic from a phone infected with AhMyth RAT. We were able to decode its connection and found the distinctive features of WebSocket protocol and a  heartbeat. The AhMyth RAT seems to be complex in its communication protocol but it doesn’t seem to be sophisticated in its work.
