@@ -1,6 +1,4 @@
-# SETUP GUIDE
-## Setup for Linux Machines
-#
+# SETUP GUIDE | LINUX
 ### From Source
 ### • Root
     $ git clone https://github.com/Morsmalleo/AhMyth
