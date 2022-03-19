@@ -1,5 +1,5 @@
 # SETUP GUIDE | LINUX
-### From Source | Manually
+### From Source | Manual
 ### • Root
     $ git clone https://github.com/Morsmalleo/AhMyth
     $ npm install -g electron@9.4.4
@@ -16,7 +16,7 @@
     $ pip3 install -r requirements.txt
     $ npm start
 #
-### From Source | Automatically (Kali/Parrot)
+### From Source | Automatic (Kali/Parrot)
 ### • Root
     $ git clone https://github.com/Morsmalleo/AhMyth
     $ cd AhMyth/AhMyth-Server/
