@@ -1,5 +1,3 @@
-# AhMyth Android RAT
-
 AhMyth is a powerful open-source remote administration tool that can be used to access informational data from an android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases it can be used to hack the victim’s microphone and launch recordings, get camera snapshots and also read personal messages on the attacked device.
 
 ![image](https://user-images.githubusercontent.com/64344168/159119688-419fea11-23f8-4553-857d-8eb2c9dcae63.png)
