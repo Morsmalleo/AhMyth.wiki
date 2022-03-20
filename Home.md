@@ -1,7 +1,8 @@
 # AhMyth Android RAT
-![image](https://user-images.githubusercontent.com/64344168/159119688-419fea11-23f8-4553-857d-8eb2c9dcae63.png)
-#
+
 AhMyth is a powerful open-source remote administration tool that can be used to access informational data from an android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases it can be used to hack the victim’s microphone and launch recordings, get camera snapshots and also read personal messages on the attacked device.
+
+![image](https://user-images.githubusercontent.com/64344168/159119688-419fea11-23f8-4553-857d-8eb2c9dcae63.png)
 
 This tool is designed with a GUI interface which makes AhMyth one of the easiest RATs to use. With this tool, you can easily log in and gain direct control to an android device.
 
@@ -14,13 +15,13 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 
 ###### When deployed on a target device this tool can be used to access personal information such as the victim’s passwords and call logs. The attacker can also gain access to the victim’s browser cookies and know the web pages that have been visited using the device. Apart from allowing an attacker to view the victim’s personal messages, AhMyth can also enable messages to be sent from the victim’s Android device to another phone without the consent of the victim.
 #
-# AhMyth Server Features:
+# Server Features:
 - Multi-port Listener
 - APK Payload builder W/ payload binding capabilities 
 & Custom APK Permissions Selection
 - Payload URL Masker
 
-# AhMyth Lab Features:
+# Lab Features:
 - File Manager – allows the attacker to view contents in the target device's storage.
 - Access to Call Logs.
 - SMS access – allows the attacker to read and send messages from the target device.
