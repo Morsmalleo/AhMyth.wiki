@@ -27,7 +27,7 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 - Remote access to Mic and Camera.
 - Access to Call Logs.
 - SMS access - allows the attacker to read and send messages from the target device.
-- Device GPS Location - enables the attacker to know the geographical location of the victim.
+- Device GPS Location – enables the attacker to know the geographical location of the victim.
 
 # Supported Platforms:
 - Windows (Unstable)
