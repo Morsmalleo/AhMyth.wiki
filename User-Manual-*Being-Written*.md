@@ -19,7 +19,7 @@ It's simple, click the little drop down menu to select either the Front or Back 
 
 If you want to save the photo afterwards, just click the red *Save* button, and the downloads will be located in the `AhMyth/Downloads` directory.
 
-Do take note that the payload APK must be in use (open and running) for the Cera to work properly, this is not  a bug, it's due to One-time Permissions in Android version 9 and up.
+Do take note that the payload APK must be in use (open and running) for the Camera to work properly, this is not  a bug, it's due to One-time Permissions in Android version 9 and up.
 #
 ### 📂 Files Browser
 The file browser is also very simple to use, just click the *File Browser*  tab next to the *Camera* Tab in the Victims Lab, and start browsing, if you find a file you want to save then double click it, and click the red *Save* button.
