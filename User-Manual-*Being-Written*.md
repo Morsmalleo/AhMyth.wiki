@@ -1,9 +1,15 @@
 # APK Builder
 ### 🐞 Standalone Payload
+This process is very easy, to build a standalone AhMyth payload all you need to do is the following;
 
-### 🪲 Bind Payload
+- Click the *"APK Builder Tab"*
+- Type your IP into the *Server IP* box 
+- Type the preferred port number into the *Server* Box choose any port number between `1024` & `65535`
 #
+### 🪲 Bind Payload
 
+
+#
 # 🎭 Payload URL Masker
 
 #
