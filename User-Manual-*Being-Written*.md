@@ -3,8 +3,9 @@
 This process is very easy, to build a standalone AhMyth payload all you need to do is the following;
 
 - Click the *"APK Builder Tab"*
-- Type your IP into the *Server IP* box 
-- Type the preferred port number into the *Server* Box choose any port number between `1024` & `65535`
+- Type your IP address into the *Server IP* box 
+- Type your Port number into the *Server Port* Box, choose any port number between *1024* & *65535*
+- Click the Red *Build* Button
 #
 ### 🪲 Bind Payload
 
