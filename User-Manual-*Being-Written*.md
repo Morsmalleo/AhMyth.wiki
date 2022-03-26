@@ -1,13 +1,13 @@
 # APK Builder
-### Standalone Payload
+### 🐞 Standalone Payload
 
-### Bind Payload
+### 🪲 Bind Payload
 #
 
-# Payload URL Masker
+# 🎭 Payload URL Masker
 
 #
-# Listening
+# 👂 Listening
 
 
 #
