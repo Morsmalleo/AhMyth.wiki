@@ -131,3 +131,8 @@ The SMS manager has 2 features;
 3. Click the Red "*Save*" button to save the message being viewed if you wish.
 #
 ### 📞 Contacts Manager
+The Contacts Manager is very simple, to use the contacts manager just do the following; 
+
+1. Click the "*Contacts*" Tab in the Victims Lab
+
+2. Click the Red "*Save*" Button to save any number you see.
