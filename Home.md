@@ -1,20 +1,13 @@
-# AhMyth: Android Remote Administration Tool
-
-![image](https://user-images.githubusercontent.com/64344168/159160573-bbb85c3e-32f2-4534-bc63-90456750adc1.png)
-
 AhMyth is a powerful open-source remote administration tool that can be used to access informational data from an android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases it can be used to hack the victim’s microphone and launch recordings, get camera snapshots and also read personal messages on the attacked device.
 
-<p align="center">
-  
-  <img width="350" src="https://user-images.githubusercontent.com/64344168/135561002-a0f148ce-c841-4bf5-9cdb-a205297dd312.jpg">
-
-</p>
-
-This tool is designed with a GUI interface and this makes one of the easiest RATs to use. With this tool, you can easily log in and gain direct control to an android device as an administrator.
+AhMyth an electron powered NodeJS application designed with a GUI interface which makes use of HTML and CSS to render it's Tabs, making AhMyth one of the easiest RATs to use. 
 
 ###### Disclaimer: AhMyth is designed solely for educational purposes.
 
 # AhMyth: Android Remote Administration Tool
+
+![image](https://user-images.githubusercontent.com/64344168/159160573-bbb85c3e-32f2-4534-bc63-90456750adc1.png)
+
 As a remote administration tool, AhMyth has two parts which enable it to effectively perform its functions. It has a server-side which acts like a desktop application that is built on an electron framework. The server side is used by the attacker as the control panel through which connections are made to the AhMyth software that is installed on the victim’s Android device. The client-side of AhMyth works as the android application and can be used as a backdoor.
 
 # How it works?
@@ -33,3 +26,9 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 - Windows (Unstable)
 - Linux
 - OS X
+#
+<p align="center">
+  
+  <img width="350" src="https://user-images.githubusercontent.com/64344168/135561002-a0f148ce-c841-4bf5-9cdb-a205297dd312.jpg">
+
+</p>
