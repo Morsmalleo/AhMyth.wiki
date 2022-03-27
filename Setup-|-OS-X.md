@@ -2,6 +2,7 @@
 ## Prerequisites
 
 - HomeBrew
+- Git for Mac
 - npm & NodeJS
 - Java11
 - Zipalign
