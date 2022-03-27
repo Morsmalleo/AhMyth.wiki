@@ -36,7 +36,7 @@ This process is also quite easy, it requires a few extra steps compared to build
 
 If you face problems while binding then consult the [TROUBLESHOOT](https://GitHub.com/Morsmalleo/AhMyth/blob/master/TROUBLESHOOT.md) file 
 #
-# 🎭 Payload URL Masker
+# Payload URL Masker
 One of the newest features to AhMyth is simple URL masker, dubbed the "*Payload URL Masker*" because it masks download links to the AhMyth payload in order to remotely install the infected APK.
 
 To use this feature just do the following;
@@ -55,7 +55,7 @@ To use this feature just do the following;
 
 7. Wait for the victim to open the link and wait for connection
 #
-# 👂 Listening
+# Listening
 AhMyth is very unique in the sense that it contains a MultiPort Listener (Thanks to AhMyth, Morsmalleo & YagamiLight) which is capable of listening on and receiving multiple connections, from multiple Ports at the same time, all while keeping any of the connections received, alive with one another! 
 
 Using the MultiPort Listener is very simple.
