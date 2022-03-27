@@ -52,7 +52,7 @@ Standalone payloads will connect straight away, both on Boot and on Launch!
 Bound payloads however, will only connect based on the Binding method you chose.
 #
 # Victims Lab
-### 📷 Camera
+### 📷 Camera Manager
 The Camera option in the *Victims Lab*, allows the user to snap photos using the Victim Devices camera without a Preview.
 
 It's simple, to snap photos from the Victim Device, just do the following;
@@ -69,7 +69,7 @@ It's simple, to snap photos from the Victim Device, just do the following;
 
 Do take note that the payload APK must be in use (AKA open and running) for the Camera to work properly, this is not a bug, it's due to One-time Permissions in Android version 9 and up, a way to bypass this will be found for future use!
 #
-### 📂 Files Browser
+### 📂 File Manager
 The file browser is  very simple to use! 
 
 1. Click the *File Browser*  tab next to the *Camera* Tab in the Victims Lab, 
@@ -80,13 +80,21 @@ The file browser is  very simple to use!
 
 Take note this feature is still beta, as it only grants access to `storage/emulated/0/`, this will be updated, so be patient!
 #
-### 🎤 Microphone
+### 🎤 Microphone Manager
+To record from the Victim Device Microphone, just do the following
+
+1. Input the amount of seconds to record in the *"Duration*" box
+
+2 Click the Red *"Record"*  button to start recording and be patient for the audio to return, the audio will return after the amount of time you inputted to record for, is up.
+
+3. Click the Red *"Save"*  button to save the recording if you wish.
 
 #
-### 📍 Geolocation
+### 📍 Geolocation Manager
+The Geolocation Manager will automatically display the current geographical whereabouts of the victim device while also displaying the Longitude and Latitude of the devices whereabouts in the black Log box.
 
 #
-### 📝 SMS Read & Dump
+### 📝 SMS Manager
 
 #
-### 📞 Call Logs
+### 📞 Contacts Manager
