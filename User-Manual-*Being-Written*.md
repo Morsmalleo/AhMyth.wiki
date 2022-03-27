@@ -6,38 +6,54 @@ To build a standalone AhMyth Android payload, all you need to do is the followin
 
 1. Launch AhMyth
 
-2. Click the *"APK Builder"* Tab
+2. Click the "*APK Builder*" Tab
 
 3. Type your IP address into the *Server IP* box 
 
 4. Type your Port number into the *Server Port*  Box
 - Choose any port number between *1024*  &  *65535*
 
-5. Click the Red *"Build"*  Button
+5. Click the Red "*Build*" Button
 
 If you face problems while building then consult the [TROUBLESHOOT](https://GitHub.com/Morsmalleo/AhMyth/blob/master/TROUBLESHOOT.md) file 
 #
 ### 🪲 Bind Payload
 This process is also quite easy, it requires a few extra steps compared to building a Standalone Payload, but this building method allows you to bind an AhMyth payload with an original APK file in attempts to avoid detection from the Human Eye.
 
-1. in the *"APK Builder"*  Tab, click the *"Bind with another APK"*  Check box
+1. in the "*APK Builder*"  Tab, click the "*Bind with another APK*"  Check box
 
-2. Click the black *"Browse APK"*  button and browse for the original APK you want to bind with
+2. Click the black "*Browse APK*"  button and browse for the original APK you want to bind with
 
-3. Type your IP address into the *Server IP*  box
+3. Type your IP address into the "*Server IP*" box
 
-4. Type your Port number into the *Server Port*  Box
+4. Type your Port number into the "*Server Port*" Box
 
 5. Choose a Binding Method, you can choose from two binding methods
 - On Boot = Requires restart in order to establish a connection upon the infected APK being opened (This method is Stable)
 - On Launch = Establishes connection upon the infected APK being opened (this method is Unstable)
 
-6. Click the Green  *"Bind"*  Button
+6. Click the Green  "*Bind*"  Button
 
 If you face problems while binding then consult the [TROUBLESHOOT](https://GitHub.com/Morsmalleo/AhMyth/blob/master/TROUBLESHOOT.md) file 
 #
 # 🎭 Payload URL Masker
+One of the newest features to AhMyth is simple URL masker, dubbed the "*Payload URL Masker*" because it masks download links to the AhMyth payload in order to remotely install the infected APK.
 
+To use this feature just do the following;
+
+1. Build an AhMyth payload, either a standalone one or Bind with an original APK
+
+2. Upload the AhMyth APK to an anonymous file share website such as *Anonfiles*
+
+3. Once uploaded, copy the *Download Link* to the AhMyth APK and paste it into the "*URL Masking*" box
+
+4. Input any random website link such as `https://YouTube.com` into the "*Mask URL*" box
+
+5. Click the black "*Generate Link*" button to generate the Masked Payload URL
+
+6. Copy the generated URL displayed in the black Log box, and send it to your Victim.
+
+7. Wait for the victim to open the link and wait for connection
 #
 # 👂 Listening
 AhMyth is very unique in the sense that it contains a MultiPort Listener (Thanks to AhMyth, Morsmalleo & YagamiLight) which is capable of listening on and receiving multiple connections, from multiple Ports at the same time, all while keeping any of the connections received, alive with one another! 
@@ -63,36 +79,39 @@ It's simple, to snap photos from the Victim Device, just do the following;
 - Front Camera 
 - Back Camera
 
-3. After selecting the Camera to be used, you can go ahead and click the *"Snap"*  Button.
+3. After selecting the Camera to be used, you can go ahead and click the "*Snap*"  Button.
 
-4. Click the Red *"Save"* button at the top of the image holder, to save the the snapped photo. 
+4. Click the Red "*Save*" button at the top of the image holder, to save the the snapped photo. 
 
 Do take note that the payload APK must be in use (AKA open and running) for the Camera to work properly, this is not a bug, it's due to One-time Permissions in Android version 9 and up, a way to bypass this will be found for future use!
 #
 ### 📂 File Manager
 The file browser is  very simple to use! 
 
-1. Click the *File Browser*  tab next to the *Camera* Tab in the Victims Lab, 
+1. Click the "*File Browser*" tab next to the "*Camera*" Tab in the Victims Lab, 
 
 2. Start browsing the Victim Device's storage 
 
-3. If you find a file you want to save then double click it, and click the red *Save* button.
+3. If you find a file you want to save then double click it, and click the red "*Save*" button.
 
 Take note this feature is still beta, as it only grants access to `storage/emulated/0/`, this will be updated, so be patient!
 #
 ### 🎤 Microphone Manager
 To record from the Victim Device Microphone, just do the following
 
-1. Input the amount of seconds to record in the *"Duration*" box
+1. Input the amount of seconds to record in the "*Duration*" box
 
-2 Click the Red *"Record"*  button to start recording and be patient for the audio to return, the audio will return after the amount of time you inputted to record for, is up.
+2 Click the Red "*Record*"  button to start recording and be patient for the audio to return, the audio will return after the amount of time you inputted to record for, is up.
 
-3. Click the Red *"Save"*  button to save the recording if you wish.
+3. Click the Red "*Save*"  button to save the recording if you wish.
 
 #
 ### 📍 Geolocation Manager
 The Geolocation Manager will automatically display the current geographical whereabouts of the victim device while also displaying the Longitude and Latitude of the devices whereabouts in the black Log box.
 
+Take note that the Labs location feature only works when the Victim Device's GPS is turned on.
+
+If the Geolocation Manager fails to find the devices whereabouts, and you know for sure that devices GPS is active, then click the Black "*Refresh Button*", if it still fails then open an Issue Ticket.
 #
 ### 📝 SMS Manager
 
