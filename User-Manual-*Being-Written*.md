@@ -114,11 +114,20 @@ Take note that the Labs location feature only works when the Victim Device's GPS
 If the Geolocation Manager fails to find the devices whereabouts, and you know for sure that devices GPS is active, then click the Black "*Refresh Button*", if it still fails then open an Issue Ticket.
 #
 ### 📝 SMS Manager
-The SMS manager has 3 features, Reading Messages, Saving Messages, and Sending Messages
+The SMS manager has 2 features;
+- Sending Messages
+- Reading Messages
 
-1. Send an SMS by typing inputting the desired message into the Large message box, then input the number the message will be sent to, then click the "*Send*" button
+#### Sending Messages:
+1. Input the desired message to send into the Large message box 
 
-2. Read Messages on the Victim Device by clicking the "*Read Message*" Tab, if you see a certain SMS you want to collect, then click the Red "*Save*" Button 
+2. Input the number the message will be sent to, then click the "*Send*" button
 
+#### Reading Messages:
+1. Click the "*Read*" Tab within the SMS tab in the Victims Lab
+
+2. Click any of the messages you see to read them
+
+3. Click the Red "*Save*" button to save the message being viewed if you wish.
 #
 ### 📞 Contacts Manager
