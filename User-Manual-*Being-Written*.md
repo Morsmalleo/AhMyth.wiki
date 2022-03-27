@@ -119,7 +119,7 @@ The SMS manager has 2 features;
 - Reading Messages
 
 #### Sending Messages:
-1. Input the desired message to send into the Large message box 
+1. Input the message to be sent into the Large message box 
 
 2. Input the number the message will be sent to, then click the "*Send*" button
 
