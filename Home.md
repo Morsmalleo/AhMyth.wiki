@@ -20,9 +20,3 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 - Windows (Unstable)
 - Linux
 - OS X
-#
-<p align="center">
-  
-  <img width="350" src="https://user-images.githubusercontent.com/64344168/135561002-a0f148ce-c841-4bf5-9cdb-a205297dd312.jpg">
-
-</p>
