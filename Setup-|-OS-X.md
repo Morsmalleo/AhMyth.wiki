@@ -1,4 +1,4 @@
-# Setup Guide | OS X
+# SETUP GUIDE | OS X
 ## Prerequisites
 
 - HomeBrew
