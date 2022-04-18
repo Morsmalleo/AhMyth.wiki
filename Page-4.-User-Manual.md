@@ -65,8 +65,9 @@ This process is also quite easy, it requires a few extra steps compared to build
 
 You can choose from two binding methods;
 
-- [X] On Boot - Victim Device must restart in order to establish a connection upon the infected APK being launched (This binding method is Stable)
-- [X] On Launch - Establishes connection upon the infected APK being launched, No restart required in the victim device (this binding method is beta-stable)
+- [X] On Boot - This method requires the victim device to restart in order for the client to establish a connection to the server upon the infected APK being launched (This binding method is Stable)
+
+- [X] On Launch - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method (this binding method is beta-stable)
 
 6. Click the Green  "*Bind*"  Button
 
