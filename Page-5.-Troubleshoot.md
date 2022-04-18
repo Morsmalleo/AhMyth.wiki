@@ -56,13 +56,13 @@ If the problem still persists the run this command to see if it fixes your probl
 
 This isn't a problem with AhMyth, it's a problem with [Apktool](https://GitHub.com/iBotPeaches/Apktool) as well as the APK it's being used on. 
 
-Most of the time this happens when you are trying to decompile an APK that is obfuscated, other times the problem is related to Apktool and the APK it's being used on.
+Most of the time this happens when you are trying to decompile an APK that is obfuscated or protected, other times the problem is related to Apktool.
 
 Make a copy of the following files from the `AhMyth/AhMyth-Server/app/app/Factory/` directory and paste them to your desktop;
 
 - apktool.jar
 
-Now copy the APK that you want to bind with to your desktop and run the following command
+Now copy the APK that you tried to bind with to your desktop and run the following command
 
     $ java -jar apktool.jar d your.apk
 
@@ -105,11 +105,11 @@ If this is the case then you'll need to fix it yourself as this is problem that'
 
 3. Apktool can't build the decompiled APK for some reason
 
-If this is the case then run Apktool-CLI (Apktool-command line) on the decompiled APK using the command
+If AhMyth has managed to reach the Building Phase, then it will have left a decompiled APK folder behind with all of AhMyth's files inside of it ready to go but Apktool won't build it for some reason, to determine why this happens, run Apktool on the decompiled APK left behind by AhMyth by using the command
 
-    java -jar apktool.jar b path/to/decompiled/APK/ -o your.apk
+    java -jar apktool.jar b path/to/bound/decompiled/APK/ -o Ahmyth.apk
 
-This will tell me what's going wrong so post the error code in an issue ticket.
+This will tell me what's going wrong so post the error code that Apktool gives you in an issue ticket.
 #
 
 
