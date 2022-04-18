@@ -3,17 +3,17 @@ Table of contents
 
 <!--ts-->
    * [APK Builder](#APK-builder)
-      * [Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual/#-standalone-payload)
-      * [Bind Payload](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual/#-bind-payload)
+      * [Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
+      * [Bind Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-bind-payload)
    * [Payload URL Masker](#Payload-URL-Masker)
    * [Listening](#Listening)
    * [Victims Lab](#Victims-Lab)
-      * [Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual#-camera-manager)
-      * [File Manager](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual#-file-manager)
-      * [Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual#-microphone-manager)
-      * [Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual#-geolocation-manager)
-      * [SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual#-sms-manager)
-      * [Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/P4.-User-Manual#-contacts-manager)
+      * [Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-camera-manager)
+      * [File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-file-manager)
+      * [Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-microphone-manager)
+      * [Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-geolocation-manager)
+      * [SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-sms-manager)
+      * [Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
       
 <!--te-->
 #
