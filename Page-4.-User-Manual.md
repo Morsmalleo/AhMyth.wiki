@@ -42,7 +42,7 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 5. Click the Red "*Build*" Button
 
-If you face problems while building then consult the [TROUBLESHOOT](https://GitHub.com/Morsmalleo/AhMyth/blob/master/TROUBLESHOOT.md) file.
+If you face problems while building then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
 #
 
 🪲 Bind Payload
@@ -71,7 +71,7 @@ You can choose from two binding methods;
 
 6. Click the Green  "*Bind*"  Button
 
-If you face problems while binding then consult the [TROUBLESHOOT](https://GitHub.com/Morsmalleo/AhMyth/blob/master/TROUBLESHOOT.md) file
+If you face problems while binding then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
 #
 
 Payload URL Masker
