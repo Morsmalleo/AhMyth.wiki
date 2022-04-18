@@ -61,12 +61,12 @@ This process is also quite easy, it requires a few extra steps compared to build
 
 4. Type your Port number into the "*Server Port*" Box. You can choose any port number between *1024*  &  *65535*
 
-5. Choose a Binding Method. 
+5. Select a Binding Method. 
 
-You can choose from two binding methods
+You can choose from two binding methods;
 
-- On Boot - Victim Device must restart in order to establish a connection upon the infected APK being launched (This binding method is Stable)
-- On Launch - Establishes connection upon the infected APK being launched, No restart required in the victim device (this binding method is beta-stable)
+- [X] On Boot - Victim Device must restart in order to establish a connection upon the infected APK being launched (This binding method is Stable)
+- [X] On Launch - Establishes connection upon the infected APK being launched, No restart required in the victim device (this binding method is beta-stable)
 
 6. Click the Green  "*Bind*"  Button
 
