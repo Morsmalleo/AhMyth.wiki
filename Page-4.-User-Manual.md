@@ -22,7 +22,9 @@ APK Builder
 
 🐞 Standalone Payload
 ----------------------
-AhMyth's payload is unique in the sense that its custom, it does not use anything related to *Metasploit Framework*. The process of building a standalone AhMyth payload is very easy! 
+AhMyth's payload is unique in the sense that it is custom, it does not use anything related to *Metasploit Framework*. 
+
+The process of building a standalone AhMyth payload is very easy! 
 
 To build a standalone AhMyth payload, all you need to do is the following;
 
@@ -30,13 +32,13 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 2. Click the "*APK Builder*" Tab
 
-3. Type your IP address into the *Server IP* box 
-
-4. Type your Port number into the *Server Port*  Box. You can choose any port number between *1024*  &  *65535*
+3. Type your IP address into the *Server IP* box
 
 - If you are using an `eth0` IP address then this will only work on devices that are connected to the same network as you. Your `eth0` IP is your Private IP address, which is ideal for LAN Hacking. No port forwarding or tunneling software is required for connections to return to the Server.
 
 - if you are using an `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server. 
+
+4. Type your Port number into the *Server Port*  Box. You can choose any port number between *1024 & 65535*
 
 5. Click the Red "*Build*" Button
 
@@ -53,15 +55,18 @@ This process is also quite easy, it requires a few extra steps compared to build
 
 3. Type your IP address into the "*Server IP*" box
 
-4. Type your Port number into the "*Server Port*" Box. You can choose any port number between *1024*  &  *65535*
-
 - If you are using an `eth0` IP address then this will only work on devices that are connected to the same network as you. Your `eth0` IP is your Private IP address, which is ideal for LAN Hacking. No port forwarding or tunneling software is required for connections to return to the Server.
 
-- if you are using an `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server.
+- if you are using an `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server. 
 
-5. Choose a Binding Method. You can choose from two binding methods
-- On Boot - Victim Device must restart in order to establish a connection upon the infected APK being opened (This binding method is Stable)
-- On Launch - Establishes connection upon the infected APK being opened (this binding method is beta-stable)
+4. Type your Port number into the "*Server Port*" Box. You can choose any port number between *1024*  &  *65535*
+
+5. Choose a Binding Method. 
+
+You can choose from two binding methods
+
+- On Boot - Victim Device must restart in order to establish a connection upon the infected APK being launched (This binding method is Stable)
+- On Launch - Establishes connection upon the infected APK being launched, No restart required in the victim device (this binding method is beta-stable)
 
 6. Click the Green  "*Bind*"  Button
 
