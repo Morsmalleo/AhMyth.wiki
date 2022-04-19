@@ -34,9 +34,9 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 3. Type your IP address into the *Server IP* box
 
-- If you are using an `eth0` IP address then this will only work on devices that are connected to the same network as you. Your `eth0` IP is your Private IP address, which is ideal for LAN Hacking. No port forwarding or tunneling software is required for connections to return to the Server.
+- [X] If you are using an `eth0` IP address then this will only work on devices that are connected to the same network as you. Your `eth0` IP is your Private IP address, which is ideal for LAN Hacking. No port forwarding or tunneling software is required for connections to return to the Server.
 
-- if you are using an `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server. 
+- [X] if you are using a `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server. 
 
 4. Type your Port number into the *Server Port*  Box. You can choose any port number between *1024 & 65535*
 
@@ -55,9 +55,9 @@ This process is also quite easy, it requires a few extra steps compared to build
 
 3. Type your IP address into the "*Server IP*" box
 
-- If you are using an `eth0` IP address then this will only work on devices that are connected to the same network as you. Your `eth0` IP is your Private IP address, which is ideal for LAN Hacking. No port forwarding or tunneling software is required for connections to return to the Server.
+- [X] If you are using an `eth0` IP address then this will only work on devices that are connected to the same network as you. Your `eth0` IP is your Private IP address, which is ideal for LAN Hacking. No port forwarding or tunneling software is required for connections to return to the Server.
 
-- if you are using an `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server. 
+- [X] if you are using a `wlan0` IP then this will work on devices any where in the world given the fact that client device has an active WiFi internet connection. Your `wlan0` IP is your Public IP address, which is ideal for WAN hacking. Port forwarding or tunnelling software such as [ngrok](https://ngrok.com), is required for connections to return to the Server. 
 
 4. Type your Port number into the "*Server Port*" Box. You can choose any port number between *1024*  &  *65535*
 
