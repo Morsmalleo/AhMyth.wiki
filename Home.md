@@ -18,5 +18,5 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 
 # Supported Platforms:
 - Windows (Unstable)
-- Linux
+- Linux (Debian, Arch)
 - OS X
