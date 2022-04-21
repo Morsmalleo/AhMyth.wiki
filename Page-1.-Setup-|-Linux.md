@@ -1,6 +1,6 @@
 Prerequisites
 =============
-- [x] Java 11 Development Kit
+- [x] Java 11 Development Kit (openjdk)
     
 - [X] npm & NodeJS
 
