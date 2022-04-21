@@ -1,42 +1,29 @@
+Table of Errors
+===============
 <!--ts-->
-   * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
-   * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null--broken-interface)
-   * [sandbox_linux.cc(377)](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
-   * [Broken AhMyth Interface](#broken-ahmyth-interface)
-   * [Adding source ip:port failed](#adding-source-ipport-failed)
-   * [Decompiling Failed](#decompiling-failed)
-   * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
-   * [Cannot find the launcher activity, try the other binding method]()
-   * [Building Failed]()
-   * [Signing Failed]()
+
+   * [Known Issues](#known-issues-&-fixes)
+      * [Terminal Errors & Fixes](terminal-errors-&-fixes)
+         * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
+         * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null--broken-interface)
+         * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+      * [Usage & GUI Errors & Fixes](usage-&-gui-errors-&-fixes)
+         * [Broken AhMyth Interface](#broken-ahmyth-interface)
+         * [Adding source ip:port failed](#adding-source-ipport-failed)
+         * [Decompiling Failed](#decompiling-failed)
+         * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
+         * [Cannot find the launcher activity, try the other binding method](#cannot-find-the-launcher-activity-try-the-other-binding-method)
+         * [Building Failed](#building-failed)
+         * [Signing Failed](#signing-failed)
 
 <!--te-->
-
-
-
+#
 Having errors with AhMyth is most likely something that most AhMyth users are familiar with, this Wiki page aims to troubleshoot those errors in order to help people understand why they are happening so they can fix them.
 
-Known Issues
-============
-Terminal Errors
----------------
-- `Running as root without '--no-sandbox' is not supported`
-- `libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)`
-- `sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process`
-#
-GUI Errors
-----------
-- `Broken AhMyth Interface`
-- `Adding source ip:port failed`
-- `Decompiling Failed`
-- `Reading Launcher Activity Failed`
-- `Cannot find the launcher activity, Try the other binding method`
-- `Building Failed`
-- `Signing Failed`
-
-Solutions
-=========
-
+Known Issues & Fixes
+====================
+Terminal Errors & Fixes
+-----------------------
 *Running as root without --no-sandbox is not supported*
 =====================================
 This happens because you are trying to start AhMyth as root, and by default electron does not allow applications to start as root outside of the chrome-sandbox for security reasons.
@@ -74,6 +61,8 @@ or you may choose to remove electron locally with;
 Removing either one will fix the problem
 #
 
+GUI & Usage Errors & Fixes
+--------------------------
 *Broken AhMyth Interface*
 =========================
 This usually happens because of two reasons 
