@@ -2,22 +2,22 @@ Table of Errors
 ===============
 <!--ts-->
 
-   * [Known Issues](#known-issues--fixes)
-      * [Terminal Errors + Fixes](#terminal-errors--fixes)
-         * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
-         * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null--broken-interface)
-         * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
-      * [Usage & GUI Errors + Fixes](#usage--gui-errors--fixes)
-         * [Broken AhMyth Interface](#broken-ahmyth-interface)
-         * [Adding source ip:port failed](#adding-source-ipport-failed)
-         * [Decompiling Failed](#decompiling-failed)
-         * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
-         * [Cannot find the launcher activity, try the other binding method](#cannot-find-the-launcher-activity-try-the-other-binding-method)
-         * [Building Failed](#building-failed)
-         * [Signing Failed](#signing-failed)
+   * [Terminal Errors + Fixes](#terminal-errors--fixes)
+      * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
+      * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null--broken-interface)
+      * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+   * [Usage & GUI Errors + Fixes](#usage--gui-errors--fixes)
+      * [Broken AhMyth Interface](#broken-ahmyth-interface)
+      * [Adding source ip:port failed](#adding-source-ipport-failed)
+      * [Decompiling Failed](#decompiling-failed)
+      * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
+      * [Cannot find the launcher activity, try the other binding method](#cannot-find-the-launcher-activity-try-the-other-binding-method)
+      * [Building Failed](#building-failed)
+      * [Signing Failed](#signing-failed)
 
 <!--te-->
 #
+
 Terminal Errors + Fixes
 =======================
 *Running as root without --no-sandbox is not supported*
