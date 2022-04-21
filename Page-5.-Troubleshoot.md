@@ -67,7 +67,7 @@ Usage & GUI Errors + Fixes
 
 This usually happens because of two reasons 
 
-A. You have the wrong electron version installed in which case you need to remove it and install the corrected version with 
+A. You have the wrong electron version installed in which case you need to remove it and install the correct version with;
 
     sudo npm uninstall -g electron && sudo npm install -g electron@9.4.4
 
