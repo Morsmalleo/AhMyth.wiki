@@ -1,3 +1,19 @@
+<!--ts-->
+   * [Running as root without --no-sandbox is not permitted](#running-as-root-without--no-sandbox-is-not-permitted)
+   * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)*]()
+   * [sandbox_linux.cc(377)]()
+   * [Broken AhMyth Interface]()
+   * [Adding source ip:port failed]()
+   * [Decompiling Failed]()
+   * [Reading Launcher Activity Failed]()
+   * [Cannot find the launcher activity, try the other binding method]()
+   * [Building Failed]()
+   * [Signing Failed]()
+
+<!--te-->
+
+
+
 Having errors with AhMyth is most likely something that most AhMyth users are familiar with, this Wiki page aims to troubleshoot those errors in order to help people understand why they are happening so they can fix them.
 
 Known Issues
