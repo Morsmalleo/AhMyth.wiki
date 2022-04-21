@@ -3,7 +3,7 @@ Table of Errors
 <!--ts-->
 
    * [Known Issues](#known-issues-&-fixes)
-      * [Terminal Errors & Fixes](terminal-errors-&-fixes)
+      * [Terminal Errors & Fixes](#terminal-errors-&-fixes)
          * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
          * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null--broken-interface)
          * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
