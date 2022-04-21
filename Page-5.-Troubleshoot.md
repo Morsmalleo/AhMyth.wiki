@@ -61,7 +61,7 @@ or you may choose to remove electron locally with;
 Removing either one will fix the problem
 #
 
-GUI & Usage Errors & Fixes
+Usage & GUI Errors & Fixes
 --------------------------
 *Broken AhMyth Interface*
 =========================
