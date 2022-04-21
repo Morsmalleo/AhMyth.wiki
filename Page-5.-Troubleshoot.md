@@ -78,7 +78,7 @@ A. You have the wrong electron version installed in which case you need to remov
 
     sudo npm uninstall -g electron && sudo npm install -g electron@9.4.4
 
-B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot/_edit#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
 #
 
 *Adding source ip:port failed*
