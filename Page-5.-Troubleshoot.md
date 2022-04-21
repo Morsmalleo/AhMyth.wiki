@@ -25,9 +25,16 @@ Terminal Errors + Fixes
 
 This happens because you are trying to start AhMyth as root, and by default electron does not allow applications to start as root outside of the chrome-sandbox for security reasons.
 
-To run AhMyth as root just run the following command
+To run AhMyth as root out of the chrome sandbox, run the following command;
 
     $ npx electron ./app --no-sandbox start
+
+Alternatively you can locate the `chrome-sandbox` file used by electron, and run the following;
+
+    sudo chmod 4755 chrome-sandbox && chown root chrome-sandbox
+
+then run AhMyth again as root.
+
 #
 
 *libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)*
