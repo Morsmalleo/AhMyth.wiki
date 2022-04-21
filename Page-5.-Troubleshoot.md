@@ -2,8 +2,15 @@ Having errors with AhMyth is most likely something that most AhMyth users are fa
 
 Known Issues
 ============
+Terminal Errors
+---------------
 - `Running as root without '--no-sandbox' is not supported`
 - `libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)`
+- `sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process`
+#
+GUI Errors
+----------
+- `Broken AhMyth Interface`
 - `Adding source ip:port failed`
 - `Decompiling Failed`
 - `Reading Launcher Activity Failed`
@@ -16,7 +23,6 @@ Solutions
 
 *Running as root without --no-sandbox is not supported*
 =====================================
-
 This happens because you are trying to start AhMyth as root, and by default electron does not allow applications to start as root outside of the chrome-sandbox for security reasons.
 
 To run AhMyth as root just run the following command
@@ -26,10 +32,41 @@ To run AhMyth as root just run the following command
 
 *libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)* + *broken interface*
 ======================================
-
 This is happening because you are running the wrong electron version, AhMyth needs electron v9.4.4 to operate properly, run the command below to fix the issue
 
     $ npm uninstall electron && npm uninstall -g electron && npm install -g electron@9.4.4
+#
+
+*sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process*
+=======================================
+This usually happens when you have two electron installations trying to start one application, hence the error message being printed in the terminal;
+
+    InitializeSandbox() called with multiple threads in process gpu-process
+
+With AhMyth, you most likely have electron installed globally as well as locally inside the `AhMyth/AhMyth-Server` directory which means there will be a *node_modules* folder located inside the `AhMyth/AhMyth-Server` directory. 
+
+You have two options from here, 
+
+either remove electron globally with;
+    
+    sudo npm uninstall -g electron@9.4.4
+
+or you may choose to remove electron locally with;
+
+    rm -rf AhMyth/AhMyth-Server/node_modules
+
+Removing either one will fix the problem
+#
+
+*Broken AhMyth Interface*
+=========================
+This usually happens because of two reasons 
+
+A. You have the wrong electron version installed in which case you need to remove it and install the corrected version with 
+
+    sudo npm uninstall -g electron && sudo npm install -g electron@9.4.4
+
+B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot/_edit#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
 #
 
 *Adding source ip:port failed*
