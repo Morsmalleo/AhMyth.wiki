@@ -178,6 +178,6 @@ If this is the case then you'll need to fix it yourself as this is problem that'
 
 3. You don't have zipalign installed
 
-If this is the case the run command, as the new signer for AhMyth requires zipalign to operate properly.
+If this is the case then run the command below to fix the issue, zipalign is required because the new signer for AhMyth requires zipalign to operate properly.
 
     apt-get install zipalign* -y
