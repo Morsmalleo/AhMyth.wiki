@@ -6,6 +6,8 @@ Prerequisites
 
 - [X] Git for Linux
 
+- [X] zipalign
+
 Source Setup
 ============
 Source Setup - Root
