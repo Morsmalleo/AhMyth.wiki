@@ -172,12 +172,12 @@ If this is the case then run the commands below to fix the problem
 
     apt-get install openjdk-11-jdk* openjdk-11-jre* -y && update-alternatives --config java 
 
-2. You have a broken java installation
-
-If this is the case then you'll need to fix it yourself as this is problem that's not related to AhMyth but your OS.
-
-3. You don't have zipalign installed
+2. You don't have zipalign installed
 
 If this is the case then run the command below to fix the issue, zipalign is required because the new signer for AhMyth requires zipalign to operate properly.
 
     apt-get install zipalign* -y
+
+3. You have a broken java installation
+
+If this is the case then you'll need to fix it yourself as this is problem that's not related to AhMyth but your OS.
