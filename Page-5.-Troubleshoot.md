@@ -131,10 +131,6 @@ There's nothing you can do about this other than wait for it to be updated and s
 ---------------------------------------
 
 Similar to the problem above, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity"* and you should *"try the other binding method*" instead for a workaround. 
-
-I haven't seen this problem arise for a while, the only reason it was happening in the older versions was due to the author leaving typos in the coding, ever since fixing them, I haven't seen this error occur, but if it does occur there's not much you can do at all other than use *The Boot* method.
-
-If it does occur open an issue ticket about it and I'll get to work on fixing it.
 #
 
 *Building Failed*
