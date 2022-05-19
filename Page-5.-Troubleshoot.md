@@ -28,13 +28,6 @@ This happens because you are trying to start AhMyth as root, and by default elec
 To run AhMyth as root out of the chrome sandbox, run the following command;
 
     $ npx electron ./app --no-sandbox start
-
-Alternatively you can locate the `chrome-sandbox` file used by electron, and run the following;
-
-    sudo chmod 4755 chrome-sandbox && chown root chrome-sandbox
-
-then run AhMyth again as root.
-
 #
 
 *libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)*
