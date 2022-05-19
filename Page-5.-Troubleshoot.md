@@ -67,9 +67,7 @@ Usage & GUI Errors + Fixes
 
 This usually happens because of two reasons 
 
-A. You have the wrong electron version installed in which case you need to remove it and install the correct version with;
-
-    sudo npm uninstall -g electron && sudo npm install -g electron@9.4.4
+A. You have the wrong electron version installed in which case you need to refer to the [libva error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
 
 B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
 #
