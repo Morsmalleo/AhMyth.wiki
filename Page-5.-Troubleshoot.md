@@ -38,7 +38,7 @@ This is happening because you are running the wrong electron version, AhMyth nee
     $ npm uninstall electron && npm uninstall -g electron && npm install -g electron@9.4.4
 #
 
-*sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process*
+*libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed + sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process*
 ---------------------------------------
 
 This usually happens when you have two electron installations trying to start one application, hence the error message being printed in the terminal;
