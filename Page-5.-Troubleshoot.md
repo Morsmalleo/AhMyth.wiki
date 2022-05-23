@@ -5,7 +5,7 @@ Table of Errors
    * [Terminal Errors + Fixes](#terminal-errors--fixes)
       * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
       * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null--broken-interface)
-      * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+      * [libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed + sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
    * [Usage & GUI Errors + Fixes](#usage--gui-errors--fixes)
       * [Broken AhMyth Interface](#broken-ahmyth-interface)
       * [Adding source ip:port failed](#adding-source-ipport-failed)
