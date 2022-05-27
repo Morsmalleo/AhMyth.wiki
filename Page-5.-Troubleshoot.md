@@ -5,7 +5,8 @@ Table of Errors
    * [Terminal Errors + Fixes](#terminal-errors--fixes)
       * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
       * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
-      * [libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed + sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#libva-error-usrlibx86_64-linux-gnudriihd_drv_videoso-init-failed--sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+      * [libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed](#libva-error-usrlibx86_64-linux-gnudriihd_drv_videoso-init-failed)
+      * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
    * [Usage & GUI Errors + Fixes](#usage--gui-errors--fixes)
       * [Broken AhMyth Interface](#broken-ahmyth-interface)
       * [Adding source ip:port failed](#adding-source-ipport-failed)
@@ -35,10 +36,10 @@ To run AhMyth as root out of the chrome sandbox, run the following command;
 
 This is happening because you are running the wrong electron version, AhMyth needs electron v9.4.4 to operate properly, run the command below to fix the issue
 
-    $ npm uninstall electron && npm uninstall -g electron && npm install -g electron@9.4.4
+    $ npm uninstall electron && npm uninstall -g electron && npm install -g electron@10.3.0
 #
 
-*libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed + sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process*
+*sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process*
 ---------------------------------------
 
 This usually happens when you have two electron installations trying to start one application, hence the error message being printed in the terminal;
@@ -51,13 +52,21 @@ You have two options from here,
 
 either remove electron globally with;
     
-    sudo npm uninstall -g electron@9.4.4
+    sudo npm uninstall -g electron
 
 or you may choose to remove electron locally with;
 
     rm -rf AhMyth/AhMyth-Server/node_modules
 
 Removing either one will fix the problem
+#
+
+*libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed*
+------------------------------------
+This error is seen a lot when it comes to using a more recent version of electron in Virtual Machines, when facing this terminal error, you will also experience a broken AhMyth interface. 
+
+Users facing this error will need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null) 
+in order to resolve it until I can figure out what causes the error so it can be fixed.
 #
 
 Usage & GUI Errors + Fixes
@@ -70,6 +79,8 @@ This usually happens because of two reasons
 A. You have the wrong electron version installed in which case you need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
 
 B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+
+C. You are running a more recent version of electron inside a Virtual Machine, in which case you'll need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
 #
 
 *Adding source ip:port failed*
