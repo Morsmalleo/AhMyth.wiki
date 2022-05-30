@@ -18,7 +18,7 @@ Source Setup - Root
 
 **Step 2: Install *npm* & *NodeJS***
     
-    apt-get install npm* nodejs* -y
+    apt-get install nodejs -y
 
 **Step 3: Install electron v11.5.0 Globally**
 
@@ -26,7 +26,7 @@ Source Setup - Root
 
 **Step 4: Install *aapt* & *zipalign* for Decompiling, Building & Signing.**
    
-    apt-get install aapt* zipalign* -y
+    apt-get install aapt zipalign -y
 
 **Step 6: Install python3 & python3-pip**
 
@@ -49,7 +49,7 @@ Source Setup - User
 
 **Step 2: Install *npm* & *NodeJS***
     
-    sudo apt-get install npm* nodejs* -y
+    sudo apt-get install nodejs -y
 
 **Step 3: Install electron v11.5.0 Globally**
 
