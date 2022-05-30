@@ -20,9 +20,9 @@ Source Setup - Root
     
     apt-get install npm* nodejs* -y
 
-**Step 3: Install electron v10.3.0 Globally**
+**Step 3: Install electron v11.5.0 Globally**
 
-    npm install -g electron@10.3.0
+    npm install -g electron@11.5.0
 
 **Step 4: Install *aapt* & *zipalign* for Decompiling, Building & Signing.**
    
@@ -51,9 +51,9 @@ Source Setup - User
     
     sudo apt-get install npm* nodejs* -y
 
-**Step 3: Install electron v10.3.0 Globally**
+**Step 3: Install electron v11.5.0 Globally**
 
-    sudo npm install -g electron@10.3.0
+    sudo npm install -g electron@11.5.0
 
 **Step 4: Install *aapt* & *zipalign* for Decompiling, Building & Signing.**
    
