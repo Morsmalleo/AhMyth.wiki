@@ -34,9 +34,9 @@ To run AhMyth as root out of the chrome sandbox, run the following command;
 *libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)*
 ---------------------------------------
 
-This is happening because you are running the wrong electron version, AhMyth needs electron v9.4.4 to operate properly, run the command below to fix the issue
+This is happening because you are running the wrong electron version, AhMyth needs electron v11.5.0 to operate properly, run the command below to fix the issue
 
-    $ npm uninstall electron && npm uninstall -g electron && npm install -g electron@10.3.0
+    $ npm uninstall electron && npm uninstall -g electron && npm install -g electron@11.5.0
 #
 
 *sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process*
