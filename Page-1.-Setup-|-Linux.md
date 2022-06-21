@@ -88,7 +88,7 @@ Automatic Setup - Root
 
     ./autoinstall
 
-**Step 4: Now run the newly created AhMyth system shortcut command*"
+**Step 4: Now run the newly created AhMyth system shortcut command**
 
     ahmyth
 
