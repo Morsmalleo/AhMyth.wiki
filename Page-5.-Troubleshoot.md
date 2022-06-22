@@ -1,5 +1,7 @@
 Table of Errors
 ===============
+All fixes for these errors must be run inside the `AhMyth-Server` directory!
+=====================================
 <!--ts-->
 
    * [Terminal Errors + Fixes](#terminal-errors--fixes)
