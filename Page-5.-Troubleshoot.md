@@ -75,7 +75,7 @@ Usage & GUI Errors + Fixes
 *Broken AhMyth Interface*
 -------------------------
 
-This usually happens because of two reasons 
+This usually happens because of three reasons 
 
 A. You have the wrong electron version installed in which case you need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
 
