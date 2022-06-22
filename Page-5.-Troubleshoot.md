@@ -1,7 +1,6 @@
 Table of Errors
 ===============
 All fixes for these errors must be run inside the `AhMyth-Server` directory!
-=====================================
 <!--ts-->
 
    * [Terminal Errors + Fixes](#terminal-errors--fixes)
@@ -60,7 +59,7 @@ or you may choose to remove electron locally with;
 
     rm -rf AhMyth/AhMyth-Server/node_modules
 
-Removing either one will fix the problem
+Removing either one will fix the problem, but it is recommended that you remove electron locally by removing the *node_modules* folder, instead of removing electron globally.
 #
 
 *libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed*
