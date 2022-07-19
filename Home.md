@@ -1,6 +1,9 @@
+<img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/AhMyth-Banner.jpg" alt="Banner.png" />
+
+# What is AhMyth?
 AhMyth is a powerful open-source remote administration tool that can be used to access informational data from an android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases it can be used to hack the victim’s microphone and launch recordings, get camera snapshots and also read personal messages on the attacked device.
 
-AhMyth an electron powered NodeJS application designed with a GUI interface which makes use of HTML and CSS to render it's Tabs, making AhMyth one of the easiest RATs to use. 
+AhMyth is an [electron](https://GitHub.com/electron/electron) powered application designed with a GUI interface which makes use of HTML and CSS to render it's Tabs, making AhMyth one of the easiest RATs to use. 
 
 As a remote administration tool, AhMyth has two parts which enable it to effectively perform its functions. It has a server-side which acts like a desktop application that is built on an electron framework. The server side is used by the attacker as the control panel through which connections are made to the AhMyth software that is installed on the victim’s Android device. The client-side of AhMyth works as the android application and can be used as a backdoor.
 
