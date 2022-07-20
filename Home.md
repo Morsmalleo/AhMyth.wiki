@@ -1,4 +1,7 @@
-<img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/AhMyth-Banner.jpg" alt="Banner.png" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Morsmalleo/AhMyth/blob/master/.github/AhMyth-Banner.jpg">
+  <img alt="switches banner from light to dark" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/AhMyth-Banner-dark.png">
+</picture>
 
 # What is AhMyth?
 AhMyth is a powerful open-source remote administration tool that can be used to access informational data from an android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases it can be used to hack the victim’s microphone and launch recordings, get camera snapshots and also read personal messages on the attacked device.
