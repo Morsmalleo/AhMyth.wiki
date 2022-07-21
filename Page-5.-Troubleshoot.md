@@ -1,6 +1,6 @@
 Table of Errors
 ===============
-All fixes for these errors must be run inside of a terminal or gitbash command prompt, over the `AhMyth-Server` directory!
+All fixes for these errors must be run inside of the `Linux Terminal Wrapper` or the `GitBash command prompt` over the `AhMyth-Server` directory!
 <!--ts-->
 
    * [Terminal Errors + Fixes](#terminal-errors--fixes)
