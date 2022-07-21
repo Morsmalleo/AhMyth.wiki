@@ -31,5 +31,5 @@ When deployed on a target device this tool can be used to access personal inform
   - Kali 
   - Parrot OS 
   - Arch
-- macOS  
-  - X/10.15 Catalina (and above)
+- OS X
+  - macOS 10.15 Catalina (and above)
