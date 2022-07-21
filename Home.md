@@ -24,5 +24,5 @@ When deployed on a target device this tool can be used to access personal inform
 
 # Supported Platforms:
 - Windows (Unstable)
-- Linux (Debian, Arch)
+- Linux (Debian, Kali, Parrot OS, Arch)
 - OS X
