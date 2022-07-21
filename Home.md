@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark-high-contrast)" srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/AhMyth-Banner.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/AhMyth-Banner.jpg">
   <img alt="switches banner from light to dark" src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/AhMyth-Banner-dark.png">
 </picture>
 
