@@ -8,12 +8,12 @@ Table of contents
    * [Payload URL Masker](#Payload-URL-Masker)
    * [Listening](#Listening)
    * [Victims Lab](#Victims-Lab)
-      * [Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-camera-manager)
-      * [File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-file-manager)
-      * [Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-microphone-manager)
-      * [Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-geolocation-manager)
-      * [SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-sms-manager)
-      * [Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
+      * [📷 Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-camera-manager)
+      * [📂 File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-file-manager)
+      * [🎙️ Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-microphone-manager)
+      * [📍 Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-geolocation-manager)
+      * [📝 SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-sms-manager)
+      * [🗣️ Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
       
 <!--te-->
 #
@@ -137,7 +137,7 @@ The file browser is very simple to use!
 Take note this feature is still beta, as it only grants access to `storage/emulated/0/`, this will be updated, so be patient!
 #
 
-🎤 Microphone Manager
+🎙️ Microphone Manager
 ---------------------
 To record from the Victim Device Microphone, just do the following
 
@@ -176,7 +176,7 @@ The SMS manager has 2 features;
 3. Click the Red *Save* button to save the message being viewed if you wish.
 #
 
-📞 Contacts Manager
+🗣️ Contacts Manager
 -------------------
 The Contacts Manager is very simple, to use the contacts manager just do the following; 
 
