@@ -3,8 +3,8 @@ Table of contents
 
 <!--ts-->
    * [APK Builder](#APK-builder)
-      * [Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
-      * [Templated Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-templated-payload)
+      * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
+      * [🪲 Templated Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-templated-payload)
    * [Payload URL Masker](#Payload-URL-Masker)
    * [Listening](#Listening)
    * [Victims Lab](#Victims-Lab)
