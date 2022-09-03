@@ -25,5 +25,5 @@ npm install -g electron@11.5.0
 ```
 npm start
 ```
-### Source Automatic
+### Automatically
 - Coming soon!
