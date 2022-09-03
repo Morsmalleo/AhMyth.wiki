@@ -13,7 +13,7 @@ Table of contents
       * [🎙️ Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-microphone-manager)
       * [📍 Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-geolocation-manager)
       * [📝 SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-sms-manager)
-      * [🗣️ Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
+      * [👥 Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
       
 <!--te-->
 #
@@ -176,7 +176,7 @@ The SMS manager has 2 features;
 3. Click the Red *Save* button to save the message being viewed if you wish.
 #
 
-🗣️ Contacts Manager
+👥 Contacts Manager
 -------------------
 The Contacts Manager is very simple, to use the contacts manager just do the following; 
 
