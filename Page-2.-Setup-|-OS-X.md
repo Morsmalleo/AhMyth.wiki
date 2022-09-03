@@ -9,19 +9,19 @@
 # Setup 
 ## From Source
 ### Manually
-- 01. **Git clone AhMyth**
+- 01. **Git clone the source code for AhMyth**
 ```
 git clone https://github.com/Morsmalleo/AhMyth
 ```
-- 02. **Change Directories to the `AhMyth-Server` directory**
-```
-cd AhMyth/AhMyth-Server
-```
-- 03. **Install electron 11.5.0 globally**
+- 02. **Install electron v11.5.0 globally using the `-g` flag**
 ```
 npm install -g electron@11.5.0
 ```
-- 04. **Run AhMyth**
+- 03. Change to the `AhMyth-Server` directory
+```
+cd AhMyth/AhMyth-Server
+```
+- 04. Start AhMyth
 ```
 npm start
 ```
