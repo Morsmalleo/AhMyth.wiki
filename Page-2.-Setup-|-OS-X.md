@@ -13,6 +13,8 @@ brew update && brew install node
 ```bash
 brew update && brew install java11
 ```
+- [Zipalign for OS X](https://github.com/maoxm/zipalign)
+
 - [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
 ```bash
 brew install git
