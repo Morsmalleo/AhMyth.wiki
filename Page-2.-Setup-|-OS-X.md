@@ -1,7 +1,7 @@
 # SETUP GUIDE | OS X
 
 ## Prerequisites
-- [Homebrow](https://brew.sh/)
+- [Homebrew](https://brew.sh/)
 - [NodeJS & npm](https://treehouse.github.io/installation-guides/mac/node-mac.html)
 - [Java 11 Development Kit](https://medium.com/@kirebyte/using-homebrew-to-install-java-jdk11-on-macos-2021-4a90aa276f1c)
 - [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
