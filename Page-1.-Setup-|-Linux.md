@@ -1,12 +1,12 @@
 Prerequisites
 =============
-- [x] Java 11 Development Kit (openjdk)
+- Java 11 Development Kit (openjdk)
     
-- [X] npm & NodeJS
+- npm & NodeJS
 
-- [X] Git for Linux
+- Git for Linux
 
-- [X] zipalign
+- zipalign
 
 Source Setup
 ============
