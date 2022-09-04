@@ -2,12 +2,24 @@
 
 ## Prerequisites
 - [Homebrew](https://brew.sh/)
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 - [NodeJS & npm](https://treehouse.github.io/installation-guides/mac/node-mac.html)
+```bash
+brew update && brew install node
+```
 - [Java 11 Development Kit](https://medium.com/@kirebyte/using-homebrew-to-install-java-jdk11-on-macos-2021-4a90aa276f1c)
+```bash
+brew update && brew install java11
+```
 - [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
+```bash
+brew install git
+```
 
 # Setup 
-## From Source
+## Source Code
 ### Manually
 - 01. **Git clone the source code for AhMyth**
 ```
