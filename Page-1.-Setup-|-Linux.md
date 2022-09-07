@@ -43,6 +43,7 @@ Source Code
 
 
 ### *Debian User (non-root)*
+
 **Step 1: Clone the AhMyth repository**
     
     git clone https://github.com/Morsmalleo/AhMyth
@@ -89,7 +90,7 @@ Source Code
 
     ahmyth
 
-Debian Automatic (non-root)
+### *Debian Automatic (non-root)*
 **Step 1: First clone AhMyth to your Home Directory**
 
     git clone https://github.com/Morsmalleo/AhMyth
