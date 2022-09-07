@@ -1,17 +1,18 @@
 Prerequisites
 =============
-- Java 11 Development Kit (openjdk)
-    
+- Java 11 Development Kit
+
 - npm & NodeJS
 
 - Git for Linux
 
 - zipalign
 
-Source Setup
+Setup
 ============
-Source Setup - Root
--------------------
+Source Code
+------------
+### *Debian Root*
 **Step 1: Clone the AhMyth repository**
     
     git clone https://github.com/Morsmalleo/AhMyth
@@ -32,7 +33,7 @@ Source Setup - Root
 
     apt-get install python3 python3-pip
 
-**Step 6: CD into the *"AhMyth-Server"* directory and install the python requirements**
+**Step 6: CD into the `AhMyth-Server` directory and install the python requirements**
 
     cd AhMyth/AhMyth-Server && pip3 install -r requirements.txt
 
@@ -41,8 +42,7 @@ Source Setup - Root
     npx electron ./app --no-sandbox start
 
 
-Source Setup - User
--------------------
+### *Debian User (non-root)*
 **Step 1: Clone the AhMyth repository**
     
     git clone https://github.com/Morsmalleo/AhMyth
@@ -63,7 +63,7 @@ Source Setup - User
 
     sudo apt-get install python3 python3-pip
 
-**Step 6: CD into the *"AhMyth-Server"* directory and install the python requirements**
+**Step 6: CD into the `AhMyth-Server` directory and install the python requirements**
 
     cd AhMyth/AhMyth-Server && pip3 install -r requirements.txt
 
@@ -72,15 +72,12 @@ Source Setup - User
     npm start
 
 
-Source Setup | Debian Automatic 
-===============================
-Automatic Setup - Root
-----------------------
+### *Debian Automatic (Root)*
 **Step 1: First clone AhMyth to your Home Directory**
 
     git clone https://github.com/Morsmalleo/AhMyth
 
-**Step 2: Now CD into the AhMyth-Server directory**
+**Step 2: CD (Change Directories) to the `AhMyth-Server` directory**
     
     cd AhMyth/AhMyth-Server/
 
@@ -92,13 +89,12 @@ Automatic Setup - Root
 
     ahmyth
 
-Automatic Setup - User
-----------------------
+Debian Automatic (non-root)
 **Step 1: First clone AhMyth to your Home Directory**
 
     git clone https://github.com/Morsmalleo/AhMyth
 
-**Step 2: Now CD into the AhMyth-Server directory**
+**Step 2: CD (Change Directories) to the `AhMyth-Server` directory**
     
     cd AhMyth/AhMyth-Server/
 
@@ -109,3 +105,9 @@ Automatic Setup - User
 **Step 4: Now run the newly created AhMyth system shortcut command**
 
     ahmyth
+
+### *Arch Root*
+Coming soon!
+
+### *Arch User (non-root)*
+Coming soon!
