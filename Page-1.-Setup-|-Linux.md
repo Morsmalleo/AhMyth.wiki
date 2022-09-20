@@ -9,7 +9,57 @@ Prerequisites
 - zipalign
 
 Setup
------
-This is being rewritten and will be back within 2 hours! Please be patient.
+=====
+Debian Operating Systems
+========================
 
-We are sorry for any inconvenience!
+1. Git Clone the AhMyth source code.
+```zsh
+git clone https://GitHub.com/Morsmalleo/AhMyth
+```
+
+2. Install the AhMyth dependencies 
+```zsh
+sudo apt install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
+```
+
+3. Install electron globally
+```zsh
+npm install -g electron@11.5.0
+```
+
+4. Change Directories to the `AhMyth-Server` directory and start AhMyth.
+```zsh
+cd AhMyth/AhMyth-Server && npm start
+```
+
+Alternative: Autoinstall
+------------------------
+
+1. Git Clone the AhMyth source code.
+```zsh
+git clone https://GitHub.com/Morsmalleo/AhMyth
+```
+
+02. Change Directories to the `AhMyth Server` directory.
+```zsh
+cd AhMyth/AhMyth-Server
+```
+
+03. Run the `autoinstall` file
+```zsh
+sudo ./autoinstall
+```
+
+04. Run AhMyth anywhere in the terminal
+```zsh
+ahmyth
+```
+
+Arch Operating Systems
+======================
+Coming soon!
+
+
+
+
