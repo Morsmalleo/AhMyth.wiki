@@ -4,7 +4,7 @@ Prerequisites
 
 - npm & NodeJS
 
-- Git for Linux
+- Git
 
 - zipalign
 
