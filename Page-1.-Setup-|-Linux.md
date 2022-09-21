@@ -6,8 +6,6 @@ Prerequisites
 
 - Git
 
-- zipalign
-
 Setup
 =====
 Debian Operating Systems
