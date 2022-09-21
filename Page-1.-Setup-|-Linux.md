@@ -20,10 +20,10 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 
 2. Install the AhMyth dependencies
 ```zsh
-sudo apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
+sudo apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipalign python3 python3-pip -y
 ```
 ```zsh
-apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
+apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipalign python3 python3-pip -y
 ```
 
 3. Install electron globally
