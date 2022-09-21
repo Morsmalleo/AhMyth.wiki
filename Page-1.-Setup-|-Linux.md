@@ -18,7 +18,7 @@ Debian Operating Systems
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 
-2. Install the AhMyth dependencies 
+2. Install the AhMyth dependencies
 ```zsh
 sudo apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
 ```
@@ -69,6 +69,9 @@ cd AhMyth/AhMyth-Server
 03. Run the `autoinstall` file
 ```zsh
 sudo ./autoinstall
+```
+```
+./autoinstall
 ```
 
 04. Run AhMyth anywhere in the terminal
