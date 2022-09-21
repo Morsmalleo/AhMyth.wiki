@@ -53,8 +53,8 @@ npx electron ./app --no-sandbox start
 ```
 
 
-Alternative: Autoinstall
-------------------------
+Alternative: Automatic AhMyth Installation 
+-------------------------------------------
 
 1. Git Clone the AhMyth source code.
 ```zsh
