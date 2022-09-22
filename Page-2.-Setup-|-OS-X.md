@@ -1,4 +1,4 @@
-# SETUP GUIDE | OS X
+# Setup Guide | OS X
 
 ## Prerequisites
 - [Homebrew](https://brew.sh/)
@@ -19,24 +19,24 @@ brew install git
 ```
 - [Zipalign for OS X](https://github.com/maoxm/zipalign)
 
-# Setup 
-## Source Code
-### Manually
-- 01. **Git clone the source code for AhMyth**
+#
+## Manual Installation
+> 01. **Git clone the source code for AhMyth**
 ```
 git clone https://github.com/Morsmalleo/AhMyth
 ```
-- 02. **Install electron v11.5.0 globally using the `-g` flag**
+> 02. **Install electron v11.5.0 globally using the `-g` flag**
 ```
 npm install -g electron@11.5.0
 ```
-- 03. Change to the `AhMyth-Server` directory
+> 03. Change to the `AhMyth-Server` directory
 ```
 cd AhMyth/AhMyth-Server
 ```
-- 04. Start AhMyth
+> 04. Start AhMyth
 ```
 npm start
 ```
-### Automatically
+#
+## Automatic Installation
 - Coming soon!
