@@ -9,13 +9,15 @@
 - Git
 
 ## Debian Operating Systems
+### Manual Installation
+#
 
-1. Git Clone the AhMyth source code.
+> 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 
-2. Install the AhMyth dependencies
+> 2. Install the AhMyth dependencies
 ```zsh
 sudo apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipalign python3 python3-pip -y
 ```
@@ -23,7 +25,7 @@ sudo apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipal
 apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipalign python3 python3-pip -y
 ```
 
-3. Install electron globally
+> 3. Install electron globally
 ```zsh
 sudo npm install -g electron@11.5.0
 ```
@@ -31,17 +33,17 @@ sudo npm install -g electron@11.5.0
 npm install -g electron@11.5.0
 ```
 
-4. Change Directories to the `AhMyth-Server` directory.
+> 4. Change Directories to the `AhMyth-Server` directory.
 ```zsh
 cd AhMyth/AhMyth-Server
 ```
 
-5. `pip install` the python3 requirements in order to use the *Payload URL Masker*
+> 5. `pip install` the python3 requirements in order to use the *Payload URL Masker*
 ```zsh
 pip3 install -r requirements.txt
 ```
 
-6. Start AhMyth.
+> 6. Start AhMyth.
 ```zsh
 npm start
 ```
@@ -49,20 +51,20 @@ npm start
 npx electron ./app --no-sandbox start
 ```
 
-
-### Automatic AhMyth Installation 
-
-1. Git Clone the AhMyth source code.
+#
+### Alternative - Auto Installation 
+#
+> 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 
-02. Change Directories to the `AhMyth Server` directory.
+> 2. Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd AhMyth/AhMyth-Server
 ```
 
-03. Run the `autoinstall` file
+> 3. Run the `autoinstall` file
 ```zsh
 sudo ./autoinstall
 ```
@@ -70,7 +72,7 @@ sudo ./autoinstall
 ./autoinstall
 ```
 
-04. Run AhMyth anywhere in the terminal
+> 4. Run AhMyth anywhere in the terminal
 ```zsh
 ahmyth
 ```
