@@ -1,15 +1,14 @@
-Prerequisites
-=============
+# Setup Guide | Linux
+
+### Prerequisites
+
 - Java 11 Development Kit
 
 - npm & NodeJS
 
 - Git
 
-Setup
-=====
-Debian Operating Systems
-========================
+## Debian Operating Systems
 
 1. Git Clone the AhMyth source code.
 ```zsh
@@ -51,8 +50,7 @@ npx electron ./app --no-sandbox start
 ```
 
 
-Alternative: Automatic AhMyth Installation 
--------------------------------------------
+### Automatic AhMyth Installation 
 
 1. Git Clone the AhMyth source code.
 ```zsh
@@ -77,8 +75,7 @@ sudo ./autoinstall
 ahmyth
 ```
 
-Arch Operating Systems
-======================
+### Arch Operating Systems
 Coming soon!
 
 
