@@ -2,11 +2,21 @@
 
 ### Prerequisites
 
-- Java 11 Development Kit
+1. Java 11 Development Kit (openjdk-11-jdk)
+```zsh
+sudo apt install openjdk-11-jdk* -y
+```
+```bash
+pacman install openjdk-11-jdk openjdk-11-jdk-headless -y
+```
 
-- npm & NodeJS
-
-- Git
+2. Git for Linux
+```zsh
+sudo apt install git* -y
+```
+```bash
+pacman install git -y
+```
 
 ## Debian Operating Systems
 ### Manual Installation
@@ -19,10 +29,10 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 
 > 2. Install the AhMyth dependencies
 ```zsh
-sudo apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipalign python3 python3-pip -y
+sudo apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
 ```
 ```zsh
-apt-get install aapt android-framework-res openjdk-11-jdk* nodejs npm zipalign python3 python3-pip -y
+apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
 ```
 
 > 3. Install electron globally
