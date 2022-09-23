@@ -1,6 +1,4 @@
-# Setup Guide | Linux
-
-### Prerequisites
+# Prerequisites
 
 1. Java 11 Development Kit (openjdk-11-jdk)
 ```zsh
@@ -18,10 +16,9 @@ sudo apt install git* -y
 pacman install git -y
 ```
 
-## Debian Operating Systems
-### Manual Installation
 #
-
+# Debian Operating Systems
+## Manual Installation
 > 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -62,7 +59,7 @@ npx electron ./app --no-sandbox start
 ```
 
 #
-### Alternative - Auto Installation 
+## Alternative - Auto Installation 
 #
 > 1. Git Clone the AhMyth source code.
 ```zsh
