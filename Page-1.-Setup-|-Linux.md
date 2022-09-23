@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Java 11 Development Kit (openjdk-11-jdk)
+1. Java 11 Development Kit [openjdk-11-jdk]
 ```zsh
 sudo apt install openjdk-11-jdk* -y
 ```
