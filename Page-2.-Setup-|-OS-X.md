@@ -1,5 +1,3 @@
-# Setup Guide | OS X
-
 ## Prerequisites
 - [Homebrew](https://brew.sh/)
 ```bash
