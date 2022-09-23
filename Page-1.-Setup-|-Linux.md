@@ -19,6 +19,7 @@ pacman install git -y
 #
 # Debian Operating Systems
 ## Manual Installation
+
 > 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -60,7 +61,7 @@ npx electron ./app --no-sandbox start
 
 #
 ## Alternative - Auto Installation 
-#
+
 > 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
