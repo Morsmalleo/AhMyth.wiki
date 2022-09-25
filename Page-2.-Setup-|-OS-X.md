@@ -9,7 +9,7 @@ brew update && brew install node
 ```
 - [Java 11 Development Kit](https://medium.com/@kirebyte/using-homebrew-to-install-java-jdk11-on-macos-2021-4a90aa276f1c)
 ```bash
-brew update && brew install java11
+brew install java11
 ```
 - [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
 ```bash
