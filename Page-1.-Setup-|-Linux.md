@@ -80,7 +80,12 @@ sudo ./autoinstall
 ./autoinstall
 ```
 
-> 4. Run AhMyth anywhere in the terminal
+> 4. Install the python requirements
+```zsh
+pip3 install -r requirements.txt
+```
+
+> 5. Run AhMyth anywhere in the terminal
 ```zsh
 ahmyth
 ```
