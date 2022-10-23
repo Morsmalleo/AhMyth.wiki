@@ -3,6 +3,10 @@
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
+- [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
+```bash
+brew install git
+```
 - [NodeJS & npm](https://treehouse.github.io/installation-guides/mac/node-mac.html)
 ```bash
 brew update && brew install node
@@ -11,14 +15,14 @@ brew update && brew install node
 ```bash
 brew install java11
 ```
-- [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
+- [Python3](https://programwithus.com/learn/python/install-python3-mac)
 ```bash
-brew install git
+brew install python3
 ```
-- [Zipalign for OS X](https://github.com/maoxm/zipalign)
-(Wait for this one, I'm doing research on how to install zipalign for OSX, hopefully we shouldn't need it because the Signer already has zipalign)
 
-#
+## Auto Installation
+- Coming soon!
+
 ## Manual Installation
 > 01. **Git clone the source code for AhMyth**
 ```
@@ -32,10 +36,11 @@ npm install -g electron@11.5.0
 ```
 cd AhMyth/AhMyth-Server
 ```
-> 04. Start AhMyth
+> 04. Install the python3 requirements
+```
+pip3 install -r requirements.txt
+```
+> 05. Start AhMyth
 ```
 npm start
 ```
-#
-## Automatic Installation
-- Coming soon!
