@@ -1,24 +1,53 @@
-# Prerequisites
+# Disclaimer
+This Setup Guide is for Debian Linux + other Debian derived distro's such as Ubuntu, Kali, ParrotOS, etc, it will only work for Debian + Debian derived distro's that use APT.
 
+# Prerequisites
 1. Java 11 Development Kit [openjdk-11-jdk]
 ```zsh
-sudo apt install openjdk-11-jdk* -y
+sudo apt-get install openjdk-11-jdk* -y
 ```
-```bash
-pacman install openjdk-11-jdk openjdk-11-jdk-headless -y
+```zsh
+apt-get install openjdk-11-jdk* -y
 ```
 
 2. Git for Linux
 ```zsh
-sudo apt install git* -y
+sudo apt-get install git* -y
 ```
-```bash
-pacman install git -y
+```zsh
+apt-get install git* -y
 ```
 
-#
+## Auto Installation 
+> 1. Git Clone the AhMyth source code.
+```zsh
+git clone https://GitHub.com/Morsmalleo/AhMyth
+```
+
+> 2. Change Directories to the `AhMyth Server` directory.
+```zsh
+cd AhMyth/AhMyth-Server
+```
+
+> 3. Run the `autoinstall` file
+```zsh
+sudo ./autoinstall
+```
+```
+./autoinstall
+```
+
+> 4. Install the python requirements
+```zsh
+pip3 install -r requirements.txt
+```
+
+> 5. Run AhMyth anywhere in the terminal
+```zsh
+ahmyth
+```
+
 ## Manual Installation
-
 > 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -57,38 +86,3 @@ npm start
 ```zsh
 npx electron ./app --no-sandbox start
 ```
-
-#
-## Alternative - Auto Installation 
-
-> 1. Git Clone the AhMyth source code.
-```zsh
-git clone https://GitHub.com/Morsmalleo/AhMyth
-```
-
-> 2. Change Directories to the `AhMyth Server` directory.
-```zsh
-cd AhMyth/AhMyth-Server
-```
-
-> 3. Run the `autoinstall` file
-```zsh
-sudo ./autoinstall
-```
-```
-./autoinstall
-```
-
-> 4. Install the python requirements
-```zsh
-pip3 install -r requirements.txt
-```
-
-> 5. Run AhMyth anywhere in the terminal
-```zsh
-ahmyth
-```
-
-
-
-
