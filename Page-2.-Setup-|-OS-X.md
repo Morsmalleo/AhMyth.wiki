@@ -16,6 +16,7 @@ brew install java11
 brew install git
 ```
 - [Zipalign for OS X](https://github.com/maoxm/zipalign)
+(Wait for this one, I'm doing research on how to install zipalign for OSX, hopefully we shouldn't need it because the Signer already has zipalign)
 
 #
 ## Manual Installation
