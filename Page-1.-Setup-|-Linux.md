@@ -1,4 +1,4 @@
-Below is an AhMyth Wiki Setup List containing information on how to set AhMyth up for specific Linux distributions, some Linux setup pages are currently still being written.
+Below is an OS specific List containing information on how to set AhMyth up for specific Linux distributions, some Linux setup pages are currently still being written.
 
 Please find & click the OS that matches your own Linux distribution in order to view the correct setup instructions for you need in order to install and run AhMyth.
 
