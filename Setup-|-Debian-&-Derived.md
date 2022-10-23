@@ -1,5 +1,5 @@
 # Disclaimer
-This Setup Guide is for Debian Linux + other Debian derived distro's such as Ubuntu, Kali, ParrotOS, etc, it will only work for Debian + Debian derived distro's that use APT.
+This Setup Guide is for Debian Linux + other Debian derived distro's such as Ubuntu, Kali, ParrotOS, etc, it will only work for Debian + Debian derived distro's.
 
 # Prerequisites
 1. Java 11 Development Kit [openjdk-11-jdk]
