@@ -5,7 +5,7 @@
 
 - [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
 
-- [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2#install-powershell-using-winget-recommended) - Should already be preinstalled for Every Windows Version after Windows 7 SP1 & Server 2008 R2 SP1
+- [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2#install-powershell-using-winget-recommended) - Should already be preinstalled for Every Windows Version after Windows 7 SP1 & Windows Server 2008 R2 SP1
 #
 
 # Auto Installation
