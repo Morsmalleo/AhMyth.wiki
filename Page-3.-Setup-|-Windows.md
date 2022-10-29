@@ -15,7 +15,10 @@ Coming Soon!
 # Manual Installation
 > 01. Open either `ComManD Prompt` or `PowerShell` and enter the `AhMyth-Server` Directory.
 ```bash
-cd AhMyth\AhMyth-Server
+cd path\to\AhMyth\AhMyth-Server
+```
+```bash
+set-location path/to/AhMyth/AhMyth-Server
 ```
 > 02. Install `electron v11.5.0`
 ```bash
