@@ -23,7 +23,7 @@ When deployed on a target device this tool can be used to access personal inform
 - Device GPS Location – enables the attacker to know the geographical location of the victim.
 
 # Supported Platforms:
-- Windows (Unstable)
+- Windows
   - 7
   - 10 
 - Linux 
