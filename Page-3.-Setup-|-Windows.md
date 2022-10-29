@@ -3,9 +3,9 @@
 
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
 
-- [Python3 & pip3 | Should Come with NodeJS for Windows | Click this incase it wasn't ](https://www.python.org/downloads/release/python-3110/)
+- [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
 
-- [PowerShell | should be preinstalled for Windows | AhMyth depends on this!](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2#install-powershell-using-winget-recommended)
+- [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.2#install-powershell-using-winget-recommended) - Should already be preinstalled for Every Windows Version after Windows 7 SP1 & Server 2008 R2 SP1
 #
 
 # Auto Installation
