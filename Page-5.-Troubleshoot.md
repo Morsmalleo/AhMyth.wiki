@@ -166,4 +166,4 @@ If this is the case then run the command below to fix the issue, zipalign is req
 
 3. You have a broken java installation
 
-If this is the case then you'll need to fix it yourself as this is problem that's not related to AhMyth but your OS.
+If this is the case then you'll need to fix it yourself as this is a problem that's related Operating System itself, not AhMyth.
