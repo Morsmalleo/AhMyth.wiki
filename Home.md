@@ -32,4 +32,4 @@ When deployed on a target device this tool can be used to access personal inform
   - Parrot OS 
   - Arch
 - OS X
-  - macOS (untested)
+  - Catalina 10.15 (untested)
