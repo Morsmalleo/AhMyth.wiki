@@ -34,7 +34,7 @@ npm install -g electron@11.5.0
 ```
 > 03. Change to the `AhMyth-Server` directory
 ```
-cd AhMyth/AhMyth-Server
+cd path/to/AhMyth/AhMyth-Server
 ```
 > 04. Install the python3 requirements
 ```
