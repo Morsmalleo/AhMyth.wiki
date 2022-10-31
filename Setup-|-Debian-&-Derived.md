@@ -26,7 +26,7 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 
 > 2. Change Directories to the `AhMyth Server` directory.
 ```zsh
-cd AhMyth/AhMyth-Server
+cd path/to/AhMyth/AhMyth-Server
 ```
 
 > 3. Run the `autoinstall` file
@@ -71,7 +71,7 @@ npm install -g electron@11.5.0
 
 > 4. Change Directories to the `AhMyth-Server` directory.
 ```zsh
-cd AhMyth/AhMyth-Server
+cd path/to/AhMyth/AhMyth-Server
 ```
 
 > 5. `pip install` the python3 requirements in order to use the *Payload URL Masker*
