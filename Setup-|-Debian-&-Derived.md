@@ -1,8 +1,12 @@
 # Disclaimer
-This Setup Guide is for Debian Linux + other Debian derived distro's such as Ubuntu, Kali, ParrotOS, etc, it will only work for Debian + Debian derived distro's.
+This Setup Guide is for Debian Linux + the following Debian Derived Linux distro's
+- Kali Linux
+- ParrotOS
+- Ubuntu
+- DONT SEE YOUR OS HERE? OPEN AN ISSUE.
 
 # Prerequisites
-1. Java 11 Development Kit (`openjdk-11-jdk`)
+> 1. Java 11 Development Kit (`openjdk-11-jdk`)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
@@ -10,28 +14,28 @@ sudo apt-get install openjdk-11-jdk* -y
 apt-get install openjdk-11-jdk* -y
 ```
 
-2. Git for Linux
+> 2. Git for Linux
 ```zsh
 sudo apt-get install git* -y
 ```
 ```zsh
 apt-get install git* -y
 ```
-3. NodeJS & npm
+> 3. NodeJS & npm
 ```zsh
 sudo apt-get install nodejs npm -y
 ```
 ```zsh
 apt-get install nodejs npm -y
 ```
-4. Python3 & pip3
+> 4. Python3 & pip3
 ```zsh
 sudo apt-get install python3 python3-pip -y
 ```
 ```zsh
 apt-get install python3 python3-pip -y
 ```
-5. *AAPT & android-framework-res*
+> 5. *AAPT & android-framework-res*
 ```zsh
 sudo apt-get install aapt android-framework-res -y
 ```
