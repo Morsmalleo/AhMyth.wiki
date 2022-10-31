@@ -18,7 +18,7 @@ Coming Soon!
 cd path\to\AhMyth\AhMyth-Server
 ```
 ```bash
-set-location path/to/AhMyth/AhMyth-Server
+set-location path\to\AhMyth\AhMyth-Server
 ```
 > 02. Install `electron v11.5.0`
 ```bash
