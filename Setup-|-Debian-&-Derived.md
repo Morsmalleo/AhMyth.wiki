@@ -2,7 +2,7 @@
 This Setup Guide is for Debian Linux + other Debian derived distro's such as Ubuntu, Kali, ParrotOS, etc, it will only work for Debian + Debian derived distro's.
 
 # Prerequisites
-1. Java 11 Development Kit [openjdk-11-jdk]
+1. Java 11 Development Kit (`openjdk-11-jdk`)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
@@ -16,6 +16,27 @@ sudo apt-get install git* -y
 ```
 ```zsh
 apt-get install git* -y
+```
+3. NodeJS & npm
+```zsh
+sudo apt-get install nodejs npm -y
+```
+```zsh
+apt-get install nodejs npm -y
+```
+4. Python3 & pip3
+```zsh
+sudo apt-get install python3 python3-pip -y
+```
+```zsh
+apt-get install python3 python3-pip -y
+```
+5. *AAPT & android-framework-res*
+```zsh
+sudo apt-get install aapt android-framework-res -y
+```
+```zsh
+apt-get install aapt android-framework-res -y
 ```
 
 ## Auto Installation 
@@ -52,34 +73,30 @@ ahmyth
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-
-> 2. Install the AhMyth dependencies
-```zsh
-sudo apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
-```
-```zsh
-apt-get install aapt android-framework-res nodejs npm zipalign python3 python3-pip -y
-```
-
-> 3. Install electron globally
+> 2. Install electron v11.5.0 globally or locally
+##### Globally (Recommended)
 ```zsh
 sudo npm install -g electron@11.5.0
 ```
 ```zsh
 npm install -g electron@11.5.0
 ```
+##### Locally
+```zsh
+npm install electron@11.5.0
+```
 
-> 4. Change Directories to the `AhMyth-Server` directory.
+> 3. Change Directories to the `AhMyth-Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
 
-> 5. `pip install` the python3 requirements in order to use the *Payload URL Masker*
+> 4. `pip install` the python3 requirements in order to use the *Payload URL Masker*
 ```zsh
 pip3 install -r requirements.txt
 ```
 
-> 6. Start AhMyth.
+> 5. Start AhMyth.
 ```zsh
 npm start
 ```
