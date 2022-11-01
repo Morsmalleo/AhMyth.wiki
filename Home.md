@@ -24,7 +24,7 @@ When deployed on a target device this tool can be used to access personal inform
 
 # Supported Platforms:
 - Windows
-  - 7 (after SP1 & 2008 R2 SP1)
+  - 7 (after `SP1` & `Windows Server 2008 R2 SP1`)
   - 10 
 - Linux 
   - Debian
