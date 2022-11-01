@@ -1,4 +1,5 @@
 ### Information
+- [Home](https://github.com/Morsmalleo/AhMyth/wiki)
 - [Dissecting a Rat: Analysis of AhMyth](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Dissecting-a-RAT:-Analysis-of-AhMyth)
 - [User Manual](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual)
 - [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
