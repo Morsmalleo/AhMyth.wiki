@@ -1,5 +1,5 @@
 # Prerequisites
-- [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html) - PC restart Required after installation
+- [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html) - PC restart required after installation!
 
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
 
