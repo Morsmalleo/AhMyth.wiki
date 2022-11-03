@@ -4,6 +4,8 @@
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
 
 - [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
+
+- PC restart required after dependency installations.
 #
 
 # Auto Installation
@@ -26,7 +28,7 @@ npm install electron@11.5.0
 ```bash
 pip3 install -r requirements.txt
 ```
-> 04. Reboot your PC & Start AhMyth
+> 04. Start AhMyth
 ```bash
 npm start
 ```
