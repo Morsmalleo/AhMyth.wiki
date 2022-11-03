@@ -1,5 +1,5 @@
 # Prerequisites
-- [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html) - PC restart required after installation!
+- [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
 
@@ -26,7 +26,7 @@ npm install electron@11.5.0
 ```bash
 pip3 install -r requirements.txt
 ```
-> 04. Start AhMyth
+> 04. Reboot your PC & Start AhMyth
 ```bash
 npm start
 ```
