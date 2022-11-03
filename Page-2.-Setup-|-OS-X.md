@@ -5,11 +5,11 @@
 ```
 - [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
 ```bash
-brew install git
+brew update && brew install git
 ```
 - [NodeJS & npm](https://treehouse.github.io/installation-guides/mac/node-mac.html)
 ```bash
-brew update && brew install node
+brew install node
 ```
 - [Java 11 Development Kit](https://medium.com/@kirebyte/using-homebrew-to-install-java-jdk11-on-macos-2021-4a90aa276f1c)
 ```bash
