@@ -1,11 +1,14 @@
 # Prerequisites
-- [Homebrew](https://brew.sh/)
+- [Xcode & Homebrew](https://brew.sh/)
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+xcode-select --install
 ```
-- [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git)
 ```bash
-brew update && brew install git
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew analytics off
+```
+- [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git) - (Should come with Homebrew installation)
+```bash
+brew install git
 ```
 - [NodeJS & npm](https://treehouse.github.io/installation-guides/mac/node-mac.html)
 ```bash
