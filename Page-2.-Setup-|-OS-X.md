@@ -1,20 +1,21 @@
 # Prerequisites
-- [Xcode & Homebrew](https://brew.sh/)
+- [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/4.html)
 ```bash
 xcode-select --install
 ```
+- [Homebrew](https://brew.sh/)
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew analytics off
 ```
-- [Git for MacOS](https://www.atlassian.com/git/tutorials/install-git) - (Should come with Homebrew installation)
+- [Git for MacOS](https://formulae.brew.sh/formula/git#default) - (Should come with Homebrew)
 ```bash
 brew install git
 ```
-- [NodeJS & npm](https://treehouse.github.io/installation-guides/mac/node-mac.html)
+- [NodeJS & npm](https://formulae.brew.sh/formula/node#default)
 ```bash
 brew install node
 ```
-- [Java 11 Development Kit](https://medium.com/@kirebyte/using-homebrew-to-install-java-jdk11-on-macos-2021-4a90aa276f1c)
+- [Java 11 Development Kit](https://formulae.brew.sh/formula/openjdk@11#default)
 ```bash
 brew install java11
 ```
