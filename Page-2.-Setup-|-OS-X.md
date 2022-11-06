@@ -19,6 +19,10 @@ brew install node
 ```bash
 brew install java11
 ```
+Symlink Java11
+```bash
+sudo ln -sfn /usr/local/opt/openjdk@11/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-11.jdk
+```
 - [Python3](https://programwithus.com/learn/python/install-python3-mac)
 ```bash
 brew install python3
