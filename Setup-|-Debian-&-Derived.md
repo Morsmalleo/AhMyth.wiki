@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="AhMyth/.github/IMG/AhMyth-Banner.png">
-  <img alt="shows the AhMyth-Banner.png on dark colour mode and the AhMyth-Banner-dark.png on light colour mode" src=".github/IMG/AhMyth-Banner-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner.png">
+  <img alt="switches banner from light to dark" src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner-dark.png">
 </picture>
 
 ## Prerequisites
