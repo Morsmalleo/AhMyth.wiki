@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner.png">
+  <img alt="switches banner from light to dark" src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner-dark.png">
+</picture>
+
 # Prerequisites
 - [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/4.html)
 ```bash
@@ -26,7 +31,7 @@ brew install python3
 
 ## Auto Installation
 
-#### Coming soon!
+Coming soon!
 
 ## Manual Installation
 01. **Git clone the source code for AhMyth**
