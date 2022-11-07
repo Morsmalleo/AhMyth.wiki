@@ -4,8 +4,6 @@
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
 
 - [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
-
-- PC restart required after dependency installations.
 #
 
 # Auto Installation
