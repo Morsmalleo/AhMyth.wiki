@@ -1,10 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="AhMyth/.github/IMG/AhMyth-Banner.png">
+  <img alt="shows the AhMyth-Banner.png on dark colour mode and the AhMyth-Banner-dark.png on light colour mode" src=".github/IMG/AhMyth-Banner-dark.png">
+</picture>
 
-
-
-
-
-This Setup Guide works for Debian as well Debian Derived Distro's such as [Kali Linux](www.kali.org) or [ParrotOS](www.parrotsec.org)
-# Prerequisites
+## Prerequisites
 - [Java 11 Development Kik v11.0.16.1](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-debian-11)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
@@ -22,51 +21,53 @@ sudo apt-get install nodejs npm -y
 sudo apt-get install python3 python3-pip -y
 ```
 ## Auto Installation 
-> 1. Git Clone the AhMyth source code.
+1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-> 2. Change Directories to the `AhMyth Server` directory.
+2. Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
-> 3. Run the `autoinstall` file
+3. Run the `autoinstall` file
 ```zsh
 sudo ./autoinstall
 ```
-> 4. Install the python requirements
+4. Install the python requirements
 ```zsh
 pip3 install -r requirements.txt
 ```
-> 5. Run AhMyth anywhere in the terminal
+5. Run AhMyth anywhere in the terminal
 ```zsh
 ahmyth
 ```
 
 ## Manual Installation
-> 1. Git Clone the AhMyth source code.
+1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-> 2. Install `electron v11.5.0` globally using `npm`.
+2. Install `electron v11.5.0` globally using `npm`.
 ```zsh
 sudo npm install -g electron@11.5.0
 ```
 
-> 3. Change Directories to the `AhMyth-Server` directory.
+3. Change Directories to the `AhMyth-Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
 
-> 4. `pip install` the python3 requirements in order to use the *Payload URL Masker* - (Skip This step if you don't want to use it)
+4. `pip install` the python3 requirements in order to use the *Payload URL Masker* - (Skip This step if you don't want to use it)
 ```zsh
 pip3 install -r requirements.txt
 ```
 
-> 5. Start AhMyth.
+5. Start AhMyth.
 ```zsh
 npm start
 ```
 ```zsh
 npx electron ./app --no-sandbox start
 ```
+# Information
+This Setup Guide is for Debian 9 through Debian 11 as well as any Debian Derived Linux Distro that uses *APT (Advanced Package Tool)*
