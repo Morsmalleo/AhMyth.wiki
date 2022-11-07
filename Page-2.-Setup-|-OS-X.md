@@ -15,14 +15,16 @@ brew install git
 ```bash
 brew install node
 ```
+---------------------------
 - [Java 11 Development Kit](https://formulae.brew.sh/formula/openjdk@11#default)
 ```bash
 brew install java11
 ```
-Symlink Java11
+- Symlink Java11 After it's Installation
 ```bash
 sudo ln -sfn /usr/local/opt/openjdk@11/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-11.jdk
 ```
+---------------------------
 - [Python3](https://programwithus.com/learn/python/install-python3-mac)
 ```bash
 brew install python3
