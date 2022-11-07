@@ -1,25 +1,23 @@
-# Disclaimer
-This Setup Guide is for Debian Linux + the following Debian Derived Linux distro's
-- Kali Linux
-- ParrotOS
-- Ubuntu
-- DONT SEE YOUR OS HERE? OPEN AN ISSUE.
 
+
+
+
+
+This Setup Guide works for Debian as well Debian Derived Distro's such as [Kali Linux](www.kali.org) or [ParrotOS](www.parrotsec.org)
 # Prerequisites
-> 1. Java 11 Development Kik 11.0.16.1
+- [Java 11 Development Kik v11.0.16.1](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-debian-11)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
-> 2. Git for Linux
+- [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
 ```zsh
 sudo apt-get install git* -y
 ```
-
-> 3. NodeJS & npm
+- [NodeJS & npm](https://www.vultr.com/docs/how-to-install-node-js--npm-on-debian-11/)
 ```zsh
 sudo apt-get install nodejs npm -y
 ```
-> 4. Python3 & pip3
+- [Python3 & pip3](https://docs.python-guide.org/starting/install3/linux/)
 ```zsh
 sudo apt-get install python3 python3-pip -y
 ```
