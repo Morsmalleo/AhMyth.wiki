@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner.png">
-  <img alt="switches banner from light to dark" src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner-dark.png">
-</picture>
+![OSX-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/OSX-logo.png)
 
 # Prerequisites
 - [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/4.html)
