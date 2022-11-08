@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner.png">
-  <img alt="switches banner from light to dark" src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner-dark.png">
-</picture>
+![Windows-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Windows-logo.jpg)
+
 
 # Prerequisites
 - [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
