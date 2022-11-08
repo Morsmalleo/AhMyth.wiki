@@ -54,3 +54,5 @@ pip3 install -r requirements.txt
 ```
 npm start
 ```
+## Information
+This guide was written for macOS Catalina Up to Big Sur, Monterey remains untested at the present time! If you experience any problems with AhMyth on macOS open an issue ticket about it immediately!
