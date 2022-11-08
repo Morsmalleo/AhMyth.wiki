@@ -6,7 +6,7 @@ Please find & click the OS that matches your own Linux distribution in order to 
 
 If you cannot see your OS in the list below, please inform me by opening a blank non-template issue about it.
 
-- [Debian & Derived](https://github.com/Morsmalleo/AhMyth/wiki/Setup-%7C-Debian-&-Derived)
+- [Debian | Debian Derived](https://github.com/Morsmalleo/AhMyth/wiki/Setup-%7C-Debian-&-Derived)
 - Arch (Coming Soon)
 - Mint (Coming Soon)
 - Devuan (Coming Soon)
