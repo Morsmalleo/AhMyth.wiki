@@ -1,4 +1,4 @@
-![OSX-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/OSX-logo.png)
+![OSX-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Apple-logo.jpg)
 
 # Prerequisites
 - [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/4.html)
