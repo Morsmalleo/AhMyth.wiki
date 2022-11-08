@@ -1,6 +1,6 @@
 Table of Errors
 ===============
-All fixes for these errors must be run inside of the `Linux Terminal`, `macOS Terminal`, `Command Prompt` or `Powershell` over the `AhMyth-Server` directory!
+All fixes for these errors must be run inside of the `Linux Terminal`, `macOS Terminal`, `Command Prompt` or `Powershell` over the `AhMyth/AhMyth-Server` directory!
 <!--ts-->
 
    * [Terminal Errors + Fixes](#terminal-errors--fixes)
