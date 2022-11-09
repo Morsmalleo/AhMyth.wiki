@@ -1,8 +1,8 @@
 ![Linux-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-logo.jpeg)
 
-Below is a list containing information on how to set AhMyth up for specific Linux distributions, some Linux setup pages are currently still being written.
+Below is a list containing information on how to install AhMyth for specific Linux distributions, some Linux setup pages are currently still being written.
 
-Please find & click the OS that matches your own Linux distribution in order to view the correct setup instructions you need to install and run AhMyth.
+Please find & click the OS that matches your own Linux distribution in order to view the correct setup instructions for AhMyth.
 
 If you cannot see your OS in the list below, please inform me by opening a blank non-template issue about it.
 
