@@ -1,4 +1,6 @@
-<img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.png" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.png" align=center width="283" height="283" />
+<p>
+    <img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.png" alt="macOS logo" align=center width="283" height="283" />
+</p>
 
 # Prerequisites
 - [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/4.html)
