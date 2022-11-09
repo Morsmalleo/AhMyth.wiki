@@ -67,4 +67,4 @@ npm start
 npx electron ./app --no-sandbox start
 ```
 # Information
-This Setup Guide is for Debian 9 through Debian 11 as well as any Debian Derived Linux Distro that uses *APT (Advanced Package Tool)*
+This Setup Guide is for Debian OS as well as any Debian Derived Linux Distro that uses *APT (Advanced Package Tool)*
