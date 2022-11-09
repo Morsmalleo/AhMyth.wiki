@@ -1,5 +1,5 @@
-<p>
-    <img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.png" alt="macOS logo" align=center width="283" height="283" />
+<p align="center">
+<img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.png" alt="macOS logo" width="283" height="283" />
 </p>
 
 # Prerequisites
