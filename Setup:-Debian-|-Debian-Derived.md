@@ -17,7 +17,7 @@ sudo apt-get install nodejs npm -y
 ```zsh
 sudo apt-get install python3 python3-pip -y
 ```
-## <div align="center">Auto Installation 📀</div>
+# <div align="center">Auto Installation 📀</div>
 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
