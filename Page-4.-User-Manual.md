@@ -34,7 +34,7 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 5. Click the Red `⚡|Build` Button
 
-If you face problems while building then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
+If you face problems while building then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 #
 
 🪲 Template an Original APK
@@ -60,7 +60,7 @@ You can choose from two binding methods;
 
 6. Click the Green `🔨|Bind` Button.
 
-If you face problems while binding then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.</span>
+If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 #
 
 Payload URL Masker
