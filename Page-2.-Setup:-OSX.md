@@ -2,7 +2,8 @@
 <img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.jpeg" alt="macOS logo" />
 </p>
 
-# Prerequisites
+#
+# <div align="center">Prerequisites</div>
 - [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/4.html)
 ```bash
 xcode-select --install
@@ -28,11 +29,11 @@ brew install java11
 brew install python3
 ```
 
-## Auto Installation
+# <div align="center">Auto Installation</div>
 
 Coming soon!
 
-## Manual Installation
+# <div align="center">Manual Installation</div>
 01. **Git clone the source code for AhMyth**
 ```
 git clone https://github.com/Morsmalleo/AhMyth
@@ -53,5 +54,5 @@ pip3 install -r requirements.txt
 ```
 npm start
 ```
-## Information
+# Information
 This guide was written for macOS Catalina Up to Big Sur, Monterey remains untested at the present time! If you experience any problems with AhMyth on macOS open an issue ticket about it immediately!
