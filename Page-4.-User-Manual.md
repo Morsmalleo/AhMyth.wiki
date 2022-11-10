@@ -32,7 +32,7 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 4. Type your Port number into the *Server Port*  Box. You can choose any port number between *1024 & 65535*
 
-5. Click the <span style="color:red">Red</span> *Build* Button
+5. <span style="color:Red">Click the <em>Red</em> `Build⚡` Button</span>
 
 If you face problems while building then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
 #
@@ -52,13 +52,13 @@ To use an orignal, legit APK as a Template for your next AhMyth payload, all you
 5. Select a Binding Method. 
 
 You can choose from two binding methods;
-
+```
 - On Boot - This method requires the victim device to restart in order for the client to establish a connection to the server upon the infected APK being launched (This binding method is Stable)
 
 - On Launch - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method (this binding method is beta-stable)
+```
 
-6. Click the Green  **Bind** Button
-
+6. <span style="color:Green">Click the <em>Green</em> `Bind 🔨` Button</span>
 If you face problems while binding then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
 #
 
