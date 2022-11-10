@@ -32,7 +32,7 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 4. Type your Port number into the *Server Port*  Box. You can choose any port number between *1024 & 65535*
 
-5. Click the Red *Build* Button
+5. Click the <span style="color:red">Red</span> *Build* Button
 
 If you face problems while building then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
 #
