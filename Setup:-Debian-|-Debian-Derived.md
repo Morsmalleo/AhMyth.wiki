@@ -39,7 +39,7 @@ pip3 install -r requirements.txt
 ahmyth
 ```
 
-# <div align="center">Manual Install</div>
+# <div align="center">Manual Installation</div>
 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
