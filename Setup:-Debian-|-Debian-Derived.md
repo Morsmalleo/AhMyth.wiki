@@ -1,6 +1,6 @@
 ![Debian-logo ](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-logo.jpeg)
-
-# <div align="center">❗Prerequisites❗ </div>
+#
+# <div align="center">Prerequisites</div>
 - [Java 11 Development Kik v11.0.16.1](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-debian-11)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
@@ -17,7 +17,7 @@ sudo apt-get install nodejs npm -y
 ```zsh
 sudo apt-get install python3 python3-pip -y
 ```
-# <div align="center">📀 Auto Installation 📀</div>
+# <div align="center">Auto Installation</div>
 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -39,7 +39,7 @@ pip3 install -r requirements.txt
 ahmyth
 ```
 
-# <div align="center">💿 Manual Install 💿</div>
+# <div align="center">Manual Install</div>
 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -66,5 +66,5 @@ npm start
 ```zsh
 npx electron ./app --no-sandbox start
 ```
-# <div align="center">ℹ️ Information ℹ️</div>
+# <div align="center">Information</div>
 This Setup Guide is for Debian OS as well as any Debian Derived Linux Distro that uses *APT (Advanced Package Tool)*
