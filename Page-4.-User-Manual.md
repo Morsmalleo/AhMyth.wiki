@@ -39,7 +39,7 @@ If you face problems while building then consult the AhMyth Wiki [Troubleshoot](
 
 🪲 Template an Original APK
 ---------------------------
-To Template your next AhMyth payload using an original, legit APK, all you need to do is the following;
+To use an orignal, legit APK as a Template for your next AhMyth payload, all you need to do is the following;
 
 1. In the *APK Builder*  Tab, click the **Bind with another APK**  Check box
 
