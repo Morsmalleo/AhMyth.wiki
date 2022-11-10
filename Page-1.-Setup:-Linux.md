@@ -7,7 +7,7 @@ Below is a list containing information on how to install AhMyth for specific Lin
 Please find & click the OS that matches your own Linux distribution in order to view the correct setup instructions for AhMyth.
 
 If you cannot see your OS in the list below, please inform me by opening a blank non-template issue about it.
-
+#
 - [Debian | Debian Derived](https://github.com/Morsmalleo/AhMyth/wiki/Setup:-Debian-|-Debian-Derived)
 - Arch (Coming Soon)
 - Mint (Coming Soon)
