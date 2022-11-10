@@ -58,7 +58,8 @@ You can choose from two binding methods;
 - On Launch - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method (this binding method is beta-stable)
 ```
 
-6. Click the Green `🔨|Bind` Button
+6. Click the Green `🔨|Bind` Button.
+
 If you face problems while binding then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.</span>
 #
 
