@@ -4,7 +4,7 @@ Table of contents
 <!--ts-->
    * [APK Builder](#APK-builder)
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
-      * [🪲 Templated Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-templated-payload)
+      * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-Original-APK)
    * [Payload URL Masker](#Payload-URL-Masker)
    * [Listening](#Listening)
    * [Victims Lab](#Victims-Lab)
@@ -37,8 +37,8 @@ To build a standalone AhMyth payload, all you need to do is the following;
 If you face problems while building then consult the AhMyth Wiki [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot) page.
 #
 
-🪲 Templated Payload
---------------------
+🪲 Template an Original APK
+---------------------------
 To Template your next AhMyth payload using an original, legit APK, all you need to do is the following;
 
 1. In the *APK Builder*  Tab, click the **Bind with another APK**  Check box
