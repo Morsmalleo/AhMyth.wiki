@@ -4,7 +4,7 @@
 - [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 - [Dissecting a Rat: Analysis of AhMyth](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Dissecting-a-RAT:-Analysis-of-AhMyth)
 ### Setup
+- [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-3.-Setup:-Windows)
+- [OS X](https://github.com/Morsmalleo/AhMyth/wiki/Page-2.-Setup:-OSX)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-1.-Setup:-Linux)
     - [Debian | Debian Derived](https://github.com/Morsmalleo/AhMyth/wiki/Setup:-Debian-%7C-Debian-Derived)
-- [OS X](https://github.com/Morsmalleo/AhMyth/wiki/Page-2.-Setup:-OSX)
-- [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-3.-Setup:-Windows)
