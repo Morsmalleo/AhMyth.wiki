@@ -66,5 +66,5 @@ npm start
 ```zsh
 npx electron ./app --no-sandbox start
 ```
-# ℹ️ Information ℹ️
+# <div align="center">ℹ️ Information ℹ️</div>
 This Setup Guide is for Debian OS as well as any Debian Derived Linux Distro that uses *APT (Advanced Package Tool)*
