@@ -23,6 +23,10 @@ brew install java11
 ```bash
 brew install python3
 ```
+- [Git](https://git-scm.com/download/mac)
+```bash
+brew install git
+```
 
 # <div align="center">Auto Installation</div>
 
