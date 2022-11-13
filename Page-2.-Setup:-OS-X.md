@@ -15,7 +15,7 @@ xcode-select --install
 ```bash
 brew install node
 ```
-- [Java 11 Development Kit](https://formulae.brew.sh/formula/openjdk@11#default)
+- [Java 11 Development Kit v11.0.16.1](https://formulae.brew.sh/formula/openjdk@11#default)
 ```bash
 brew install java11
 ```
