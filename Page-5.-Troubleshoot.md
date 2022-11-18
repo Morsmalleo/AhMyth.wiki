@@ -13,7 +13,7 @@ All fixes for these errors must be run inside of the `Linux Terminal`, `macOS Te
       * [Adding source ip:port failed](#adding-source-ipport-failed)
       * [Decompiling Failed](#decompiling-failed)
       * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
-      * [Cannot find the launcher activity, try the other binding method](#cannot-find-the-launcher-activity-try-the-other-binding-method)
+      * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use This APK as a Template ](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-other-binding-method)
       * [Building Failed](#building-failed)
       * [Signing Failed](#signing-failed)
 
@@ -121,7 +121,7 @@ This happens on *The Launch* Binding option because the Launchable Activity for 
 There's nothing you can do about this other than wait for it to be updated and stabilised, all you can do is use *The Boot* method until it gets fixed.
 #
 
-*Cannot find the launcher activity, try the other binding method*
+*Cannot Find the Launcher Activity in the Manifest, Please try the "On Boot" Method to use this APK as a Template*
 ---------------------------------------
 
 Similar to the problem above, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity"* and you should *"try the other binding method*" instead for a workaround. 
