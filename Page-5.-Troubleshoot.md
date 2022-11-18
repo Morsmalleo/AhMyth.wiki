@@ -13,7 +13,7 @@ All fixes for these errors must be run inside of the `Linux Terminal`, `macOS Te
       * [Adding source ip:port failed](#adding-source-ipport-failed)
       * [Decompiling Failed](#decompiling-failed)
       * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
-      * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use This APK as a Template ](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-other-binding-method)
+      * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use This APK as a Template ](#cannot-find-the-launcher-activity-in-the-manifest-please-try-the-on-boot-method-to-use-this-apk-as-a-template)
       * [Building Failed](#building-failed)
       * [Signing Failed](#signing-failed)
 
