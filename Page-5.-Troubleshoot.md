@@ -157,19 +157,19 @@ If this is the case then you'll need to fix it yourself as this is problem that'
 ----------------
 
 Pretty much the same reasons as above save for one other reason, but the reasons this happens are the following
-
+#
 1. You are running the wrong Java version, when you should be running Java 11.
 
 If this is the case then run the commands below to fix the problem 
 
     apt-get install openjdk-11-jdk* openjdk-11-jre* -y && update-alternatives --config java 
-
+#
 2. You don't have zipalign installed (32bit OS's Only)
 
 If this is the case, then run the command below to fix the issue, zipalign is required because the new signer for AhMyth requires zipalign to operate properly.
 
     apt-get install zipalign* -y
-
+#
 3. You have a broken java installation
 
 If this is the case then you'll need to fix it yourself as this is a problem that's related to your Operating System, not AhMyth.
