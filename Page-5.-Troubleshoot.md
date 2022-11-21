@@ -129,24 +129,24 @@ Similar to the problem above, however this error happens when AhMyth tries to re
 
 *Building Failed*
 -----------------
-This happens because of a few reasons
-
+This happens because of a few reasons, see below for more information.
+#
 1. You are running the wrong Java version, when you should be running Java 11.
 
 If this is the case then run the commands below to fix the problem
 ```bash
 apt-get install openjdk-11-jdk* openjdk-11-jre* -y && update-alternatives --config java
 ```
-
-2. You need to empty the Apktool framework directory
+#
+2. You need to empty the framework directory for AhMyth's Apktool
 ```bash
 java -jar path/to/AhMyth/AhMyth-Server/app/app/Factory/./apktool.jar empty-framework-dir --force
 ```
-
+#
 3. You have a broken java installation
 
 If this is the case then you'll need to fix it yourself as this is problem that's not related to AhMyth but your OS.
-
+#
 4. AhMyth can't build the APK because Apktool is throwing an `Unsigned Short Value error` in which case you'll need to use another APK as a Template until further updates are implemented to fix this.
 
 
