@@ -164,9 +164,9 @@ If this is the case then run the commands below to fix the problem
 
     apt-get install openjdk-11-jdk* openjdk-11-jre* -y && update-alternatives --config java 
 
-2. You don't have zipalign installed
+2. You don't have zipalign installed (32bit OS's Only)
 
-If this is the case then run the command below to fix the issue, zipalign is required because the new signer for AhMyth requires zipalign to operate properly.
+If this is the case, then run the command below to fix the issue, zipalign is required because the new signer for AhMyth requires zipalign to operate properly.
 
     apt-get install zipalign* -y
 
