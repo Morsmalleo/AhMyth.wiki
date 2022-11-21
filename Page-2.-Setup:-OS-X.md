@@ -4,10 +4,11 @@
 
 #
 # <div align="center">Prerequisites</div>
-- [Homebrew](https://brew.sh/)
+- [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
 ```bash
 xcode-select --install
 ```
+- [Homebrew](https://brew.sh/)
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew update && brew analytics off
 ```
