@@ -29,8 +29,8 @@ When deployed on a target device this tool can be used to access personal inform
   - 11 (Untested)
 - Linux 
   - Debian
-  - Kali 
-  - Parrot OS 
+    - Kali 
+    - Parrot OS 
   - Arch
 - OS X
   - Catalina 10.15 (untested)
