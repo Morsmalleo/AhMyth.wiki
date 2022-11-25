@@ -26,11 +26,10 @@ When deployed on a target device this tool can be used to access personal inform
 - Windows
   - 7 (after `Windows 7 SP1`)
   - 10
-  - 11 (Untested)
 - Linux 
   - Debian
     - Kali 
     - Parrot OS 
   - Arch
 - OS X
-  - Catalina 10.15 (untested)
+  - Big Sur
