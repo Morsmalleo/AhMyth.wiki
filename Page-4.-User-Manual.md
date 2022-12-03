@@ -1,11 +1,11 @@
 # <div align="center">Table of contents</div>
 
 <!--ts-->
-   * [APK Builder](#APK-builder)
+   * [APK Builder](#-APK-builder)
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-Original-APK)
    * [🎭 Payload URL Masker](#-payload-urlmasker)
-   * [📟 Listening](#Listening)
+   * [📟 Listening](#-Listening)
    * [🔬 Victims Lab](#-Victims-Lab)
       * [📷 Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-camera-manager)
       * [📂 File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-file-manager)
