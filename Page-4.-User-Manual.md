@@ -1,7 +1,7 @@
 # <div align="center">Table of contents</div>
 
 <!--ts-->
-   * [APK Builder](#-APK-builder)
+   * [APK Builder](#apk-builder)
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-Original-APK)
    * [🎭 Payload URL Masker](#-payload-urlmasker)
