@@ -13,6 +13,8 @@
       * [📍 Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-geolocation-manager)
       * [📝 SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-sms-manager)
       * [👥 Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
+      * [❔ Coming Soon](#coming-soon)
+      * [❔ Coming Soon](#coming-soon)
       
 <!--te-->
 #
