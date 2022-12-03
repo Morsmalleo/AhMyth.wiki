@@ -5,7 +5,7 @@
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-Original-APK)
    * [🎭 Payload URL Masker](#-payload-urlmasker)
-   * [📟 Listening](#-Listening)
+   * [👂 Listening](#-Listening)
    * [🔬 Victims Lab](#-Victims-Lab)
       * [📷 Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-camera-manager)
       * [📂 File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-file-manager)
@@ -87,7 +87,7 @@ To use this feature just do the following;
 7. Wait for the victim to open the link and wait for connection
 #
 
-# <div align="center">📟 Listening</div>
+# <div align="center">👂 Listening</div>
 
 AhMyth is very unique in the sense that it contains a MultiPort Listener which is capable of listening on and receiving multiple connections, from multiple Ports at the same time, all while keeping any of the connections received, alive with one another! 
 
