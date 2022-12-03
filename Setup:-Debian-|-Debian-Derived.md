@@ -1,6 +1,6 @@
 ![Debian-logo ](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-logo.jpeg)
 #
-# <div align="center">Prerequisites</div>
+## <div align="center"><ins>Prerequisites</ins></div>
 - [Java 11 Development Kik v11.0.16.1](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-debian-11)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
@@ -17,7 +17,8 @@ sudo apt-get install nodejs npm -y
 ```zsh
 sudo apt-get install python3 python3-pip -y
 ```
-# <div align="center">Auto Installation</div>
+## <div align="center"><ins>Auto Installation</ins></div>
+
 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -39,7 +40,8 @@ pip3 install -r requirements.txt
 ahmyth
 ```
 
-# <div align="center">Manual Installation</div>
+## <div align="center"><ins>Manual Installation</ins></div>
+
 1. Git Clone the AhMyth source code.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
@@ -48,17 +50,14 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 ```zsh
 sudo npm install -g electron@11.5.0
 ```
-
 3. Change Directories to the `AhMyth-Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
-
 4. `pip install` the python3 requirements in order to use the *Payload URL Masker* - (Skip This step if you don't want to use it)
 ```zsh
 pip3 install -r requirements.txt
 ```
-
 5. Start AhMyth.
 ```zsh
 npm start
@@ -66,5 +65,6 @@ npm start
 ```zsh
 npx electron ./app --no-sandbox start
 ```
-# <div align="center">Information</div>
+## <div align="center"><ins>Information</ins></div>
+
 This Setup Guide is for Debian OS as well as any Debian Derived Linux Distro that uses *APT (Advanced Package Tool)*
