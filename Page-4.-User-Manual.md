@@ -1,5 +1,4 @@
-Table of contents
-=================
+# <div align="center">Table of contents</div>
 
 <!--ts-->
    * [APK Builder](#APK-builder)
@@ -17,11 +16,11 @@ Table of contents
       
 <!--te-->
 #
-APK Builder
-===========
 
-🐞 Standalone Payload
-----------------------
+# <div align="center">APK Builder</div>
+
+### <div align="center"><ins>🐞 Standalone Payload</ins></div>
+
 To build a standalone AhMyth payload, all you need to do is the following;
 
 1. Launch AhMyth
@@ -35,11 +34,12 @@ To build a standalone AhMyth payload, all you need to do is the following;
 5. Click the Red `⚡|Build` Button
 
 If you face problems while building then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
-#
 
-🪲 Template an Original APK
----------------------------
-To use an orignal, legit APK as a Template for your next AhMyth payload, all you need to do is the following;
+<br />
+
+### <div align="center"><ins>🪲 Template an Original APK</ins></div>
+
+To use a legit APK as a Template for your next AhMyth payload, all you need to do is the following;
 
 1. In the *APK Builder*  Tab, click the **Bind with another APK**  Check box
 
@@ -52,19 +52,18 @@ To use an orignal, legit APK as a Template for your next AhMyth payload, all you
 5. Select a Binding Method. 
 
 You can choose from two binding methods;
-```
-- On Boot - This method requires the victim device to restart in order for the client to establish a connection to the server upon the infected APK being launched (This binding method is Stable)
 
-- On Launch - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method (this binding method is beta-stable)
-```
+- On Boot - This method requires the victim device to restart in order for the client to establish a connection to the server upon the infected APK being launched.
+
+- On Launch - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method.
+
 
 6. Click the Green `🔨|Bind` Button.
 
 If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 #
 
-Payload URL Masker
-==================
+# <div align="center">🎭 Payload URL</div><div align="center">Masker</div>
 
 One of the newest features to AhMyth is simple URL masker, dubbed the *Payload URL Masker* because it masks download links to the AhMyth payload in order to remotely install the infected APK.
 
@@ -85,9 +84,9 @@ To use this feature just do the following;
 7. Wait for the victim to open the link and wait for connection
 #
 
-Listening
-=========
-AhMyth is very unique in the sense that it contains a MultiPort Listener (Thanks to AhMyth, Morsmalleo & YagamiLight) which is capable of listening on and receiving multiple connections, from multiple Ports at the same time, all while keeping any of the connections received, alive with one another! 
+# <div align="center">📟 Listening</div>
+
+AhMyth is very unique in the sense that it contains a MultiPort Listener which is capable of listening on and receiving multiple connections, from multiple Ports at the same time, all while keeping any of the connections received, alive with one another! 
 
 Using the MultiPort Listener is very simple.
 
@@ -99,11 +98,11 @@ Standalone payloads will connect straight away, both on Boot and on Launch!
 Bound payloads however, will only connect based on the Binding method you chose.
 #
 
-Victims Lab
-===========
+# <div align="center">🔬 Victims Lab</div>
 
-📷 Camera Manager
------------------
+
+### <div align="center"><ins>📷 Camera Manager</ins></div>
+
 The Camera option in the *Victims Lab*, allows the user to snap photos using the Victim Devices camera without a Preview.
 
 It's simple, to snap photos from the Victim Device, just do the following;
@@ -112,10 +111,10 @@ It's simple, to snap photos from the Victim Device, just do the following;
 
 2. In the Top-middle of the `Camera Tab`, click the small drop menu to select the Camera you want to snap from.
 
-from here you can choose from two options;
+- From here, you can choose two options;
 
-- Front Camera 
-- Back Camera
+  - Front Camera 
+  - Back Camera
 
 3. After selecting the Camera to be used, you can go ahead and click the *Snap* Button.
 
@@ -124,10 +123,7 @@ from here you can choose from two options;
 Do take note that the payload APK must be in use (AKA open and running) for the Camera to work properly, this is not a bug, it's due to One-time Permissions in Android version 9 and up, a way to bypass this will be found for future use!
 #
 
-📂 File Manager
----------------
-
-The file browser is very simple to use! 
+### <div align="center"><ins>📂 File Manager</ins></div>
 
 1. Click the `File Browser` tab next to the `Camera` Tab in the Victims Lab, 
 
@@ -138,8 +134,8 @@ The file browser is very simple to use!
 Take note this feature is still beta, as it only grants access to `storage/emulated/0/`, this will be updated, so be patient!
 #
 
-🎙️ Microphone Manager
----------------------
+### <div align="center"><ins>🎙️ Microphone Manager</ins></div>
+
 To record from the Victim Device Microphone, just do the following
 
 1. Input the amount of seconds to record in the *Duration* box
@@ -149,8 +145,8 @@ To record from the Victim Device Microphone, just do the following
 3. Click the Red *Save* button to save the recording if you wish.
 #
 
-📍 Geolocation Manager
-----------------------
+### <div align="center"><ins>📍 Geolocation Manager</ins></div>
+
 The Geolocation Manager will automatically display the current geographical whereabouts of the victim device while also displaying the Longitude and Latitude of the devices whereabouts in the black Log box.
 
 Take note that the Labs location feature only works when the Victim Device's GPS is turned on.
@@ -158,8 +154,8 @@ Take note that the Labs location feature only works when the Victim Device's GPS
 If the Geolocation Manager fails to find the devices whereabouts, and you know for sure that devices GPS is active, then click the Black *Refresh Button*, if it still fails then open an Issue Ticket.
 #
 
-📝 SMS Manager
---------------
+### <div align="center"><ins>📝 SMS Manager</ins></div>
+
 The SMS manager has 2 features;
 - Sending Messages
 - Reading Messages
@@ -177,8 +173,8 @@ The SMS manager has 2 features;
 3. Click the Red *Save* button to save the message being viewed if you wish.
 #
 
-👥 Contacts Manager
--------------------
+### <div align="center"><ins>👥 Contacts Manager</ins></div>
+
 The Contacts Manager is very simple, to use the contacts manager just do the following; 
 
 1. Click the *Contacts* Tab in the Victims Lab
