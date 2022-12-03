@@ -21,7 +21,7 @@ Once the APK was installed in the phone, it directly tries to establish a TCP co
 
 First packet sent from the phone with a SYN flag was retransmitted 3 times. Afterwards, the connection over TCP was established successfully.
 
-# <div align="center">Protocol Switching. From HTTP to WebSocket</div>
+# <div align="center">Protocol Switching From HTTP to WebSocket</div>
 
 The phone sends its first packet with a HTTP request. Figure 2 shows the content of this packet with a GET request.
 
