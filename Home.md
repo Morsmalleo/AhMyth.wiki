@@ -3,33 +3,33 @@
   <img alt="switches banner from light to dark" src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-Banner-dark.png">
 </picture>
 
-# What is AhMyth?
+# <div align="center">What is AhMyth?</div>
 AhMyth is a powerful open-source [Remote Administration Tool](https://www.checkpoint.com/cyber-hub/threat-prevention/what-is-remote-access-trojan/#:~:text=Remote%20access%20trojans%20(RATs)%20are,Report%20Demo%20Endpoint%20RAT%20Protection) that can be used to access informational data from an android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases it can be used to hack the victim’s microphone and launch recordings, get camera snapshots and also read personal messages on the attacked device.
 
 AhMyth was designed with a [GUI](https://en.m.wikipedia.org/wiki/Graphical_user_interface) interface which makes use of [HTML](https://en.m.wikipedia.org/wiki/HTML) & [CSS](https://en.m.wikipedia.org/wiki/CSS) to render it's Tabs, as well as [JavaScript](https://en.m.wikipedia.org/wiki/JavaScript) to allow the user to control the GUI and it's functions, which makes AhMyth one of the easiest RATs to use. 
 
 As a remote administration tool, AhMyth has two parts which enable it to effectively perform its functions. It has a server-side which acts like a desktop application that is built with [electron framework](https://GitHub.com/electron/electron) which is based on [Node.js](https://nodejs.org/en/) & [Chromium](https://www.chromium.org/chromium-projects/) and is used by the [Atom editor](https://github.com/atom/atom) and many other [apps](https://www.electronjs.org/apps). The server side is used by the attacker as the control panel through which connections are made to the AhMyth software that is installed on the victim’s Android device. The client-side of AhMyth, which is written in [smali](https://github.com/JesusFreke/smali), works as the android application and can be used as a backdoor.
 
-# How it works?
+# <div align="center">How it works?</div>
 For this tool to be used to carry an attack, the client-side must be installed on the targeted Android device. Upon successful installation as well as launch by the victim, the attacker will be able to have a view of the victim's device from the tool's target menu. After this, the attacker simply selects a favorable port from which an attack can be launched and begins to listen on the targeted Android device.
 
 When deployed on a target device this tool can be used to access personal information such as the victim's passwords and call logs. The attacker can also gain access to the victim's browser cookies and know the web pages that have been visited using the device. Apart from allowing an attacker to view the victim's personal messages, AhMyth can also enable messages to be sent from the victim's Android device to another phone without the consent of the victim.
 
-# Features:
+# <div align="center">Features</div>
 - File Manager – allows the attacker to view contents in the target device including the firmware.
 - Remote access to Mic and Camera.
 - Access to Call Logs.
 - SMS access – allows the attacker to read and send messages from the target device.
 - Device GPS Location – enables the attacker to know the geographical location of the victim.
 
-# Supported Platforms:
+# <div align="center">Supported Platforms</div>
 - Windows
-  - 7 (after `Windows 7 SP1`)
+  - 7 (after Windows 7 SP1)
   - 10
 - Linux 
   - Debian
     - Kali 
-    - Parrot OS 
+    - Parrot OS
   - Arch
 - OS X
   - Big Sur
