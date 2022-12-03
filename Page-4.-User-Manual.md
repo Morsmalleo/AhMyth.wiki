@@ -37,6 +37,7 @@ If you face problems while building then consult the AhMyth [Troubleshoot Wiki](
 
 <br />
 
+#
 ### <div align="center"><ins>🪲 Template an Original APK</ins></div>
 
 To use a legit APK as a Template for your next AhMyth payload, all you need to do is the following;
@@ -180,3 +181,9 @@ The Contacts Manager is very simple, to use the contacts manager just do the fol
 1. Click the *Contacts* Tab in the Victims Lab
 
 2. Click the Red *Save* Button to save any number you see.
+#
+
+### <div align="center"><ins>Coming Soon</ins></div>
+#
+
+### <div align="center"><ins>Coming Soon</ins></div>
