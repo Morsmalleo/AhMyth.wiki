@@ -1,4 +1,4 @@
-# RAT Details and Execution Setup
+# <div align="center">RAT Details and Execution Setup</div>
 The goal of each of our RAT experiments is to use the RAT ourselves and to execute every possible action while capturing all traffic and storing all the logs. These RAT captures are functional and were used in real attacks.
 
 The AhMyth RAT is a software package that contains the controller software and builder software to build an APK. It was executed on a Windows 7 virtual machine with Ubuntu 20.04 as a host. The Android Application Package (APK) built by the RAT builder was installed in the Android virtual emulator called Genymotion with Android version 8. 
@@ -21,7 +21,7 @@ Once the APK was installed in the phone, it directly tries to establish a TCP co
 
 First packet sent from the phone with a SYN flag was retransmitted 3 times. Afterwards, the connection over TCP was established successfully.
 
-# Protocol Switching. From HTTP to WebSocket.
+# <div align="center">Protocol Switching. From HTTP to WebSocket</div>
 
 The phone sends its first packet with a HTTP request. Figure 2 shows the content of this packet with a GET request.
 
@@ -233,7 +233,7 @@ The C&C and the phone continue exchanging ‘ping’ and ‘pong’ packets whil
 
 This process of establishing the connection between the phone and the C&C and switching protocols from HTTP to WebSocket was happening every time that the phone got disconnected from the C&C.
 
-# EXAMPLE C&C COMMANDS
+# <div align="center">EXAMPLE C&C COMMANDS</div>
 All the commands sent from the C&C were in plain text using the JSON-encoded format. The phone responded to the C&C command with plain text but masked by the WebSocket protocol.  Figure 17 shows an example of the C&C command ‘Camera List’ that aims to return the list of cameras in the phone.  
 
     42["order",.{"order":"x0000ca","extra":"camList"}]
@@ -309,7 +309,7 @@ Overall, the C&C can control the following managers of the victim’s device:
 
 It means that the C&C has a control over camera, calls, contacts, files, location, microphone and SMS.
 
-# LONG CONNECTION
+# <div align="center">LONG CONNECTION</div>
 Compared to other RATs, AhMyth was acting very unstable. It kept disconnecting and connecting very often. This ended up generating a lot of connections between the phone and the C&C that are short (compared with other RATs that usually have one long connection). Using the Wireshark tool to analyse the traffic (menu “Conversations”, then “Statistics”, then “TCP”), as shown in Figure 22, we can see several connections to the C&C IP address 147.32.83.230 over port 8000/TCP. The longest connection established between the C&C and the phone is 1808.6655 seconds long (approximately 30 minutes).
 
 ![image](https://user-images.githubusercontent.com/64344168/159119510-068ae631-e6f6-47ee-ac66-973548335561.png)
@@ -320,7 +320,7 @@ However, it is important to notice that in this same capture the phone is doing 
 ![image](https://user-images.githubusercontent.com/64344168/159119519-9153c595-d07b-440a-991a-16c9c2247131.png)
 ###### Figure 23. Top connections done by the phone sorted by the duration. The connection to Facebook IP address 157.240.30.34 is the longest.
 
-# Conclusion 
+# <div align="center">Conclusion</div>
 In this blog we have analyzed the network traffic from a phone infected with AhMyth RAT. We were able to decode its connection and found the distinctive features of WebSocket protocol and a  heartbeat. The AhMyth RAT seems to be complex in its communication protocol but it doesn’t seem to be sophisticated in its work.
 
 To summarise, the details found in the network traffic of this RAT are:
@@ -341,5 +341,5 @@ The duration of the connection between the phone and the C&C is supposed to be l
 
 However as of 2021, GitHub user Morsmalleo has changed that, connections are now long and stable.
 
-# Special Thanks
+# <div align="center">Special Thanks</div>
 Big thank you to the author(s) of all this information over at [stratosphereips](https://www.stratosphereips.org/blog/2021/5/6/dissecting-a-rat-analysis-of-the-ahmyth)
