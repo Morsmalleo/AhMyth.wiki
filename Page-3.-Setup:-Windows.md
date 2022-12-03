@@ -1,6 +1,6 @@
 ![Windows-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Windows-logo.jpg)
 #
-### <div align="center"><ins>Prerequisites</ins></div>
+# <div align="center">Prerequisites</div>
 
 - [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 
@@ -9,7 +9,7 @@
 - [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
 #
 
-### <div align="center"><ins>Installation</ins></div>
+# <div align="center">Installation</div>
 
 01. Open either `ComManD Prompt` or `PowerShell` and enter the `AhMyth-Server` Directory.
 ```bash
@@ -32,6 +32,6 @@ npm start
 ```
 #
 
-### <div align="center"><ins>Information</ins></div>
+# <div align="center">Information</div>
 
 This Setup guide was written for Windows 7 through windows 10, Windows 11 remains Untested.
