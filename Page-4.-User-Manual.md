@@ -9,7 +9,7 @@
    * [🔬 Victims Lab](#-Victims-Lab)
       * [📷 Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-camera-manager)
       * [📂 File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-file-manager)
-      * [🎙️ Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-microphone-manager)
+      * [🎙️ Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#%EF%B8%8F-microphone-manager)
       * [📍 Geolocation Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-geolocation-manager)
       * [📝 SMS Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-sms-manager)
       * [👥 Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual#-contacts-manager)
