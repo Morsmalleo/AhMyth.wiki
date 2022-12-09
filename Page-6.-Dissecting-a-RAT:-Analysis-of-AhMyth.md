@@ -339,7 +339,7 @@ Packets sent from the phone are in the plain text, JSON-encoded but masked by th
 
 The duration of the connection between the phone and the C&C is supposed to be long, but due to the RAT code being unstable, the connection breaks often, generating multiple short connections.
 
-However as of 2021, GitHub user [Morsmalleo](GitHub.com/Morsmalleo) along with Github Users [HiddenPirates](GitHub.com/HiddenPirates) and [YagamiLight](GitHub.com/YagamiLight), have changed that, connections are now long and stable, along with other unstable parts of AhMyth being stabilised as well as a broad range of new utilities that were not present in AhMyth before.
+However as of 2021, GitHub user [Morsmalleo](https://GitHub.com/Morsmalleo) along with Github Users [HiddenPirates](https://GitHub.com/HiddenPirates) and [YagamiLight](https://GitHub.com/YagamiLight), have changed that, connections are now long and stable, along with other unstable parts of AhMyth being stabilised as well as a broad range of new utilities that were not present in AhMyth before.
 
 # <div align="center">Special Thanks</div>
 Big thank you to the author(s) of all this information over at [stratosphereips](https://www.stratosphereips.org/blog/2021/5/6/dissecting-a-rat-analysis-of-the-ahmyth)
