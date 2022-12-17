@@ -8,3 +8,4 @@
 - [OS X](https://github.com/Morsmalleo/AhMyth/wiki/Page-2.-Setup:-OS-X)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-1.-Setup:-Linux)
     - [Debian | Debian Derived](https://github.com/Morsmalleo/AhMyth/wiki/Setup:-Debian-%7C-Debian-Derived)
+### Binary Setup
