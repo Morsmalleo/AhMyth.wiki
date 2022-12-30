@@ -10,16 +10,21 @@ sudo apt-get install openjdk-11-jdk* -y
 
 ## <div align="center"><ins>Installation</ins></div>
 
-1.
+1. Download a Binary Release for `AhMyth v1.0-beta.4` for Linux from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases).
 
-2.
+2. Navigate to the location of the newly Downloaded `AhMyth-Setup_64Bit-Linux.deb || AhMyth-Setup_32Bit-Linux.deb`.
 
-3.
-
-4.
+3. Install the Application.
+```zsh
+sudo apt-get install ./AhMyth-Setup_64Bit-Linux.deb
+```
+```zsh
+sudo apt-get install ./AhMyth-Setup_32Bit-Linux.deb
+```
+4. Launch AhMyth from the Desktop Shortcut or from the Applications Menu.
 
 ## <div align="center"><ins>Information</ins></div>
--
+- if any problems with the Linux Binaries for Debian arise then please open an issue ticket immediately 
 
--
+- This setup Guide was written for Debian Linux and other Debian Derived Linux Distro's such as Kali or Parrot.
 
