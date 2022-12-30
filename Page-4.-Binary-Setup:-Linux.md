@@ -3,6 +3,6 @@
 
 
 #
-- [Debian | Derived]()
+- [Debian | Debian Derived]()
 - Arch (Coming Soon)
 - Mint (Coming Soon)
