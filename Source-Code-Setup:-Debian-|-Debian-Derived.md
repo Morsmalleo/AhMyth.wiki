@@ -1,7 +1,7 @@
 ![Debian-logo ](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-logo.jpeg)
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
-- [Java 11 Development Kik v11.0.16.1](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-debian-11)
+- [Java Development Kik v11.0.16.1](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-debian-11)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
