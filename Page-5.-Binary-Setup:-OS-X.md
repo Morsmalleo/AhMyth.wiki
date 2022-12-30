@@ -10,7 +10,7 @@ brew install java11
 
 ## <div align="center"><ins>Installation</ins></div>
 
-1. Download a 64bit or 32bit `.deb` Binary Package for `AhMyth v1.0-beta.4` from the Releases Section.
+1. TODO
 
 2. TODO
 
