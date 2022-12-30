@@ -14,7 +14,7 @@ sudo apt-get install openjdk-11-jdk* -y
 
 2. Navigate to the location of the newly Downloaded `AhMyth-Setup_64Bit-Linux.deb || AhMyth-Setup_32Bit-Linux.deb`.
 
-3. Install the Application.
+3. Install the AhMyth Application Package.
 ```zsh
 sudo apt-get install ./AhMyth-Setup_64Bit-Linux.deb
 ```
