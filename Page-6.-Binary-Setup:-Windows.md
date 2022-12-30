@@ -1,3 +1,5 @@
+![Windows-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Windows-logo.jpg)
+
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
