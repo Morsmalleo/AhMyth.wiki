@@ -4,6 +4,9 @@
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java 11.0.16.1 Development Kit]()
+```zsh
+sudo apt-get install openjdk-11-jdk* -y
+```
 
 ## <div align="center"><ins>Installation</ins></div>
 
