@@ -1,0 +1,18 @@
+## <div align="center"><ins>Prerequisites</ins></div>
+
+- [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+
+## <div align="center"><ins>Installation</ins></div>
+
+1. Download a Binary Release for `AhMyth v1.0-beta.4` for Windows from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases).
+
+2. Navigate to the location of the newly Downloaded `AhMyth-Setup_64Bit-Windows.exe || AhMyth-Setup_32Bit-Windows.exe`.
+
+3. Double Click the Executable to install it.
+
+4. Launch AhMyth from the Desktop Shortcut or from the Windows Start Menu.
+
+## <div align="center"><ins>Information</ins></div>
+- Any problem with the Windows Binaries please open an Issue ticket immediately.
+
+- At the time of this release, Windows 11 remains untested.
