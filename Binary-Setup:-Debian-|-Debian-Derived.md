@@ -7,7 +7,7 @@
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
-- [GNU findUtils (Installed By Default)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
+- [GNU findUtils (Installed By Default for all Linux Distro's)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 ```zsh
 sudo apt-get install findutils* -y
 ```
