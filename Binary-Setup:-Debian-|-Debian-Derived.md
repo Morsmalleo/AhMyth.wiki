@@ -3,7 +3,7 @@
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
-- [Java 11.0.16.1 Development Kit]()
+- [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
