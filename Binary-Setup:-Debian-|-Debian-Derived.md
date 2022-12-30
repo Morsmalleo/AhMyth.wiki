@@ -4,6 +4,7 @@
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
