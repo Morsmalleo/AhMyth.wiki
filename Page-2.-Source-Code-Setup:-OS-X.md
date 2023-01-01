@@ -4,6 +4,8 @@
 
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
+- BSD findUtils (Installed by default for every macOS Release)
+
 - [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
 ```bash
 xcode-select --install
