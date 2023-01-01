@@ -16,6 +16,7 @@ For this tool to be used to carry an attack, the client-side must be installed o
 When deployed on a target device this tool can be used to access personal information such as the victim's passwords and call logs. The attacker can also gain access to the victim's browser cookies and know the web pages that have been visited using the device. Apart from allowing an attacker to view the victim's personal messages, AhMyth can also enable messages to be sent from the victim's Android device to another phone without the consent of the victim.
 
 # <div align="center">Features</div>
+- APK Payload Binder equivalent to that of `msfvenom`.
 - File Manager – allows the attacker to view contents in the target device including the firmware.
 - Remote access to Mic and Camera.
 - Access to Call Logs.
