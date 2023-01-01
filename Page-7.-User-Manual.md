@@ -4,7 +4,9 @@
    * [APK Builder](#apk-builder)
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-Original-APK)
-   * [📶 Configuring Payloads With ngrok](#configuring-payloads-with-ngrok)
+   * [Configuring Payloads With ngrok](#configuring-payloads-with-ngrok)
+      * [📶 LAN operations]()
+      * [🌍 WAN operations]()
    * [🎭 Payload URL Masker](#-payload-urlmasker)
    * [👂 Listening](#-Listening)
    * [🔬 Victims Lab](#-Victims-Lab)
@@ -66,9 +68,9 @@ You can choose from two binding methods;
 If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 #
 
-# <div align="center">📶 Configuring Payloads With ngrok</div>
+# <div align="center">Configuring Payloads With ngrok</div>
 
-### <div align="center"><ins>LAN OPERATIONS (Your Own/Current Network)</ins></div>
+### <div align="center"><ins>📶 LAN OPERATIONS (Your Own/Current Network)</ins></div>
 
 - [X] 01. Launch ngrok with the `tcp` flag followed by your IP address and a port number of your choice, refer to the example below for help.
 ```bash
@@ -84,11 +86,9 @@ ngrok tcp 10.0.2.15:4444
 
 <br>
 
-### <div align="center"><ins>WAN OPERATIONS (Global/Anywhere)</ins></div>
+### <div align="center"><ins>🌍 WAN OPERATIONS (Global)</ins></div>
 
-Assuming everyone already has ngrok ready to go, follow these steps to configure AhMyth with ngrok correctly.
-
-- [X] 01. Launch ngrok with the `tcp` flag followed by your IP address and a port number of your choice, refer to the example below for help.
+- [X] 01. Launch ngrok with the `tcp` flag followed by your IP address and Port `443`, refer to the example below for help.
 ```bash
 ngrok tcp 10.0.2.15:443
 ```
