@@ -16,14 +16,14 @@ sudo apt-get install findutils* -y
 
 1. Download a Binary Release for `AhMyth v1.0-beta.4` for Linux from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases).
 
-2. Navigate to the location of the newly Downloaded `AhMyth-Setup_64Bit-Linux.deb || AhMyth-Setup_32Bit-Linux.deb`.
+2. Navigate to the location of the newly Downloaded `AhMyth-Setup_amd64-Linux.deb || AhMyth-Setup_i386-Linux.deb`.
 
 3. Install the AhMyth Application Package.
 ```zsh
-sudo apt-get install ./AhMyth-Setup_64Bit-Linux.deb
+sudo apt-get install ./AhMyth-Setup_amd64-Linux.deb
 ```
 ```zsh
-sudo apt-get install ./AhMyth-Setup_32Bit-Linux.deb
+sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```
 4. Launch AhMyth from the Desktop Shortcut or from the Applications Menu.
 
