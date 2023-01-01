@@ -4,6 +4,7 @@
    * [APK Builder](#apk-builder)
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-Original-APK)
+   * [📶 Configuring Payloads With ngrok](#configuring-payloads-with-ngrok)
    * [🎭 Payload URL Masker](#-payload-urlmasker)
    * [👂 Listening](#-Listening)
    * [🔬 Victims Lab](#-Victims-Lab)
@@ -37,9 +38,8 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 If you face problems while building then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 
-<br />
+<br>
 
-#
 ### <div align="center"><ins>🪲 Template an Original APK</ins></div>
 
 To use a legit APK as a Template for your next AhMyth payload, all you need to do is the following;
@@ -64,6 +64,55 @@ You can choose from two binding methods;
 6. Click the Green `🔨|Bind` Button.
 
 If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
+#
+
+# <div align="center">Configuring Payloads With ngrok</div>
+
+### <div align="center"><ins>LAN OPERATIONS (Your Own/Current Network)</ins></div>
+
+Assuming everyone already has ngrok ready to go, follow these steps to configure AhMyth with ngrok correctly.
+
+- [X] 01. Launch ngrok with the `tcp` flag followed by your IP address and a port number of your choice, refer to the example below for help.
+```bash
+ngrok tcp 10.0.2.15:4444
+```
+- [X] 02. Once you've done step 1, you'll be greeted with a terminal output, you'll want to focus on the section that looks something like the example below.
+```bash
+0.tcp.ngrok.io:19876 => 10.0.2.15:4444
+```
+- [X] 03. In the example in **Step 2** where it reads `0.tcp.ngrok.io:19876`, this is what your AhMyth Server IP address and Port number will be when we build an AhMyth payload, You'll want to copy `0.tcp.ngrok.io` and paste it in the **Server IP** box in the `APK Builder` and then copy where it reads `19876` and paste it in AhMyth Port box.
+
+- [X] 04. Go ahead and click the Red `⚡ | Build` or Green ` 🔨 | Bind button`
+
+<br>
+
+### <div align="center"><ins>WAN OPERATIONS (Global/Anywhere)</ins></div>
+
+Assuming everyone already has ngrok ready to go, follow these steps to configure AhMyth with ngrok correctly.
+
+- [X] 01. Launch ngrok with the `tcp` flag followed by your IP address and a port number of your choice, refer to the example below for help.
+```bash
+ngrok tcp 10.0.2.15:443
+```
+- [X] 02. Once you've done step 1, you'll be greeted with a terminal output, you'll want to focus on the section that looks something like the example below.
+```bash
+0.tcp.ngrok.io:19876 => 10.0.2.15:443
+```
+- [X] 03. In the example in **Step 2** where it reads `0.tcp.ngrok.io:19876`, this is what your AhMyth Server IP address and Port number will be when we build an AhMyth payload, You'll want to copy `0.tcp.ngrok.io` and paste it in the **Server IP** box in the `APK Builder` and then copy where it reads `19876` and paste it in AhMyth Port box.
+
+- [X] 04. Go ahead and click the Red `⚡ | Build` or Green ` 🔨 | Bind button`
+
+<br>
+
+### <div align="center"><ins>When using ngrok with AhMyth you should...</ins></div>
+
+- Take note that your ngrok terminal outputs will be different to the examples above but the steps will all be the same nonetheless.
+
+- Take note that when using ngrok for WAN operations, the Victim's Android Device needs to have a strong internet connection.
+
+- Take note that when using AhMyth for LAN operations, the Server (Attacker) and Client  (Victim) machines need to be on the same network.
+
+- Take note that WI-FI is required on both the Server (Attackers) Side, and the Client (Victims) side for both LAN and WAN operations to work, regardless if you have used ngrok.
 #
 
 # <div align="center">🎭 Payload URL</div><div align="center">Masker</div>
