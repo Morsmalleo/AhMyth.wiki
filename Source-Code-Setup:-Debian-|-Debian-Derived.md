@@ -5,9 +5,9 @@
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
-- [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
+- [GNU findUtils (Installed By Default for all Linux Distro's)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 ```zsh
-sudo apt-get install git* -y
+sudo apt-get install findutils* -y
 ```
 - [NodeJS & npm](https://www.vultr.com/docs/how-to-install-node-js--npm-on-debian-11/)
 ```zsh
@@ -16,6 +16,10 @@ sudo apt-get install nodejs npm -y
 - [Python3 & pip3](https://docs.python-guide.org/starting/install3/linux/)
 ```zsh
 sudo apt-get install python3 python3-pip -y
+```
+- [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
+```zsh
+sudo apt-get install git* -y
 ```
 ## <div align="center"><ins>Auto Installation</ins></div>
 
