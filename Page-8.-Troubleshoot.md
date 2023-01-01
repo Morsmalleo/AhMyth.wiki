@@ -141,7 +141,7 @@ If this is the case then run the commands below to fix the problem
 apt-get install openjdk-11-jdk* openjdk-11-jre* -y && update-alternatives --config java
 ```
 #
-2. You need to empty the framework directory for AhMyth's Apktool
+2. This should be done automatically, but just in case it's not, you may need to empty the framework directory for AhMyth's Apktool
 ```bash
 java -jar path/to/AhMyth/AhMyth-Server/app/app/Factory/./apktool.jar empty-framework-dir --force
 ```
