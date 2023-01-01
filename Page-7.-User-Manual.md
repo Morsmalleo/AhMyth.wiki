@@ -66,11 +66,9 @@ You can choose from two binding methods;
 If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
 #
 
-# <div align="center">Configuring Payloads With ngrok</div>
+# <div align="center">📶 Configuring Payloads With ngrok</div>
 
 ### <div align="center"><ins>LAN OPERATIONS (Your Own/Current Network)</ins></div>
-
-Assuming everyone already has ngrok ready to go, follow these steps to configure AhMyth with ngrok correctly.
 
 - [X] 01. Launch ngrok with the `tcp` flag followed by your IP address and a port number of your choice, refer to the example below for help.
 ```bash
