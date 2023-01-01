@@ -11,25 +11,14 @@
 
 ## <div align="center"><ins>Installation</ins></div>
 
-01. Open either `ComManD Prompt` or `PowerShell` and enter the `AhMyth-Server` Directory.
-```bash
-cd path\to\AhMyth\AhMyth-Server
-```
-```bash
-set-location path\to\AhMyth\AhMyth-Server
-```
-02. Install `electron v11.5.0`
-```bash
-npm install electron@11.5.0
-```
-03. Install the Python requirements
-```bash
-pip3 install -r requirements.txt
-```
-04. Start AhMyth
-```bash
-npm start
-```
+01. Obtain a copy of AhMyth via `git clone` or Download one as a `.zip` file.
+
+02. Enter the `AhMyth\AhMyth-Server` Directory.
+
+03. Install `electron v11.5.0` and Python requirements by running the `install.bat` file.
+
+04. Start AhMyth by running the `start.bat` file.
+
 #
 
 ## <div align="center"><ins>Information</ins></div>
