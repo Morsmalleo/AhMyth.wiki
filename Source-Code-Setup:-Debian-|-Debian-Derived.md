@@ -1,13 +1,13 @@
 ![Debian-logo ](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-logo.jpeg)
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
-- [Java Development Kik v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
-```zsh
-sudo apt-get install openjdk-11-jdk* -y
-```
 - [GNU findUtils (Installed By Default for all Linux Distro's)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 ```zsh
 sudo apt-get install findutils* -y
+```
+- [Java Development Kik v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+```zsh
+sudo apt-get install openjdk-11-jdk* -y
 ```
 - [NodeJS & npm](https://www.vultr.com/docs/how-to-install-node-js--npm-on-debian-11/)
 ```zsh
