@@ -9,6 +9,9 @@
 - [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
 #
 
+<br>
+</br>
+
 ## <div align="center"><ins>Installation</ins></div>
 
 01. Obtain a copy of AhMyth via `git clone` or Download one as a `.zip` file.
@@ -18,8 +21,10 @@
 03. Install `electron v11.5.0` and Python requirements by running the `install.bat` file.
 
 04. Start AhMyth by running the `start.bat` file.
-
 #
+
+<br>
+</br>
 
 ## <div align="center"><ins>Information</ins></div>
 
