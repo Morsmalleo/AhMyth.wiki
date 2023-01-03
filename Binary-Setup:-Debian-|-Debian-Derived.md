@@ -4,10 +4,12 @@
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+> Required for Decompiling, Building and Signing.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
 - [GNU findUtils (Installed By Default for all Linux Distro's)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
+> Required for the **Binding** feature
 ```zsh
 sudo apt-get install findutils* -y
 ```
