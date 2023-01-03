@@ -6,8 +6,10 @@
 ```bash
 brew install java11
 ```
-- BSD findUtils (Installed By default for every macOS distribution)
-
+#
+- BSD findUtils
+> Installed By default for every macOS distribution
+#
 ## <div align="center"><ins>Installation</ins></div>
 
 1. TODO
