@@ -86,7 +86,8 @@ sudo npm install -g electron@11.0.0
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
-4. `pip install` the python3 requirements in order to use the *Payload URL Masker* - (Skip This step if you don't want to use it)
+4. `pip install` the python3 requirements in order to 
+use the *Payload URL Masker* - (Skip This step as it's currently not operational)
 ```zsh
 pip3 install -r requirements.txt
 ```
