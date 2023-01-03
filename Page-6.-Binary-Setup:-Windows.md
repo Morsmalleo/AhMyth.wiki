@@ -6,6 +6,7 @@
 # 
 - [Powershell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3)
 > Installed by default for every windows release since Windows 7 SP1.
+#
 
 <br>
 </br>
@@ -19,6 +20,7 @@
 3. Double Click the Executable to install it.
 
 4. Launch AhMyth from the Desktop Shortcut or from the Windows Start Menu.
+#
 
 <br>
 </br>
