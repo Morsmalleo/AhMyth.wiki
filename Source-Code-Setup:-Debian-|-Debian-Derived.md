@@ -44,11 +44,12 @@ sudo apt-get install git -y
 
 ## <div align="center"><ins>Auto Installation</ins></div>
 
-1. Git Clone the AhMyth source code.
+1. Download the AhMyth source code as a `.zip` file,
+or use Git Clone.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-2. Change Directories to the `AhMyth Server` directory.
+2. Open a terminal and Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
