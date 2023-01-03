@@ -10,6 +10,10 @@ brew install java11
 - BSD findUtils
 > Installed By default for every macOS distribution
 #
+
+<br>
+</br>
+
 ## <div align="center"><ins>Installation</ins></div>
 
 1. TODO
@@ -19,6 +23,10 @@ brew install java11
 3. TODO
 
 4. Launch AhMyth from the Applications Menu.
+#
+
+<br>
+</br>
 
 ## <div align="center"><ins>Information</ins></div>
 
