@@ -46,11 +46,13 @@ Coming soon!
 
 ## <div align="center"><ins>Manual Installation</ins></div>
 
-01. **Git clone the source code for AhMyth**
+01. **Git clone the source code for AhMyth 
+or download it as a `.zip` file**
 ```
 git clone https://github.com/Morsmalleo/AhMyth
 ```
-02. **Install electron v11.5.0 globally using the `-g` flag**
+02. **Open a terminal or use your current terminal,
+and install electron v11.5.0 globally using the `-g` flag**
 ```
 npm install -g electron@11.5.0
 ```
