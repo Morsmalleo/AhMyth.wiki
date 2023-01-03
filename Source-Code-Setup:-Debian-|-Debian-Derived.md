@@ -16,19 +16,20 @@ sudo apt-get install python3 python3-pip -y
 sudo apt-get install nodejs npm -y
 ```
 #
-- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
-> 64bit Debian & Derivative Distro's don't require this, this is only required for signing on 32bit Debian & Derivative Distro's .
-```zsh
-sudo apt-get install zipalign -y
-```
-#
 - [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 > Should be installed By Default for all Linux Distro's
 ```zsh
 sudo apt-get install findutils* -y
 ```
 #
+- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
+> 64bit Debian & Derivative Distro's don't require this, this is only required for signing on 32bit Debian & Derivative Distro's .
+```zsh
+sudo apt-get install zipalign -y
+```
+#
 - [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
+> Optional
 ```zsh
 sudo apt-get install git -y
 ```
