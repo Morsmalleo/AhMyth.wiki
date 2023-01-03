@@ -49,7 +49,8 @@ or use Git Clone.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-2. Open a terminal and Change Directories to the `AhMyth Server` directory.
+2. Open a terminal or use your current terminal,
+### and Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
@@ -71,11 +72,13 @@ ahmyth
 
 ## <div align="center"><ins>Manual Installation</ins></div>
 
-1. Git Clone the AhMyth source code.
+1. Download the AhMyth source code as a `.zip` file,
+or use Git Clone.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-2. Install `electron v11.5.0` globally using `npm`.
+2. Open a terminal or use your current terminal,
+and install `electron v11.5.0` globally using `npm`.
 ```zsh
 sudo npm install -g electron@11.5.0
 ```
