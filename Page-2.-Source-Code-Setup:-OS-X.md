@@ -40,9 +40,16 @@ brew install python3
 ```bash
 brew install git
 ```
+#
+
+<br>
+</br>
 
 ## <div align="center"><ins>Auto Installation</ins></div>
-Coming soon!
+- Coming soon!
+
+<br>
+</br>
 
 ## <div align="center"><ins>Manual Installation</ins></div>
 
