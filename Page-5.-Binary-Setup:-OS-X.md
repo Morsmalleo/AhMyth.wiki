@@ -6,9 +6,11 @@
 ```bash
 brew install java11
 ```
+> Required for Decompiling, Building and Signing.
 #
-- BSD findUtils
+- BSD findUtils 
 > Installed By default for every macOS distribution
+>> Required for the **Binding** feature
 #
 
 <br>
