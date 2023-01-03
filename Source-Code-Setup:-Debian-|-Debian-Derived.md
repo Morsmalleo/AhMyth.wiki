@@ -50,7 +50,7 @@ or use Git Clone.
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 2. Open a terminal or use your current terminal,
-### and Change Directories to the `AhMyth Server` directory.
+and Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
