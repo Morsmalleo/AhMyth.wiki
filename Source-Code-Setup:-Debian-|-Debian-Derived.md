@@ -1,7 +1,7 @@
 ![Debian-logo ](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-logo.jpeg)
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
-- [Java Development Kik v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 ```zsh
 sudo apt-get install openjdk-11-jdk -y
 ```
