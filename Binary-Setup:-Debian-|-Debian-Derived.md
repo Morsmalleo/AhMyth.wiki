@@ -14,6 +14,7 @@ sudo apt-get install openjdk-11-jdk* -y
 ```zsh
 sudo apt-get install findutils* -y
 ```
+#
 
 <br>
 </br>
@@ -32,6 +33,7 @@ sudo apt-get install ./AhMyth-Setup_amd64-Linux.deb
 sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```
 4. Launch AhMyth from the Desktop Shortcut or from the Applications Menu.
+#
 
 <br>
 </br>
