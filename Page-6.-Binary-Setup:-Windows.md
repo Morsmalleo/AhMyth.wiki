@@ -3,7 +3,9 @@
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
-
+# 
+- [Powershell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3)
+> Installed by default for every windows release since Windows 7 SP1.
 ## <div align="center"><ins>Installation</ins></div>
 
 1. Download a Binary Release for `AhMyth v1.0-beta.4` for Windows from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases).
