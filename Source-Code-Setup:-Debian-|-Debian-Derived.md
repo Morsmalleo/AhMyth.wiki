@@ -36,6 +36,7 @@ sudo apt-get install git -y
 #
 
 <br>
+</br>
 
 ## <div align="center"><ins>Auto Installation</ins></div>
 
@@ -59,6 +60,9 @@ pip3 install -r requirements.txt
 ```zsh
 ahmyth
 ```
+
+<br>
+</br>
 
 ## <div align="center"><ins>Manual Installation</ins></div>
 
@@ -88,6 +92,7 @@ npx electron ./app --no-sandbox start
 #
 
 <br>
+</br>
 
 ## <div align="center"><ins>Information</ins></div>
 
