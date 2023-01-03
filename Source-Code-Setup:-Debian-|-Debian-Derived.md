@@ -78,9 +78,9 @@ or use Git Clone.
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 2. Open a terminal or use your current terminal,
-and install `electron v11.5.0` globally using `npm`.
+and install `electron v11.0.0` globally using `npm`.
 ```zsh
-sudo npm install -g electron@11.5.0
+sudo npm install -g electron@11.0.0
 ```
 3. Change Directories to the `AhMyth-Server` directory.
 ```zsh
