@@ -8,11 +8,15 @@
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
+#
 - [GNU findUtils (Installed By Default for all Linux Distro's)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 > Required for the **Binding** feature
 ```zsh
 sudo apt-get install findutils* -y
 ```
+
+<br>
+</br>
 
 ## <div align="center"><ins>Installation</ins></div>
 
@@ -28,6 +32,9 @@ sudo apt-get install ./AhMyth-Setup_amd64-Linux.deb
 sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```
 4. Launch AhMyth from the Desktop Shortcut or from the Applications Menu.
+
+<br>
+</br>
 
 ## <div align="center"><ins>Information</ins></div>
 - if any problems with the Linux Binaries for Debian arise then please open an issue ticket immediately 
