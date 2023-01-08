@@ -4,7 +4,7 @@
 
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
-- BSD findUtils (Installed by default for every macOS Release)
+- BSD findUtils
 > Required for the **Binding Feature**
 >> Installed by default for every macOS release
 #
