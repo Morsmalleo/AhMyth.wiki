@@ -3,7 +3,7 @@
 All fixes for these errors must be run inside of the `Linux Terminal`, `macOS Terminal`, `Command Prompt` or `Powershell` over the `AhMyth/AhMyth-Server` directory!
 <!--ts-->
 
-   * [Errors & Fixes](#terminal-errors--fixes)
+   * [Errors & Fixes](#-errors--fixes)
       * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
       * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
       * [libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed](#libva-error-usrlibx86_64-linux-gnudriihd_drv_videoso-init-failed)
