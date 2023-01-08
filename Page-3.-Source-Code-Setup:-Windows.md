@@ -3,10 +3,16 @@
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java Development Kit v11.0.16.1](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
-
+> Required for Decompiling, Building and Signing.
+#
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
-
+> Required to run the Application.
+#
 - [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
+> Required to use the Payload URL Masker (Currently not operational)
+#
+- [Powershell]()
+> Required for using the Binding features
 #
 
 <br>
