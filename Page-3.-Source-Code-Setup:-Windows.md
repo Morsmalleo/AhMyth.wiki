@@ -8,9 +8,6 @@
 - [NodeJS & *npm*](https://nodejs.org/en/download/)
 > Required to run the Application.
 #
-- [Python3 & pip3](https://www.python.org/downloads/release/python-3110/)
-> Required to use the Payload URL Masker (Currently not operational)
-#
 - [Powershell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3)
 > Required for using the Binding features
 >> Installed by default since Windows 7 SP1
