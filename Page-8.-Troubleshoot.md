@@ -1,4 +1,4 @@
-# <div align="center"><ins>Troubleshoot Sections</ins></div>
+## <div align="center"><ins>Troubleshoot Sections</ins></div>
 
 The Troubleshoot Bulletins below contain Troubleshoot Sections for fixing errors that arise when running AhMyth using either the Source Code, or the Binary Files.
 
