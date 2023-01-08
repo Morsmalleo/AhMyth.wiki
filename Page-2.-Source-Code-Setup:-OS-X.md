@@ -20,21 +20,25 @@ xcode-select --install
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew update && brew analytics off
 ```
+#
 - [NodeJS & npm](https://formulae.brew.sh/formula/node#default)
 > Required to run and use the Application
 ```bash
 brew install node
 ```
+#
 - [Java Development Kit v11.0.16.1](https://formulae.brew.sh/formula/openjdk@11#default)
 > Required for Decompiling, Building and Signing
 ```bash
 brew install java11
 ```
+#
 - [Python3 & python3-pip](https://programwithus.com/learn/python/install-python3-mac)
 > Required for the Payload URL Masker (currently not operational)
 ```bash
 brew install python3
 ```
+#
 - [Git](https://git-scm.com/download/mac)
 > Installed by default
 ```bash
