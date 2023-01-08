@@ -7,12 +7,6 @@
 sudo apt-get install openjdk-11-jdk -y
 ```
 #
-- [Python3 & pip3](https://docs.python-guide.org/starting/install3/linux/)
-> Required for the Payload URL Masker (currently not operational)
-```zsh
-sudo apt-get install python3 python3-pip -y
-```
-#
 - [NodeJS & npm](https://www.vultr.com/docs/how-to-install-node-js--npm-on-debian-11/)
 > Required to run & use the application
 ```zsh
@@ -27,13 +21,14 @@ sudo apt-get install findutils* -y
 ```
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
-> 64bit Debian & Derivative Distro's don't require this, this is only required for signing on 32bit Debian & Derivative Distro's .
+> Required for Signing.
+>> 32bit (i386) Linux Only.
 ```zsh
 sudo apt-get install zipalign -y
 ```
-#
+## <div align="center"><ins>Optional Prerequisites</ins></div>
 - [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
-> Optional
+> Required for Got Cloning
 ```zsh
 sudo apt-get install git -y
 ```
