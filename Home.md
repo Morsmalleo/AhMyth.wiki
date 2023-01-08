@@ -25,12 +25,17 @@ When deployed on a target device this tool can be used to access personal inform
 
 # <div align="center">Supported Platforms</div>
 - Windows
-  - 7 (after Windows 7 SP1)
+  - 7 (after Win v7 SP1)
   - 10
 - Linux 
   - Debian
+    - Ubuntu
     - Kali 
     - Parrot OS
   - Arch
-- OS X
+    - BlackArch
+  - Mint
+- macOS
+  - Catalina
   - Big Sur
+  - Monterey
