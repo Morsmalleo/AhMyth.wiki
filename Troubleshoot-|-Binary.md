@@ -32,13 +32,13 @@ Remove AhMyth completely and reinstall it following the Binary Setup Instruction
 
 - For Linux based Systems, install the Application using *sudo* and launch the application normally, or install it using the root account and launch it as root.
 
-If the problem still persists then post and issue ticket containing the contents of the "IP:PORT.log" file which becomes generated at `AhMyth/Logs` after this error gets thrown.
+If the problem still persists then post and issue ticket containing the contents of the "*IP:PORT.log* " file which becomes generated at `AhMyth/Logs` after this error gets thrown.
 
 <br></br>
 
 ## <div align="center">Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use this APK as a Template</ins></div>
 
-Similar to the problem above, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity in the Manifest"* and you should *"Please try the On Boot method*" instead for a workaround.
+Similar to the problem above, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity in the Manifest"* and you should *"Please use the On Boot method*" instead for a workaround.
 
 <br></br>
 
@@ -47,7 +47,7 @@ Similar to the problem above, however this error happens when AhMyth tries to re
 This happens because the Main Launcher Activity for the Original APK being bound, has been found by reading the original APK's manifest, but cannot be found anywhere in any the "*smali/smali_classes***"
 directories indicating that it's a weirdly modified APK.
 
-There's nothing you can do about this other than use *The Boot* method.
+There's nothing you can do about this other than use *The Boot* method until further research is conducted into APK's like this.
 
 <br></br>
 
@@ -55,7 +55,7 @@ There's nothing you can do about this other than use *The Boot* method.
 
 This error arises when using the *On Launch* Binding method, this happens because the Main Launcher Activity is not being converted to readable UTF8 format indicating that the APK is highly obfuscated.
 
-There's nothing you can do about this other than use *The Boot* method.
+There's nothing you can do about this other than use *The Boot* method until further research is conducted into APK's like this.
 
 <br></br>
 
