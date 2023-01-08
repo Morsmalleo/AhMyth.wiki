@@ -14,6 +14,12 @@
 - [Powershell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3)
 > Required for using the Binding features
 >> Installed by default since Windows 7 SP1
+
+<br>
+
+## <div align="center"><ins>Optional Prerequisites</ins></div>
+- [Git](https://gitforwindows.org/)
+> Required for Git Cloning
 #
 
 <br>
