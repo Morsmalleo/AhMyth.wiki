@@ -9,7 +9,7 @@
 >> Installed by default for every macOS release
 #
 - [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
-> Required for installing homebrew and other dependencies
+> Required for installing homebrew and it's packages
 from the bash Terminal
 ```bash
 xcode-select --install
