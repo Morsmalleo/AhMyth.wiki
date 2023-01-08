@@ -1,2 +1,2 @@
-- Troubleshoot (Source Code)
+- [Troubleshoot (Source Code)](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%7C-Source-Code)
 - Troubleshoot (Binary)
