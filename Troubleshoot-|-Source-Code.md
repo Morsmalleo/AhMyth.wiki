@@ -11,7 +11,8 @@ All fixes for these errors must be run from either the `Linux/Unix Terminal` or 
       * [Broken AhMyth Interface](#broken-ahmyth-interface)
       * [Decompiling Failed](#decompiling-failed)
       * [Adding Source IP: PORT Failed](#adding-source-ipport-failed)
-      * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use This APK as a Template ](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
+      * [Cannot find the Launcher Activity in the Manifest](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
+      * [Unable to locate the Launcher Activity](#unable-to-locate-the-launcher-activity-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
       * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
       * [Building Failed](#building-failed)
       * [Signing Failed](#signing-failed)
@@ -130,7 +131,7 @@ There's nothing you can do about this other than use *The Boot* method until fur
 
 This error arises when using the *On Launch* Binding method, this happens because the Main Launcher Activity is not being converted to readable UTF8 format indicating that the APK is highly obfuscated.
 
-There's nothing you can do about this other than use *The Boot* method.
+There's nothing you can do about this other than use *The Boot* method until further research is conducted into APK's like this.
 
 <br></br>
 
