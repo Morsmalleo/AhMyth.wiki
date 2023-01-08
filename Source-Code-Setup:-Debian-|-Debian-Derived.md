@@ -26,6 +26,9 @@ sudo apt-get install findutils* -y
 ```zsh
 sudo apt-get install zipalign -y
 ```
+
+<br>
+
 ## <div align="center"><ins>Optional Prerequisites</ins></div>
 - [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
 > Required for Got Cloning
