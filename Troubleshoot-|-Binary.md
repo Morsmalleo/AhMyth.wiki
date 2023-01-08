@@ -3,7 +3,7 @@
 <!--ts-->
  * [Adding Source IP:PORT failed](#adding-source-ipport-failed)
  * [Decompiling Failed](#decompiling-failed)
- * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use This APK as a Template ](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
+ * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use this APK as a Template](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
  * [Unable to Locate the Launcher Activity, Please use a different APK as a Template]() ⬅️ TODO
  * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
  * [Modifying Launcher Activity Failed]() ⬅️ TODO
