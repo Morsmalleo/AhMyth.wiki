@@ -16,8 +16,12 @@ sudo apt-get install findutils* -y
 ```
 #
 - Zipalign
-| Required for Signing
-|| 32bit Linux Only
+```zsh
+sudo apt-get install zipalign -y
+```
+> Required for Signing
+>> 32bit Linux Only
+#
 
 <br>
 </br>
