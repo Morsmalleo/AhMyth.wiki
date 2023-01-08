@@ -2,8 +2,8 @@
 
 <!--ts-->
    * [APK Builder](#apk-builder)
-      * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-standalone-payload)
-      * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#-template-an-original-apk)
+      * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#standalone-payload)
+      * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-User-Manual/#template-an-original-apk)
    * [Configuring Payloads With ngrok](#configuring-payloads-with-ngrok)
       * [📶 LAN operations]()
       * [🌍 WAN operations]()
