@@ -6,7 +6,8 @@
 > Required for Decompiling, Building & Signing.
 # 
 - [Powershell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3)
-> Installed by default for every windows release since Windows 7 SP1.
+> Required for using the **Binding Features**
+>> Installed by default for every windows release since Windows 7 SP1.
 #
 
 <br>
