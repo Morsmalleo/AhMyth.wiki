@@ -26,7 +26,7 @@ When deployed on a target device this tool can be used to access personal inform
 
 # <div align="center">Features</div>
 - APK Payload Binder equivalent to that of `msfvenom`.
-> Capable of Backdooring almost any APK save for some exceptions.
+> Capable of Backdooring almost any APK (save for some exceptions) using the same methods as metasploit's msfvenom.
 #
 - File Manager 
 > Allows the attacker to view contents in the target device including the firmware.
