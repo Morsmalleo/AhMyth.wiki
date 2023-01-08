@@ -9,16 +9,15 @@
 >> Installed by default for every macOS release
 #
 - [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
-> Required for installing homebrew and it's packages
-from the bash Terminal
+> Required for installing software via the bash terminal
 ```bash
 xcode-select --install
 ```
 #
 - [Homebrew](https://brew.sh/)
-> Required for installing Dependencies
+> Required to installing Homebrew
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew update && brew analytics off
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"; brew update; brew analytics off
 ```
 #
 - [NodeJS & npm](https://formulae.brew.sh/formula/node#default)
