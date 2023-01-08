@@ -16,7 +16,7 @@ sudo apt-get install openjdk-11-jdk* -y
 sudo apt-get install findutils* -y
 ```
 #
-- Zipalign
+- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
 ```zsh
 sudo apt-get install zipalign -y
 ```
