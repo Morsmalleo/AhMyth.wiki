@@ -4,9 +4,9 @@
  * [Adding Source IP:PORT failed](#adding-source-ipport-failed)
  * [Decompiling Failed](#decompiling-failed)
  * [Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use this APK as a Template](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
- * [Unable to Locate the Launcher Activity, Please use a different APK as a Template]() ⬅️ TODO
+ * [Unable to Locate the Launcher Activity, Please use a different APK as a Template](#unable-to-locate-the-launcher-activity-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
  * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
- * [Modifying Launcher Activity Failed]() ⬅️ TODO
+ * [Modifying Launcher Activity Failed](#modifying-launcher-activity-failed)
  * [Building Failed](#building-failed)
  * [Signing Failed](#signing-failed)
 <!--te-->
@@ -42,11 +42,28 @@ Similar to the problem above, however this error happens when AhMyth tries to re
 
 <br></br>
 
-## <div align="center"><ins>Reading Launcher Activity Failed</ins></div>
+## <div align="center">Unable to locate the Launcher Activity, Please use the "On Boot" Method to use this APK as a Template</ins></div>
 
-This happens on *The Launch* Binding option because the Launchable Activity for the Original APK being bound, has been found by reading the original APK's manifest, but cannot be found in anywhere in the *Smali* directories indicating that it's a weirdly modified APK.
+This happens because the Main Launcher Activity for the Original APK being bound, has been found by reading the original APK's manifest, but cannot be found anywhere in any the "*smali/smali_classes***"
+directories indicating that it's a weirdly modified APK.
 
 There's nothing you can do about this other than use *The Boot* method.
+
+<br></br>
+
+## <div align="center"><ins>Reading Launcher Activity Failed</ins></div>
+
+This error arises when using the *On Launch* Binding method, this happens because the Main Launcher Activity is not being converted to readable UTF8 format indicating that the APK is highly obfuscated.
+
+There's nothing you can do about this other than use *The Boot* method.
+
+<br></br>
+
+## <div align="center"><ins>Modifying Launcher Activity Failed</ins></div>
+
+This error is quite a rare one as of AhMyth v1.0-beta.4, however if this error were to arise, it would be when using the *On Launch* Binding method because there is no point in the Launcher Activity with the string `return-void`, which is mostly never the case.
+
+If this error ever does arise, then please open an issue ticket about it immediately, otherwise there's nothing you can do about this other than use *The Boot* method for the time being.
 
 <br></br>
 
