@@ -5,7 +5,7 @@
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
 - BSD findUtils
-> Required for the **Binding Feature**
+> Required for using the **Binding Features**
 >> Installed by default for every macOS release
 #
 - [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
