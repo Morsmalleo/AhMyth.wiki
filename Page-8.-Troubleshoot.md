@@ -1,8 +1,8 @@
-## <div align="center"><ins>Troubelshoot</ins></div>
+## <div align="center"><ins>Troubleshoot</ins></div>
 
 Below is a small list containing Troubleshoot Sections for fixing errors that arise with either the Source Code, or Binaries for AhMyth.
 
-If you are experiencing errors while running using the Source Code, click the First Troubleshoot Bulletin.
+If you are experiencing errors while running AhMyth using the Source Code, click the First Troubleshoot Bulletin.
 
 If your are experiencing errors while running AhMyth using the Binary files, click the Second Troubleshoot Bulletin
 
