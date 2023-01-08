@@ -15,6 +15,9 @@ sudo apt-get install openjdk-11-jdk* -y
 sudo apt-get install findutils* -y
 ```
 #
+- Zipalign
+| Required for Signing
+|| 32bit Linux Only
 
 <br>
 </br>
