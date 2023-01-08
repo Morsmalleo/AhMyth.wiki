@@ -32,15 +32,14 @@ brew install node
 ```bash
 brew install java11
 ```
-#
-- [Python3 & python3-pip](https://programwithus.com/learn/python/install-python3-mac)
-> Required for the Payload URL Masker (currently not operational)
-```bash
-brew install python3
-```
-#
+
+<br>
+
+
+## <div align="center"><ins>Optional Prerequisites</ins></div>
 - [Git](https://git-scm.com/download/mac)
-> Installed by default
+> Required for Git Cloning 
+>> Most likely Installed by default
 ```bash
 brew install git
 ```
