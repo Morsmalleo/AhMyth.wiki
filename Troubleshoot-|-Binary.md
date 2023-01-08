@@ -18,9 +18,9 @@ This is happening because You've installed AhMyth with administrator privileges 
 
 Remove AhMyth completely and reinstall it following the Binary Setup Instructions while maintaining the correct privilege escalation.
 
-- For Windows if you install the Apication as an Administrator, you'll need to Launch the Application as an Administrator and Vice Versa
+- For Windows if you install the Application as an Administrator, you'll need to Launch the Application as an Administrator and Vice Versa
 
-- For Linux based Systems, install the application using *sudo* or default *root account*
+- For Linux based Systems, install the Application using *sudo* or default *root account*
 
 If the problem still persists then post and issue ticket containing the contents of the "IP:PORT.log" file which becomes generated at `AhMyth/Logs` after this error gets thrown.
 
