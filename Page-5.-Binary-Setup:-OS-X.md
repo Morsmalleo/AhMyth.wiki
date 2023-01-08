@@ -9,8 +9,8 @@ brew install java11
 > Required for Decompiling, Building and Signing.
 #
 - BSD findUtils 
-> Installed By default for every macOS distribution
->> Required for the **Binding** feature
+> Required for using the **Binding Features**
+>> Installed By default for every macOS distribution
 #
 
 <br>
