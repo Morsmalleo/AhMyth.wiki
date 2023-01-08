@@ -9,8 +9,9 @@
 sudo apt-get install openjdk-11-jdk* -y
 ```
 #
-- [GNU findUtils (Installed By Default for all Linux Distro's)](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
+- [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 > Required for the **Binding** feature
+>> Installed By Default for all GNU/Linux Distro's
 ```zsh
 sudo apt-get install findutils* -y
 ```
