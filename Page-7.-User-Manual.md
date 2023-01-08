@@ -38,7 +38,7 @@ To build a standalone AhMyth payload, all you need to do is the following;
 
 5. Click the Red `⚡|Build` Button
 
-If you face problems while building then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
+If you face problems while building then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-8.-Troubleshoot)
 
 <br>
 
@@ -65,7 +65,7 @@ You can choose from two binding methods;
 
 6. Click the Green `🔨|Bind` Button.
 
-If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot)
+If you face problems while binding then consult the AhMyth [Troubleshoot Wiki](https://github.com/Morsmalleo/AhMyth/wiki/Page-8.-Troubleshoot)
 #
 
 # <div align="center">Configuring Payloads With ngrok</div>
