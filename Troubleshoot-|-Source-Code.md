@@ -71,7 +71,7 @@ Removing either one will fix the problem, but it is recommended that you remove 
 
 This error is seen a lot when it comes to using a more recent version of electron in Virtual Machines, when facing this terminal error, you will also experience a broken AhMyth interface. 
 
-Users facing this error will need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null) 
+Users facing this error will need to refer to the [libva error: vaGetDriverNameByIndex error fix](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null) 
 in order to resolve it until I can figure out what causes the error so it can be fixed.
 
 <br></br>
@@ -80,11 +80,11 @@ in order to resolve it until I can figure out what causes the error so it can be
 
 This usually happens because of three reasons 
 
-A. You have the wrong electron version installed in which case you need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
+A. You have the wrong electron version installed in which case you need to refer to the [libva error: vaGetDriverNameByIndex error fix](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
 
 B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
 
-C. You are running a more recent version of electron inside a Virtual Machine, in which case you'll need to refer to the [libva error: vaGetDriverNameByIndex error fix](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Troubleshoot#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
+C. You are running a more recent version of electron inside a Virtual Machine, in which case you'll need to refer to the [libva error: vaGetDriverNameByIndex error fix](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
 
 <br></br>
 
