@@ -38,7 +38,7 @@ If the problem still persists then post and issue ticket containing the contents
 
 ## <div align="center">Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use this APK as a Template</ins></div>
 
-Similar to the problem above, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity in the Manifest"* and you should *"Please use the On Boot method*" instead for a workaround.
+Similar to the problem below, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity in the Manifest"* and you should *"Please use the On Boot method*" instead for a workaround.
 
 <br></br>
 
