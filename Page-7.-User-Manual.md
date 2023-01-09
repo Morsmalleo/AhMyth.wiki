@@ -211,16 +211,16 @@ The SMS manager has 2 features;
 - Reading Messages
 
 #### Sending Messages:
-1. Input the message to be sent into the Large message box 
+1. In the *"Send SMS"* Tab, type out the message to be sent into the Large Blank Message Box 
 
-2. Input the number the message will be sent to, then click the *Send* button
+2. Input the Phone Number the message will be sent to, then click the *"Send"* button
 
 #### Reading Messages:
-1. Click the *Read* Tab within the SMS tab in the Victims Lab
+1. Click the *"SMS List"* Tab within the SMS tab in the Victims Lab
 
 2. Click any of the messages you see to read them
 
-3. Click the Red *Save* button to save the message being viewed if you wish.
+3. Click the Red *"Save"* button to save the message being viewed if you wish.
 #
 
 ### <div align="center"><ins>👥 Contacts Manager</ins></div>
