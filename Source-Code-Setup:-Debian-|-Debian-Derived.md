@@ -31,7 +31,7 @@ sudo apt-get install zipalign -y
 
 ## <div align="center"><ins>Optional Prerequisites</ins></div>
 - [Git](https://www.fosslinux.com/64522/install-git-debian-linux.htm)
-> Required for Got Cloning
+> Required for Git Cloning
 ```zsh
 sudo apt-get install git -y
 ```
