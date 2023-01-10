@@ -60,14 +60,13 @@ or use Git Clone to obtain a copy.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-2. Open a new terminal (or use your current terminal if you used Git Clone),
-and Change Directories to the `AhMyth Server` directory.
+02. **Open a new terminal (or use your current terminal if you used Git Clone) and install the electron v11.5.0 globally using the `-g` flag**
+```
+npm install -g electron@11.5.0
+```
+03. Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
-```
-03. **Install the python3 requirements**
-```
-pip3 install -r requirements.txt
 ```
 04. **Start AhMyth**
 ```
