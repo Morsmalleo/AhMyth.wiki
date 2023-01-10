@@ -43,24 +43,20 @@ sudo apt-get install git -y
 ## <div align="center"><ins>Auto Installation</ins></div>
 
 1. Download the AhMyth source code as a `.zip` file,
-or use Git Clone.
+or use Git Clone to obtain a copy.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-2. Open a terminal or use your current terminal,
+2. Open a new terminal (or use your current terminal if you used Git Clone),
 and Change Directories to the `AhMyth Server` directory.
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
-3. Run the `autoinstall` file
+3. Run the `autoinstall` file to automatically install AhMyth and it's dependencies.
 ```zsh
 sudo ./autoinstall
 ```
-4. Install the python requirements
-```zsh
-pip3 install -r requirements.txt
-```
-5. Run AhMyth anywhere in the terminal
+4. Run AhMyth anywhere in the terminal with the AhMyth system shortcut
 ```zsh
 ahmyth
 ```
@@ -84,12 +80,7 @@ sudo npm install -g electron@11.0.0
 ```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
-4. `pip install` the python3 requirements in order to 
-use the *Payload URL Masker* - (Skip This step as it's currently not operational)
-```zsh
-pip3 install -r requirements.txt
-```
-5. Start AhMyth.
+4. Start AhMyth.
 ```zsh
 npm start
 ```
