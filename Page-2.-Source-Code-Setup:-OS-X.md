@@ -55,28 +55,27 @@ brew install git
 
 ## <div align="center"><ins>Manual Installation</ins></div>
 
-01. **Git clone the source code for AhMyth 
-or download it as a `.zip` file**
+1. Download the AhMyth source code as a `.zip` file,
+or use Git Clone to obtain a copy.
+```zsh
+git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-git clone https://github.com/Morsmalleo/AhMyth
-```
-02. **Open a terminal or use your current terminal,
-and install electron v11.5.0 globally using the `-g` flag**
-```
-npm install -g electron@11.5.0
-```
-03. **Change to the `AhMyth-Server` directory**
-```
+2. Open a new terminal (or use your current terminal if you used Git Clone),
+and Change Directories to the `AhMyth Server` directory.
+```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
-04. **Install the python3 requirements**
+03. **Install the python3 requirements**
 ```
 pip3 install -r requirements.txt
 ```
-05. **Start AhMyth**
+04. **Start AhMyth**
 ```
 npm start
 ```
 ## <div align="center"><ins>Information</ins></div>
 
-This guide was written for macOS Big Sur, Monterey remains untested at the present time! If you experience any problems with AhMyth on macOS open an issue ticket about it immediately!
+- If you experience any problems with AhMyth on macOS open an issue ticket about it immediately!
+
+- This guide was written for macOS, Catalina through Monterey.
+
