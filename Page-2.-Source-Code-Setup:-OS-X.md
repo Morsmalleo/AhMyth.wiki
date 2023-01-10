@@ -60,7 +60,7 @@ or use Git Clone to obtain a copy.
 ```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-02. **Open a new terminal (or use your current terminal if you used Git Clone) and install the electron v11.5.0 globally using the `-g` flag**
+02. **Open a new terminal (or use your current terminal if you used Git Clone) and install electron v11.5.0 globally using the `-g` flag**
 ```
 npm install -g electron@11.5.0
 ```
