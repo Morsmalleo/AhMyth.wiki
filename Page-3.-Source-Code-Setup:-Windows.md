@@ -28,7 +28,7 @@
 
 02. Enter the `AhMyth\AhMyth-Server` Directory.
 
-03. Install `electron v11.5.0` and Python requirements by running the `install.bat` file.
+03. Install `electron v11.5.0` by running the `install.bat` file.
 
 04. Start AhMyth by running the `start.bat` file.
 #
