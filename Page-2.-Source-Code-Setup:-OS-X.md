@@ -15,7 +15,7 @@ xcode-select --install
 ```
 #
 - [Homebrew](https://brew.sh/)
-> Required to installing Homebrew
+> Required for installing Homebrew
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"; brew update; brew analytics off
 ```
