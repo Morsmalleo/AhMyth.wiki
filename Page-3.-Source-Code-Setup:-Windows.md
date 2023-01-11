@@ -38,4 +38,4 @@
 
 ## <div align="center"><ins>Information</ins></div>
 
-This Setup guide was written for Windows 7 through windows 10, Windows 11 remains Untested.
+This Setup guide was written for Windows 7 through windows 11.
