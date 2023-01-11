@@ -30,4 +30,4 @@
 ## <div align="center"><ins>Information</ins></div>
 - Any problem with the Windows Binaries please open an Issue ticket immediately.
 
-- At the time of this release, Windows 11 remains untested.
+- This Setup page was written for Windows 7 through Windows 11.
