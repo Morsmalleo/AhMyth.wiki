@@ -1,4 +1,4 @@
-![ParrotOS-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/ParrotOS-logo.jpeg)
+![ParrotOS-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/ParrotOS-Logo.jpeg)
 #
 
 ## <div align="center"><ins>Prerequisites</ins></div>
