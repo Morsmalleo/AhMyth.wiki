@@ -9,7 +9,7 @@
 sudo apt-get install openjdk-11-jdk* -y
 ```
 #
-- [NodeJS & npm](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [NodeJS & npm](https://nodejs.org/en/download/package-manager/)
 > Required to run the Application.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
