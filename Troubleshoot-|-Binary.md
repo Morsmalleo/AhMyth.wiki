@@ -44,8 +44,8 @@ Similar to the problem below, however this error happens when AhMyth tries to re
 
 ## <div align="center">Unable to locate the Launcher Activity, Please use the "On Boot" Method to use this APK as a Template</ins></div>
 
-This happens because the Main Launcher Activity for the Original APK being bound, has been found by reading the original APK's manifest, but cannot be found anywhere in any the "*smali/smali_classes***"
-directories indicating that it's a weirdly modified APK.
+This happens because the Main Launcher Activity for the Original APK being bound, has been found by reading the original APK's manifest, but cannot be found anywhere in the "*smali*" directory, nor any of the "*smali_classes*"
+directories, indicating that it's a weirdly modified APK.
 
 There's nothing you can do about this other than use *The Boot* method until further research is conducted into APK's like this.
 
