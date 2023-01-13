@@ -8,9 +8,9 @@ If you cannot see your OS in the list below, please inform me by opening a blank
 
 #
 - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-GNU-Linux)
-  - [Ubuntu]()
-  - [Kali Linux]()
-  - [Parrot OS]()
+  - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Ubuntu-GNU-Linux)
+  - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Kali-Linux)
+  - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Parrot-OS)
 - Arch (Coming Soon)
   - BlackArch (Coming Soon)
 - Mint (Coming Soon)
