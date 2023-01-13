@@ -14,4 +14,4 @@
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Binary-Setup:-Windows)
 - [OS X (Being Written)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-OS-X)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-Binary-Setup:-Linux)
-   - [Debian | Debian Derived](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-%7C-Debian-Derived)
+   - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-%7C-Debian-Derived)
