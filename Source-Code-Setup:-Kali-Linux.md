@@ -34,7 +34,7 @@ sudo apt-get install zipalign -y
 </br>
 
 ## <div align="center"><ins>Optional Prerequisites</ins></div>
-- [Git]()
+- [Git](https://git-scm.com/download/linux)
 > Required for Git Cloning
 ```zsh
 sudo apt-get install git -y
