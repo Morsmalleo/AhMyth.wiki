@@ -11,17 +11,17 @@ sudo apt-get install openjdk-11-jdk* -y
 #
 - [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 > Required for the **Binding** feature
->> Installed By Default for all GNU/Linux Distro's
+>> Installed By Default
 ```zsh
 sudo apt-get install findutils* -y
 ```
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
+> Required for Signing
+>> 32bit Linux Only
 ```zsh
 sudo apt-get install zipalign -y
 ```
-> Required for Signing
->> 32bit Linux Only
 #
 
 <br>
