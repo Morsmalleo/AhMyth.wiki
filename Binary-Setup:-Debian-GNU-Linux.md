@@ -49,5 +49,5 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ## <div align="center"><ins>Information</ins></div>
 - if any problems with the Linux Binaries for Debian arise then please open an issue ticket immediately 
 
-- This setup Guide was written for Debian Linux and other Debian Derived Linux Distro's such as Kali or Parrot.
+- This setup Guide was written for Debian GNU/Linux.
 
