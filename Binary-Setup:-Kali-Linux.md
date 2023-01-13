@@ -1,4 +1,4 @@
-![Kali-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Kali-logo.jpeg)
+![Kali-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Kali-Logo.jpeg)
 #
 
 ## <div align="center"><ins>Prerequisites</ins></div>
