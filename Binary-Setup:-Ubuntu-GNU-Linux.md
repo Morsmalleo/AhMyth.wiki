@@ -1,4 +1,4 @@
-![Ubuntu-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Ubuntu-logo.jpeg)
+![Ubuntu-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Ubuntu-Logo.jpeg)
 #
 
 ## <div align="center"><ins>Prerequisites</ins></div>
