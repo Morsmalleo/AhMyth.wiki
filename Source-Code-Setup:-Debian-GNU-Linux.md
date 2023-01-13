@@ -46,7 +46,7 @@ sudo apt-get install git -y
 
 ## <div align="center"><ins>Auto Installation</ins></div>
 
-1. Download a copy of the AhMyth source code as a `.zip` archive or use Git clone to obtain a copy.
+1. Download a copy of the AhMyth source code as a `.zip` archive or use `git clone` to obtain a copy.
 ```bash
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
