@@ -17,11 +17,11 @@ sudo apt-get install findutils* -y
 ```
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
+> Required for Signing
+>> 32bit Linux Only
 ```zsh
 sudo apt-get install zipalign -y
 ```
-> Required for Signing
->> 32bit Linux Only
 #
 
 <br>
