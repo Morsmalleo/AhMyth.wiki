@@ -9,7 +9,7 @@ Please find & click the OS that matches your own Linux distribution in order to 
 If you cannot see your OS in the list below, please inform me by opening a blank non-template issue about it.
 #
 - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Debian-GNU-Linux)
-  - [Ubuntu]()
+  - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Ubuntu-GNU-Linux)
   - [Kali Linux]()
   - [Parrot OS]()
 - Arch (Coming Soon)
