@@ -1,4 +1,4 @@
-![Debian-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-logo.jpeg)
+![Kali-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Kali-logo.jpeg)
 #
 
 ## <div align="center"><ins>Prerequisites</ins></div>
