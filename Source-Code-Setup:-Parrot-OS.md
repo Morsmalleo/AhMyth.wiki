@@ -102,4 +102,4 @@ npx electron ./app --no-sandbox start
 ## <div align="center"><ins>Information</ins></div>
 - if any problems with the Linux Binaries for Parrot arise then please open an issue ticket immediately.
 
-- This setup Guide was written for Parrot OS, a derivative of Debian GNU/Linux.
+- This setup Guide was written for Parrot OS, a Penetration Testing derivative of Debian GNU/Linux and competitor to Kali Linux.
