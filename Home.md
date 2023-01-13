@@ -56,7 +56,7 @@ When deployed on a target device this tool can be used to access personal inform
     - Kali 
     - Parrot OS
   - Arch
-    - BlackArch
+    - BlackArch 
   - Mint
 - macOS
   - Catalina
