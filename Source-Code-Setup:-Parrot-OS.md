@@ -9,7 +9,7 @@
 sudo apt-get install openjdk-11-jdk* -y
 ```
 #
-- [NodeJS & npm](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [NodeJS & npm](https://nodejs.org/en/download/package-manager/)
 > Required to run the Application.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
@@ -34,7 +34,7 @@ sudo apt-get install zipalign -y
 </br>
 
 ## <div align="center"><ins>Optional Prerequisites</ins></div>
-- [Git]()
+- [Git](https://git-scm.com/download/linux)
 > Required for Git Cloning
 ```zsh
 sudo apt-get install git -y
