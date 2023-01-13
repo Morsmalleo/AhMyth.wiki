@@ -55,22 +55,27 @@ brew install git
 
 ## <div align="center"><ins>Manual Installation</ins></div>
 
-1. Download the AhMyth source code as a `.zip` file,
-or use Git Clone to obtain a copy.
-```zsh
+1. Download a copy of the AhMyth source code as a `.zip` archive or use `git clone` to obtain a copy.
+```bash
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
-2. Open a new terminal (or use your current terminal if you used Git Clone), and install *electron v11.0.0* globally using `npm`
-```zsh
-npm install -g electron@11.0.0
-```
-3. Change Directories to the `AhMyth Server` directory.
-```zsh
+#
+2. Open up a new terminal (or use your current terminal if you used `git clone`) and change directories to the `AhMyth/AhMyth-Server` directory
+```bash
 cd path/to/AhMyth/AhMyth-Server
 ```
-04. **Start AhMyth**
+#
+3. Install electron v11.0.0 locally inside the `AhMyth-Server` directory using `npm`
+```zsh
+npm install electron@11.0.0
 ```
+#
+4. Launch AhMyth using `npm`.
+```bash
 npm start
+```
+```bash
+npx electron ./app --no-sandbox start
 ```
 ## <div align="center"><ins>Information</ins></div>
 
