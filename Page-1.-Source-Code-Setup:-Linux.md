@@ -13,5 +13,5 @@ If you cannot see your OS in the list below, please inform me by opening a blank
   - [Kali Linux]()
   - [Parrot OS]()
 - Arch (Coming Soon)
+  - BlackArch (Coming Soon)
 - Mint (Coming Soon)
-#
