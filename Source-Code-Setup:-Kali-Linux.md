@@ -47,22 +47,22 @@ sudo apt-get install git -y
 ## <div align="center"><ins>Auto Installation</ins></div>
 
 1. Download a copy of the AhMyth source code as a `.zip` archive or use `git clone` to obtain a copy.
-```bash
+```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 #
 2. Open up a New terminal (or use your current terminal if you used `git clone`) and change directories to the `AhMyth/AhMyth-Server` directory
-```bash
+```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
 #
 3. Run the `autoinstall` file
-```bash
+```zsh
 sudo ./autoinstall
 ```
 #
 4. Launch AhMyth using either the System Shortcut command below created by the installer, or by using the Launcher in the Applications Menu.
-```bash
+```zsh
 ahmyth
 ```
 #
@@ -73,12 +73,12 @@ ahmyth
 ## <div align="center"><ins>Manual Installation</ins></div>
 
 1. Download a copy of the AhMyth source code as a `.zip` archive or use `git clone` to obtain a copy.
-```bash
+```zsh
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 #
 2. Open up a New terminal (or use your current terminal if you used `git clone`) and change directories to the `AhMyth/AhMyth-Server` directory
-```bash
+```zsh
 cd path/to/AhMyth/AhMyth-Server
 ```
 #
@@ -88,10 +88,10 @@ npm install electron@11.0.0
 ```
 #
 4. Launch AhMyth using `npm`.
-```bash
+```zsh
 npm start
 ```
-```bash
+```zsh
 npx electron ./app --no-sandbox start
 ```
 #
