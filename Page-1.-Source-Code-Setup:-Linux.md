@@ -10,8 +10,8 @@ If you cannot see your OS in the list below, please inform me by opening a blank
 #
 - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Debian-GNU-Linux)
   - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Ubuntu-GNU-Linux)
+    - Mint (Coming Soon)
   - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Kali-Linux)
   - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Parrot-OS)
 - Arch (Coming Soon)
   - BlackArch (Coming Soon)
-- Mint (Coming Soon)
