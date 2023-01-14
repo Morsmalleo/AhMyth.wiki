@@ -47,6 +47,6 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 </br>
 
 ## <div align="center"><ins>Information</ins></div>
-- if any problems with the Linux Binaries for Ubuntu arise then please open an issue ticket immediately 
+- if any problems with the Linux Binaries for Kali Linux arise then please open an issue ticket immediately 
 
 - This setup Guide was written for Kali Linux a Penetration Testing derivative of Debian GNU/Linux.
