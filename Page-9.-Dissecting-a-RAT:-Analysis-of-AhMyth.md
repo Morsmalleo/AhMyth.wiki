@@ -310,15 +310,12 @@ Overall, the C&C can control the following managers of the victim’s device:
 It means that the C&C has a control over camera, calls, contacts, files, location, microphone and SMS.
 
 # <div align="center">LONG CONNECTION</div>
-Compared to other RATs, AhMyth was acting very unstable. It kept disconnecting and connecting very often. This ended up generating a lot of connections between the phone and the C&C that are short (compared with other RATs that usually have one long connection). Using the Wireshark tool to analyse the traffic (menu “Conversations”, then “Statistics”, then “TCP”), as shown in Figure 22, we can see several connections to the C&C IP address 147.32.83.230 over port 8000/TCP. The longest connection established between the C&C and the phone is 1808.6655 seconds long (approximately 30 minutes).
+In the legacy version of AhMyth released by the Application's creator [Ahmed Al "AhMyth" Hajri](https://GitHub.com/AhMyth), was acting very unstable. It kept disconnecting and connecting very often. This ended up generating a lot of connections between the phone and the C&C that are short (compared with other RATs that usually have one long connection). The longest connection established between the Legacy version of the AhMyth C&C Server and the phone is 1808.6655 seconds long (approximately 30 minutes while the phone is in operation, but dies as soon as the phone is in sleep mode).
 
 ![image](https://user-images.githubusercontent.com/64344168/159119510-068ae631-e6f6-47ee-ac66-973548335561.png)
 ###### Figure 22. All the connections between the infected phone and the C&C. The longest connection has a duration of 1808.6655 seconds, which is approximately 30 minutes.
 
-However, it is important to notice that in this same capture the phone is doing several even longer normal connections with durations up to 3761.7117 seconds (approximately 62 minutes). This specific long connection was done from the phone during a normal operation to the IP address 157.240.30.34, which belongs to Facebook services.
-
-![image](https://user-images.githubusercontent.com/64344168/159119519-9153c595-d07b-440a-991a-16c9c2247131.png)
-###### Figure 23. Top connections done by the phone sorted by the duration. The connection to Facebook IP address 157.240.30.34 is the longest.
+However in recent versions of the RAT released by the project's reviver and  maintainer ["Morsmalleo"](https://GitHub.com/Morsmalleo), we can see the duration of the connection between the phone and the AhMyth C&C Server is quite long (approximately 1 hour while the phone is in sleep mode, and 3 hours (max timed) while the phone is in operation) compared to the Legacy Version (approximately 30 minutes while the phone is in operation, but dies as soon as the phone is in sleep mode)
 
 # <div align="center">Conclusion</div>
 In this blog we have analyzed the network traffic from a phone infected with AhMyth RAT. We were able to decode its connection and found the distinctive features of WebSocket protocol and a  heartbeat. The AhMyth RAT seems to be complex in its communication protocol but it doesn’t seem to be sophisticated in its work.
@@ -335,17 +332,7 @@ There is a heartbeat between the controller and the phone over port 8000/TCP. �
 
 Packets sent from the C&C are in the plain text and JSON-encoded. 
 
-Packets sent from the phone are in the plain text, JSON-encoded but masked by the WebSocket protocol. This effectively hides their content from human eyes unless decoded. 
-
-The duration of the connection between the phone and the C&C is supposed to be long, but due to the RAT code being unstable, the connection breaks often, generating multiple short connections.
-
-As of 2021, GitHub user [Morsmalleo](https://GitHub.com/Morsmalleo) along with a list of other talented developers have been making some nifty upgrades to the AhMyth Server as well as it's Client.
-
-The Server was been seen to be upgraded with a newer Hook Injection method compared to the older hook injection method it was using before. 
-
-According to documentation, the newest hook method AhMyth uses is a `static` type of hook which was borrowed from `msfvenom` which aids better in payload injection, while the ability to recursively locate any launcher activity that's found by reading an original android applications manifest file has been implemented, along with functions to change an original android applications SDK version for payload permissions to be granted automatically with some modern Applications.
-
-The Client was seen to be given its own Activity as well as a new launcher icon and name, it now seems to pose as *"Google Play Services"* with an added foreground service, according to documentation, most of the client work save for the newer hook method, was done by GitHub user [HiddenPirates](https://GitHub.com/HiddenPirates).
+Packets sent from the phone are in the plain text, JSON-encoded but masked by the WebSocket protocol. This effectively hides their content from human eyes unless decoded.  
 
 # <div align="center">Special Thanks</div>
 Big thank you to the author(s) of all this information over at [stratosphereips](https://www.stratosphereips.org/blog/2021/5/6/dissecting-a-rat-analysis-of-the-ahmyth)
