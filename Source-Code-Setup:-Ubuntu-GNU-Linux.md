@@ -100,6 +100,4 @@ npx electron ./app --no-sandbox start
 </br>
 
 ## <div align="center"><ins>Information</ins></div>
-- if any problems with the Linux Binaries for Ubuntu arise, then please open an issue ticket immediately 
-
 - This setup Guide was written for Ubuntu GNU/Linux, a derivative of Debian GNU/Linux.
