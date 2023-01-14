@@ -7,7 +7,7 @@
 - [Dissecting a Rat: Analysis of AhMyth](https://github.com/Morsmalleo/AhMyth/wiki/Page-9.-Dissecting-a-RAT:-Analysis-of-AhMyth)
 ### Source Code Setup
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-3.-Source-Code-Setup:-Windows)
-- [OS X](https://github.com/Morsmalleo/AhMyth/wiki/Page-2.-Source-Code-Setup:-OS-X)
+- [macOS](https://github.com/Morsmalleo/AhMyth/wiki/Page-2.-Source-Code-Setup:-macOS)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-1.-Source-Code-Setup:-Linux)
    - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Ubuntu-GNU-Linux)
@@ -17,7 +17,7 @@
 
 ### Binary Setup
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Binary-Setup:-Windows)
-- [OS X (Being Written)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-OS-X)
+- [macOS (Being Written)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-macOS)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-Binary-Setup:-Linux)
    - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Ubuntu-GNU-Linux)
