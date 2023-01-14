@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-logo.jpeg" alt="linux logo" />
+<img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-Logo.jpeg" alt="linux logo" />
 </p>
 
 Below is a list containing information on how to install AhMyth from Source for specific Linux distributions, some Linux setup pages are currently still being written.
