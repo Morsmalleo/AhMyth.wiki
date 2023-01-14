@@ -4,20 +4,10 @@
 
 #
 ## <div align="center"><ins>Prerequisites</ins></div>
-- BSD findUtils
-> Required for using the **Binding Features**
->> Installed by default for every macOS release
-#
-- [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
-> Required for installing software via the bash terminal
+- [Java Development Kit v11.0.16.1](https://formulae.brew.sh/formula/openjdk@11)
+> Required for Decompiling, Building and Signing
 ```bash
-xcode-select --install
-```
-#
-- [Homebrew](https://brew.sh/)
-> Required for installing Homebrew
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"; brew update; brew analytics off
+brew install java11
 ```
 #
 - [NodeJS & npm](https://formulae.brew.sh/formula/node#default)
@@ -26,22 +16,35 @@ xcode-select --install
 brew install node
 ```
 #
-- [Java Development Kit v11.0.16.1](https://formulae.brew.sh/formula/openjdk@11#default)
-> Required for Decompiling, Building and Signing
-```bash
-brew install java11
-```
+- BSD findUtils
+> Required for using the **Binding Features**
+>> Installed by default for every macOS release
+#
 
 <br>
 
-
 ## <div align="center"><ins>Optional Prerequisites</ins></div>
+- [Xcode CLI Tools](https://mac.install.guide/commandlinetools/index.html)
+> Required for usage of the Bash terminal such as installing Homebrew
+```bash
+xcode-select --install
+```
+#
+- [Homebrew](https://brew.sh/)
+> Required for installing & using Homebrew
+>> Xcode CLI Tools Required
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"; brew update; brew analytics off
+```
+#
 - [Git](https://git-scm.com/download/mac)
-> Required for Git Cloning 
->> Most likely Installed by default
+> Required for Git Cloning
+>> Xcode CLI tools required
 ```bash
 brew install git
 ```
+#
+
 #
 
 <br>
