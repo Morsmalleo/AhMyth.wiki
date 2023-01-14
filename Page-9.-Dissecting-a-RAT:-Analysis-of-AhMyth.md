@@ -339,7 +339,13 @@ Packets sent from the phone are in the plain text, JSON-encoded but masked by th
 
 The duration of the connection between the phone and the C&C is supposed to be long, but due to the RAT code being unstable, the connection breaks often, generating multiple short connections.
 
-However as of 2021, GitHub user [Morsmalleo](https://GitHub.com/Morsmalleo) along with Github Users [HiddenPirates](https://GitHub.com/HiddenPirates) and [YagamiLight](https://GitHub.com/YagamiLight), have changed that, connections are now long and stable, along with other unstable parts of AhMyth being stabilised as well as a broad range of new utilities that were not present in AhMyth before.
+As of 2021, GitHub user [Morsmalleo](https://GitHub.com/Morsmalleo) along with a list of other talented developers have been making some nifty upgrades to the AhMyth Server as well as it's Client.
+
+The Server was been seen to be upgraded with a newer Hook Injection method compared to the older hook injection method it was using before. 
+
+According to documentation, the newest hook method AhMyth uses is a `static` type of hook which was borrowed from `msfvenom` which aids better in payload injection, while the ability to recursively locate any launcher activity that's found by reading an original android applications manifest file has been implemented, along with functions to change an original android applications SDK version for payload permissions to be granted automatically with some modern Applications.
+
+The Client was seen to be given its own Activity as well as a new launcher icon and name, it now seems to pose as *"Google Play Services"* with an added foreground service, according to documentation, most of the client work save for the newer hook method, was done by GitHub user [HiddenPirates](https://GitHub.com/HiddenPirates).
 
 # <div align="center">Special Thanks</div>
 Big thank you to the author(s) of all this information over at [stratosphereips](https://www.stratosphereips.org/blog/2021/5/6/dissecting-a-rat-analysis-of-the-ahmyth)
