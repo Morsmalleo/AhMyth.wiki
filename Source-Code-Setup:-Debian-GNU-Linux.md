@@ -5,27 +5,27 @@
 
 - [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 > Required for Decompiling, Building and Signing.
-```zsh
+```bash
 sudo apt-get install openjdk-11-jdk* -y
 ```
 #
 - [NodeJS & npm](https://nodejs.org/en/download/package-manager/)
 > Required to run the Application.
-```zsh
+```bash
 sudo apt-get install openjdk-11-jdk* -y
 ```
 #
 - [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
 > Required for the **Binding** feature
 >> Installed By Default for all GNU/Linux Distro's
-```zsh
+```bash
 sudo apt-get install findutils* -y
 ```
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
 > Required for Signing
 >> 32bit Linux Only
-```zsh
+```bash
 sudo apt-get install zipalign -y
 ```
 #
@@ -36,7 +36,7 @@ sudo apt-get install zipalign -y
 ## <div align="center"><ins>Optional Prerequisites</ins></div>
 - [Git](https://git-scm.com/download/linux)
 > Required for Git Cloning
-```zsh
+```bash
 sudo apt-get install git -y
 ```
 #
@@ -83,7 +83,7 @@ cd path/to/AhMyth/AhMyth-Server
 ```
 #
 3. Install electron v11.0.0 locally inside the `AhMyth-Server` directory using `npm`
-```zsh
+```bash
 npm install electron@11.0.0
 ```
 #
