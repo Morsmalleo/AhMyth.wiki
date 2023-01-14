@@ -31,10 +31,10 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 #
 2. Open *"File Browser"* or use PowerShell/Command Prompt, and change directories to the `AhMyth/AhMyth-Server` directory.
 ```bash
-cd path/to/AhMyth/AhMyth-Server
+set-location path/to/AhMyth/AhMyth-Server
 ```
 ```bash
-set-location path/to/AhMyth/AhMyth-Server
+cd path/to/AhMyth/AhMyth-Server
 ```
 #
 3. Double Click & Run the `install.bat` file to install *electron v11.5.0* or use PowerShell/Command Prompt to either run the batch installer, or install electron yourself.
