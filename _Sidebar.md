@@ -11,6 +11,7 @@
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-1.-Source-Code-Setup:-Linux)
    - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Ubuntu-GNU-Linux)
+         - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Linux-Mint)
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Kali-Linux)
       - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Parrot-OS)
 
@@ -20,5 +21,6 @@
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-Binary-Setup:-Linux)
    - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Ubuntu-GNU-Linux)
+         - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Linux-Mint)
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Kali-Linux)
       - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Parrot-OS)
