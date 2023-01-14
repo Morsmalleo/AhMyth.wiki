@@ -1,4 +1,4 @@
-![Linux-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-Binary-Logo.png)
+![Linux-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-Binary-Logo.jpeg)
 #
 Below is a list containing information on how to install AhMyth using the Binary files for specific Linux distributions, some Linux setup pages are currently still being written.
 
