@@ -1,3 +1,6 @@
+![Mint-Logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Mint-Logo.jpeg)
+#
+
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
