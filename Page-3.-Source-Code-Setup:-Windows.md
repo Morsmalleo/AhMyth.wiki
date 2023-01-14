@@ -29,7 +29,7 @@
 git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 #
-2. Open up a new PowerShell/Command Prompt (or use your current one if you used `git clone`), and change directories to the `AhMyth/AhMyth-Server` directory, or you may choose to use the *File Browser* instead.
+2. Open *"File Browser"* or use PowerShell/Command Prompt, and change directories to the `AhMyth/AhMyth-Server` directory.
 ```bash
 cd path/to/AhMyth/AhMyth-Server
 ```
@@ -45,7 +45,7 @@ set-location path/to/AhMyth/AhMyth-Server
 npm install electron@11.5.0
 ```
 #
-4. Double Click & Run the `start.bat` file or launch AhMyth using `npm`
+4. Double Click & Run the `start.bat` file start AhMyth or launch it manually yourself AhMyth using `npm`.
 ```bash
 npm start
 ```
