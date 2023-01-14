@@ -47,6 +47,6 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 </br>
 
 ## <div align="center"><ins>Information</ins></div>
-- if any problems with the Linux Binaries for Ubuntu arise then please open an issue ticket immediately 
+- if any problems with the Linux Binaries for Parrot OS arise then please open an issue ticket immediately 
 
 - This setup Guide was written for Parrot OS a Penetration Testing derivative of Debian GNU/Linux and competitor to Kali Linux.
