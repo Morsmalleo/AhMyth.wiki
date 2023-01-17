@@ -45,26 +45,7 @@ sudo apt-get install git -y
 </br>
 
 ## <div align="center"><ins>Auto Installation</ins></div>
-
-1. Download a copy of the AhMyth source code as a `.zip` archive or use `git clone` to obtain a copy.
-```bash
-git clone https://GitHub.com/Morsmalleo/AhMyth
-```
-#
-2. Open up a New terminal (or use your current terminal if you used `git clone`) and change directories to the `AhMyth/AhMyth-Server` directory
-```bash
-cd path/to/AhMyth/AhMyth-Server
-```
-#
-3. Run the `autoinstall` file
-```bash
-sudo ./autoinstall
-```
-#
-4. Launch AhMyth using either the System Shortcut command below created by the installer, or by using the Launcher in the Applications Menu.
-```bash
-ahmyth
-```
+- Coming Soon!
 #
 
 <br>
