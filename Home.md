@@ -50,6 +50,7 @@ When deployed on a target device this tool can be used to access personal inform
 - Windows
   - 7 (after Win v7 SP1)
   - 10
+  - 11
 - Linux 
   - Debian
     - Ubuntu
