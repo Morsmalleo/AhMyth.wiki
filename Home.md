@@ -53,11 +53,9 @@ When deployed on a target device this tool can be used to access personal inform
 - Linux 
   - Debian
     - Ubuntu
+      - Mint
     - Kali 
     - Parrot OS
-  - Arch
-    - BlackArch 
-  - Mint
 - macOS
   - Catalina
   - Big Sur
