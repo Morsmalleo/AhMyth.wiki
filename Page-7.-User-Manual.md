@@ -18,6 +18,7 @@
       * [👥 Contacts Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual#-contacts-manager)
       * [❔ Coming Soon](#coming-soon)
       * [❔ Coming Soon](#coming-soon)
+   * [Manually Template Original APK Files](#coming-soon)
       
 <!--te-->
 #
@@ -236,3 +237,10 @@ The Contacts Manager is very simple, to use the contacts manager just do the fol
 #
 
 ### <div align="center"><ins>Coming Soon</ins></div>
+#
+
+# <div align="center">Manually Template Original APK Files</div>
+
+### <div align="center"><ins>Coming Soon</ins></div>
+#
+
