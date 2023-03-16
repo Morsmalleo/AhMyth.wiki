@@ -40,7 +40,10 @@ sudo apt-get install ./AhMyth-Setup_amd64-Linux.deb
 ```zsh
 sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```
-4. Launch AhMyth from the Desktop Shortcut or from the Applications Menu.
+4. Launch AhMyth from the Applications Menu or use the terminal command below.
+```zsh
+sudo ahmyth --no-sandbox
+```
 #
 
 <br>
