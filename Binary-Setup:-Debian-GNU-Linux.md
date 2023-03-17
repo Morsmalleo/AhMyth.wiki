@@ -33,21 +33,14 @@ sudo apt-get install zipalign -y
 
 2. Navigate to the location of the newly Downloaded `AhMyth-Setup_amd64-Linux.deb || AhMyth-Setup_i386-Linux.deb`.
 
-3. Install the AhMyth Application Package using one of the commands below.
-#
+3. Install the AhMyth Application Package.
 ```zsh
 sudo apt-get install ./AhMyth-Setup_amd64-Linux.deb
 ```
 ```zsh
-sudo dpkg -i ./AhMyth-Setup_amd64-Linux.deb
-```
-```zsh
 sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```
-```zsh
-sudo dpkg -i ./AhMyth-Setup_i386-Linux.deb
-```
-#
+
 4. Launch AhMyth from the Applications Menu or use the terminal command below.
 ```bash
 sudo ahmyth --no-sandbox
