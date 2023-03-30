@@ -1,6 +1,10 @@
 ![Mint-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Mint-Logo.jpeg)
 #
 
+## <div align="center">Announcement</div>
+This will be removed soon as Linux Mint has officially become Obselete thanks to *Ubuntu Cinnamon*, sorry for any inconvenience.
+#
+
 ## <div align="center"><ins>Prerequisites</ins></div>
 
 - [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
