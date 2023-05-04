@@ -83,7 +83,7 @@ ngrok tcp 10.0.2.15:4444
 ```
 - [X] 03. In the example in **Step 2** where it reads `0.tcp.ngrok.io:19876`, this is what your AhMyth Server IP address and Port number will be when we build an AhMyth payload, You'll want to copy `0.tcp.ngrok.io` and paste it in the **Server IP** box in the `APK Builder` and then copy where it reads `19876` and paste it in AhMyth Port box.
 
-- [X] 04. Go ahead and click the Red `⚡ | Build` or Green ` 🔨 | Bind button`
+- [X] 04. Go ahead and click the Red `⚡ | Build` or Green ` 🔨 | Bind` button
 
 <br>
 
@@ -99,7 +99,7 @@ ngrok tcp 10.0.2.15:443
 ```
 - [X] 03. In the example in **Step 2** where it reads `0.tcp.ngrok.io:19876`, this is what your AhMyth Server IP address and Port number will be when we build an AhMyth payload, You'll want to copy `0.tcp.ngrok.io` and paste it in the **Server IP** box in the `APK Builder` and then copy where it reads `19876` and paste it in AhMyth Port box.
 
-- [X] 04. Go ahead and click the Red `⚡ | Build` or Green ` 🔨 | Bind button`
+- [X] 04. Go ahead and click the Red `⚡ | Build` or Green ` 🔨 | Bind` button
 
 <br>
 
