@@ -4,6 +4,8 @@
 
 Below is a list containing information on how to install AhMyth from Source for specific Linux distributions, some Linux setup pages are currently still being written.
 
+32bit Operating Systems are not supported as of *v1.0-beta.5*
+
 Please find & click the OS that matches your own Linux distribution in order to view the correct setup instructions for AhMyth.
 
 If you cannot see your OS in the list below, please inform me by opening a blank non-template issue about it.
