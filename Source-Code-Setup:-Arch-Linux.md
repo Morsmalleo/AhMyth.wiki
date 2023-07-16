@@ -1,4 +1,3 @@
-# Archlinux source Install
 ![archlinux](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/archlinux.png)
 #
 
