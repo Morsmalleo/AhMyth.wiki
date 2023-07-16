@@ -13,5 +13,5 @@ If you cannot see your OS in the list below, please inform me by opening a blank
     - [Linux Mint (Obselete)](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Linux-Mint)
   - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Kali-Linux)
   - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Parrot-OS)
-- Arch (Coming Soon)
-  - BlackArch (Coming Soon)
+- [Arch Linux](https://GitHub.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Arch-Linux)
+  - BlackArch Linux (Coming Soon)
