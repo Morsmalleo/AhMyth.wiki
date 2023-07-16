@@ -3,7 +3,7 @@
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
-- [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [Java 11 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 > Required for Decompiling, Building and Signing.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
@@ -13,20 +13,6 @@ sudo apt-get install openjdk-11-jdk* -y
 > Required to run the Application.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
-```
-#
-- [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
-> Required for the **Binding** feature
->> Installed By Default for all GNU/Linux Distro's
-```zsh
-sudo apt-get install findutils* -y
-```
-#
-- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
-> Required for Signing
->> 32bit Linux Only
-```zsh
-sudo apt-get install zipalign -y
 ```
 #
 
@@ -56,14 +42,17 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 cd path/to/AhMyth/AhMyth-Server
 ```
 #
-3. Run the `autoinstall` file
+3. Run the `autoinstall_linux` file
 ```zsh
-sudo ./autoinstall
+sudo ./autoinstall_linux
 ```
 #
-4. Launch AhMyth using either the System Shortcut command below created by the installer, or by using the Launcher in the Applications Menu.
+4. Launch AhMyth using either the System Shortcut command below created by the installer, or by running the `start_linux` file.
 ```zsh
 ahmyth
+```
+```bash
+./start_linux
 ```
 #
 
@@ -87,12 +76,15 @@ cd path/to/AhMyth/AhMyth-Server
 npm install electron@11.0.0
 ```
 #
-4. Launch AhMyth using `npm`.
+4. Launch AhMyth using `npm` or by running `start_linux` file.
 ```zsh
 npm start
 ```
 ```zsh
 npx electron ./app --no-sandbox start
+```
+```bash
+./start_linux
 ```
 #
 
