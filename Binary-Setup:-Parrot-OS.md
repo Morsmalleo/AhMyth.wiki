@@ -1,19 +1,13 @@
-![ParrotOS-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/ParrotOS-Logo.jpeg)
-#
+<p align="center">
+  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/ParrotOS-Logo.jpeg">
+</p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
-- [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [Java 11 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 > Required for Decompiling, Building and Signing.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
-```
-#
-- [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
-> Required for the **Binding** feature
->> Installed By Default
-```zsh
-sudo apt-get install findutils* -y
 ```
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
@@ -22,7 +16,6 @@ sudo apt-get install findutils* -y
 ```zsh
 sudo apt-get install zipalign -y
 ```
-#
 
 <br>
 </br>
@@ -44,7 +37,6 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```zsh
 sudo ahmyth --no-sandbox
 ```
-#
 
 <br>
 </br>
