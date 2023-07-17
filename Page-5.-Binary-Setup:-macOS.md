@@ -1,4 +1,6 @@
-![macOS-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.jpeg)
+<p align="center">
+  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/macOS-logo.jpeg">
+</p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
@@ -7,11 +9,6 @@
 brew install java11
 ```
 > Required for Decompiling, Building and Signing.
-#
-- BSD findUtils 
-> Required for using the **Binding Features**
->> Installed By default for every macOS distribution
-#
 
 <br>
 </br>
@@ -25,7 +22,6 @@ brew install java11
 3. TODO
 
 4. Launch AhMyth from the Applications Menu.
-#
 
 <br>
 </br>
