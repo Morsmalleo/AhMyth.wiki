@@ -4,7 +4,7 @@
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
-- [Java 11.0.16.1 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
+- [Java 11 Development Kit](https://www.oracle.com/au/java/technologies/javase/jdk11-archive-downloads.html)
 > Required for Decompiling, Building and Signing.
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
