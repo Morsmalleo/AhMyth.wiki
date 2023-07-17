@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Window-logo.jpg">
+  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Windows-logo.jpg">
 </p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
