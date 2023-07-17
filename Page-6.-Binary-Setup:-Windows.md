@@ -12,7 +12,7 @@
 
 ## <div align="center"><ins>Installation</ins></div>
 
-1. Download a Binary Release for `AhMyth v1.0-beta.5` for Windows from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases).
+1. Download a Binary Release for `AhMyth v1.0-beta.5` for Windows from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases/tag/v1.0-beta.5).
 
 2. Navigate to the location of the newly Downloaded `AhMyth-Setup_x64-Windows.exe || AhMyth-Setup_ia32-Windows.exe`.
 
