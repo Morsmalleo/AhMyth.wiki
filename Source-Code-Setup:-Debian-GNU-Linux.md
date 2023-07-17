@@ -1,4 +1,6 @@
-![Debian-Logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-Logo.jpg)
+<p align="center">
+  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Debian-Logo.jpg">
+</p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
