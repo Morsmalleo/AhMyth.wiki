@@ -20,7 +20,7 @@ sudo pacman -Sy nodejs npm
 > Required for Signing
 >> 32bit Linux Only
 ```zsh
-sudo apt-get install zipalign -y
+sudo pacman -Sy zipalign
 ```
 
 <br>
