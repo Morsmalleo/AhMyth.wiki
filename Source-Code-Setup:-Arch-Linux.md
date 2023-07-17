@@ -15,6 +15,13 @@ sudo pacman -Sy jdk11-openjdk
 ```bash
 sudo pacman -Sy nodejs npm
 ```
+#
+- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
+> Required for Signing
+>> 32bit Linux Only
+```zsh
+sudo apt-get install zipalign -y
+```
 
 <br>
 </br>
