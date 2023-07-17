@@ -69,7 +69,7 @@ If you face problems while binding then consult the AhMyth [Troubleshoot Wiki.](
 
 # <div align="center">Configuring Payloads With Tunneling Services</div>
 
-- [With 'ngrok']()
+- [With 'ngrok'](https://github.com/Morsmalleo/AhMyth/wiki/User-Manual-%E2%80%90-Configuring-Payloads-With-Tunneling-Services-%E2%80%90-'ngrok')
 - [With 'Portmap.io']()
 - [With 'playit.gg']()
 
