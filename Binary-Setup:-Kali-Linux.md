@@ -37,7 +37,6 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```zsh
 sudo ahmyth --no-sandbox
 ```
-#
 
 <br>
 </br>
