@@ -15,6 +15,13 @@ sudo apt-get install openjdk-11-jdk* -y
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
+#
+- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
+> Required for Signing
+>> 32bit Linux Only
+```zsh
+sudo apt-get install zipalign -y
+```
 
 <br>
 </br>
