@@ -25,3 +25,4 @@
          - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Linux-Mint)
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Kali-Linux)
       - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Parrot-OS)
+    - [Arch Linux (Coming Soon)]()
