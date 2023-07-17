@@ -1,5 +1,6 @@
-![archlinux](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/archlinux.png)
-#
+<p align="center">
+  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/archlinux.png">
+</p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
@@ -14,7 +15,6 @@ sudo pacman -Sy jdk11-openjdk
 ```bash
 sudo pacman -Sy nodejs npm
 ```
-#
 
 <br>
 </br>
@@ -25,7 +25,6 @@ sudo pacman -Sy nodejs npm
 ```bash
 sudo pacman -Sy git
 ```
-#
 
 <br>
 </br>
@@ -54,7 +53,6 @@ ahmyth
 ```bash
 ./start_linux
 ```
-#
 
 <br>
 </br>
@@ -83,7 +81,6 @@ npm start
 ```bash
 npx electron ./app --no-sandbox start
 ```
-#
 
 <br>
 </br>
