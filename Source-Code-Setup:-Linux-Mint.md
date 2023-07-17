@@ -1,5 +1,4 @@
 ![Mint-Logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Mint-Logo.jpeg)
-#
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
@@ -14,7 +13,6 @@ sudo apt-get install openjdk-11-jdk* -y
 ```bash
 sudo apt-get install openjdk-11-jdk* -y
 ```
-#
 
 <br>
 </br>
@@ -25,7 +23,6 @@ sudo apt-get install openjdk-11-jdk* -y
 ```bash
 sudo apt-get install git -y
 ```
-#
 
 <br>
 </br>
@@ -64,7 +61,6 @@ npx electron ./app --no-sandbox start
 ```bash
 ./start_linux
 ```
-#
 
 <br>
 </br>
