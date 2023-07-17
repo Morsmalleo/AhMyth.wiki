@@ -18,7 +18,7 @@
 
 ### Binary Setup
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Binary-Setup:-Windows)
-- [macOS (Being Written)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-macOS)
+- [macOS (Coming Soon)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-macOS)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-Binary-Setup:-Linux)
    - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Ubuntu-GNU-Linux)
