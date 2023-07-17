@@ -1,5 +1,6 @@
-![Mint-logo](https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Mint-Logo.jpeg)
-#
+<p align="center">
+  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Mint-Logo.jpeg">
+</p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
 
@@ -8,28 +9,13 @@
 ```zsh
 sudo apt-get install openjdk-11-jdk* -y
 ```
-#
-- [GNU findUtils](https://ftp.gnu.org/gnu/findutils/?C=M;O=D)
-> Required for the **Binding** feature
->> Installed By Default for all GNU/Linux Distro's
-```zsh
-sudo apt-get install findutils* -y
-```
-#
-- [Zipalign](https://developer.android.com/studio/command-line/zipalign)
-> Required for Signing
->> 32bit Linux Only
-```zsh
-sudo apt-get install zipalign -y
-```
-#
 
 <br>
 </br>
 
 ## <div align="center"><ins>Installation</ins></div>
 
-1. Download a Binary Release for `AhMyth v1.0-beta.4` for Linux from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases/tag/v1.0-beta.4).
+1. Download a Binary Release for `AhMyth v1.0-beta.5` for Linux from the [Releases Section](https://github.com/Morsmalleo/AhMyth/releases/tag/v1.0-beta.5).
 
 2. Navigate to the location of the newly Downloaded `AhMyth-Setup_amd64-Linux.deb || AhMyth-Setup_i386-Linux.deb`.
 
@@ -44,7 +30,6 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```bash
 sudo ahmyth --no-sandbox
 ```
-#
 
 <br>
 </br>
