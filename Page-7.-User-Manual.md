@@ -71,7 +71,7 @@ If you face problems while binding then consult the AhMyth [Troubleshoot Wiki.](
 
 - [With 'ngrok'](https://github.com/Morsmalleo/AhMyth/wiki/User-Manual-%E2%80%90-Configuring-Payloads-With-Tunneling-Services-%E2%80%90-ngrok)
 - [With 'Portmap.io'(Being Written)]()
-- [With 'playit.gg'(Being Written)]()
+- [With 'playit.gg'](https://github.com/Morsmalleo/AhMyth/wiki/User-Manual-%E2%80%90-Configuring-Payloads-With-Tunneling-Services-%E2%80%90-playit.gg)
 
 <br>
 </br>
