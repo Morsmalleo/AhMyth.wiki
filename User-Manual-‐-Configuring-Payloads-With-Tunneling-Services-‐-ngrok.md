@@ -4,7 +4,7 @@
 <br>
 </br>
 
-01. Launch ngrok with the `tcp` flag followed by your IP address and a port number of your choice, refer to the example below for help.
+01. Launch ngrok with the `tcp` flag followed by your own *Local IP address* and a *Local Port number* of your choice, refer to the example below for help.
 ```
 ngrok tcp 10.0.2.15:4444
 ```
