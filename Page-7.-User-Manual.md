@@ -82,12 +82,14 @@ AhMyth is very unique in the sense that it contains a MultiPort Listener which i
 
 Using the MultiPort Listener is very simple.
 
-1. Type the Port number that was used when you built the payload APK
+1. Type the Port number that was used when you built the payload APK and Click *"Listen"*
 2. Wait for the infected APK to be launched/opened on the Victim Device.
 
 Standalone payloads will connect straight away, both on Boot and on Launch! 
-
 Bound payloads however, will only connect based on the Binding method you chose.
+
+Once you are done with your victims, you can go ahead and click the *"Stop"* button to disconnect 
+the Server from all active clients/payloads.  
 
 <br>
 </br>
