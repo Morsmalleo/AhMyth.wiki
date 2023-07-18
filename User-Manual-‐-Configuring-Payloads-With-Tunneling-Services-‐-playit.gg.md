@@ -1,4 +1,5 @@
 # <div align="center"><ins>Configuring Payloads With 'playit.gg'</div></ins>
+### <div align="center"><ins>📶 LAN OPERATIONS (Your Own Network/Your Current Network)</div></ins>
 
 01. Log into playit.gg.
 02. Create a `TCP (Protocol)` using a "Shared IP".
@@ -12,3 +13,6 @@
 10. Click the *Build/Bind* button and wait for the *Building* and *Signing* process to finish.
 11. Install the generated payload on to the victim android device
 12. THIS STEP IS IMPORTANT - Input the *Local Port number* you chose before you created the tunnel into the *Port* box in the main "Victims" Tab in AhMyth and click the Listen button.
+
+<br>
+</br>
