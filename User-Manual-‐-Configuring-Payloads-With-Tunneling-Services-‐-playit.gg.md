@@ -3,9 +3,9 @@
 01. Log into playit.gg.
 02. Create a `TCP (Protocol)` using a "Shared IP".
 03. Leave "Port Count" as 1.
-04. Set your Local Port to a preferred Local Port Number, something like `4444` or the default AhMyth port `42474` will do.
+04. Set your *"Local Port"* to your own preferred Local Port Number (something like `4444` or the default AhMyth port `42474` will do).
 05. Tick "enable tunnel" and then click "add tunnel".
-06. Once the tunnel has been created, scroll to the bottom of the page and change the "Local Address" from 127.0.0.1 to your own local IP Address.
+06. Once the tunnel has been created, scroll to the bottom of the page and change the *"Local Address"* from `127.0.0.1` to your own local IP Address.
 07. Copy the *Tunnels public IP* and *Tunnel PORT Number*.
 08. Paste the *Tunnel IP* into the AhMyth *Server IP* box in the APK Builder Tab.
 09. Paste the *Tunnel PORT Number* into the AhMyth *Server Port* box in the APK Builder Tab.
