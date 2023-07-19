@@ -35,7 +35,7 @@ sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
 ```
 4. Launch AhMyth from the Applications Menu, or use the terminal command below
 ```bash
-sudo ahmyth --no-sandbox
+ahmyth
 ```
 
 <br>
