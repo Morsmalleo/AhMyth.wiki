@@ -1,7 +1,7 @@
 # <div align="center"><ins>Configuring Payloads With 'playit.gg'</div></ins>
 ### <div align="center"><ins>📶 LAN OPERATIONS (Your Own Network/Your Current Network)</div></ins>
 
-01. Log into playit.gg.
+01. Download the `playit.gg` executable file, then launch the executable file and minimise it to the background, then log into your `playit.gg` account.
 02. Create a `TCP (Protocol)` using a "Shared IP".
 03. Leave "Port Count" as 1.
 04. Set your *"Local Port"* to your own preferred Local Port Number (something like `4444` or the default AhMyth port `42474` will do).
