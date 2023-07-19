@@ -13,7 +13,7 @@ sudo apt-get install openjdk-11-jdk* -y
 - [NodeJS & npm](https://nodejs.org/en/download/package-manager/)
 > Required to run the Application.
 ```bash
-sudo apt-get install openjdk-11-jdk* -y
+sudo apt-get install nodejs npm -y
 ```
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
