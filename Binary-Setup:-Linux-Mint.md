@@ -28,10 +28,10 @@ sudo apt-get install zipalign -y
 
 3. Install the AhMyth Application Package.
 ```zsh
-sudo apt-get install ./AhMyth-Setup_amd64-Linux.deb
+sudo apt-get install ./AhMyth-Setup_amd64.deb
 ```
 ```zsh
-sudo apt-get install ./AhMyth-Setup_i386-Linux.deb
+sudo apt-get install ./AhMyth-Setup_ia32.deb
 ```
 4. Launch AhMyth from the Applications Menu or use the terminal command below.
 ```bash
