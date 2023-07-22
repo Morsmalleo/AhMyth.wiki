@@ -4,7 +4,7 @@
    * [APK Builder](#apk-builder)
       * [🐞 Standalone Payload](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual#-standalone-payload)
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual/#-template-an-original-apk)
-   * [Configuring Payloads With Tunneling Services](#configuring-payloads-with-tunneling-services)
+   * [📶 Configuring Payloads With Tunneling Services](#configuring-payloads-with-tunneling-services)
    * [👂 Listening](#-listening)
    * [🔬 Victims Lab](#-victims-lab)
       * [📷 Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual#-camera-manager)
@@ -67,7 +67,7 @@ If you face problems while binding then consult the AhMyth [Troubleshoot Wiki.](
 <br>
 </br>
 
-# <div align="center">Configuring Payloads With Tunneling Services</div>
+# <div align="center">📶 Configuring Payloads With Tunneling Services</div>
 
 - [With 'ngrok'](https://github.com/Morsmalleo/AhMyth/wiki/User-Manual-%E2%80%90-Configuring-Payloads-With-Tunneling-Services-%E2%80%90-ngrok)
 - [With 'Portmap.io'(Being Written)]()
