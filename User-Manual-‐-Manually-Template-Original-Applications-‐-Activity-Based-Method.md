@@ -110,31 +110,60 @@ Picture here
 </details>
 <br></br>
 
+#
 06. Locate the name of a suitable class for hook injection, you have three options when doing this, you can:
 
-- A: Search the `<application>` tag for the `android:name` attribute containing the application's *Main Application Class* name.
-- B: If option *A* proves unsuitable, then you can search the `<activity>` tag containing the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER` for the `android:name` attribute which contains application's *Main Launcher Activity Class* name.
+- A: Search the `<application>` tag for the `android:name` attribute, this will contain the application's *Main Application Class* name as well as it's path, if the `android:name` attribute in the `<application>` tag contains `android.app.Application` as it's class name and path, then skip this option and move on to option *B*.
+
+- B: If option *A* proves unsuitable, then you can search the `<activity>` tag that contains the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER` for the `android:name` attribute, this will contain the name of application's *Main Launcher Activity Class* as well as it's path, if the `android:name` attribute in the `<activity>` tag that contains the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER`, contains `android.app.Activity` as it's class name and path, then skip this option and move on to option *C*.
+
 - C: If both options *A* and *B* prove unsuitable, then you can search the `<activity-alias>` tags for the `android:name` attribute, one of these will contain the application's *Main Launcher Activity Class* name.
 
-> NOTE: Keep in mind that option *C* may prove to be quite time consuming for some applications because the output you get from this step is utilised when we start locating the `*.smali` file we're going to inject our hook into later on.
+- NOTE: Keep in mind that *Option C* may prove to be quite time consuming for some applications, specifically large ones like Social Media apps, because the main class name and path output you get from either one of the Options in *this* Step is further utilised in *Step 7* when we start locating the `*.smali` file the manifest class name and path we extracted points to, but unfortunately there is not much you can do about that, so if you end up on *Option C*, then continue to perform *Option C* with *Step 7* until you locate a physical *"*.smali"* file.
 
-- Click the dropdown tab for further information and help.
+- Click the dropdown *"Help"* tab for further information and help.
 
 <details>
-  <summary>Suitable Main Class Name Location</summary>
+  <summary>ℹ️ Help</summary>
 
-INFO HERE
+- A: Main application class name extraction:
+[Picture Here]()
+<br></br>
+
+- B: Main launcher activity class name extraction:
+[Picture Here]()
+<br></br>
+
+- C: Main launcher activity class name extraction from an `<activity-alias>`
+[Picture Here]()
+<br></br>
 
 </details>
 <br></br>
 
-07.
+#
+07. After you have extracted the name of a suitable Main Class from the manifest, you'll want to go ahead and open *PowerShell* if you're on Windows, or the *Terminal* if you're on Linux or macOS, and paste the appropriate command in order to quickly locate the correct *"*.Smali"* file we need to inject our hook into, make sure to replace `path/to/original` with the path to the original APK you are backdooring, and `Class-Name-Here.smali` with the application's main class name you extracted from the manifest.
+- Windows
+```powershell
+set-location "path/to/original"; gci -recurse -filter "Class-Name-Here.smali" -file | resolve-path -relative  
+```
+- Linux/macOS
+```bash
+cd path/to/original; find -name "Class-Name-Here.smali"
+```
 <br></br>
 
+#
 08.
 <br></br>
 
+#
 09.
 <br></br>
 
+#
 10.
+
+#
+11.
+<br></br>
