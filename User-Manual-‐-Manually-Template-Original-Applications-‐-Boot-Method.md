@@ -118,10 +118,10 @@ Picture here
 <br></br>
 
 #
-08. Head back into the decompiled application we're backdooring, and create a new *smali_classesX* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classesX* directories.
+08. Head back into the decompiled application we're backdooring, and create a new *smali_classesX* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classesX* directories appropriately.
 
 <details>
-  <summary>Creating `smali_classes(X)` Directories</summary>
+  <summary>Creating "smali_classes(X)" Directories Appropriately</summary>
 
 INFO HERE.
 <br></br>
