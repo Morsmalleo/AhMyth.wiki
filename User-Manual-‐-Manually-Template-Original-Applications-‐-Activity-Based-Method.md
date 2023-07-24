@@ -74,17 +74,30 @@ Picture here
 <details>
   <summary>ℹ️ Help</summary>
 
-INFO HERE
+If the manifest contains existing services, then insert the payload service below the last service in the manifest like so:
 <br></br>
 
 - Before
-Picture here
+Picture Here
 <br></br>
 
 - After
-Picture here
+Picture Here
 </details>
 <br></br>
+
+If the manifest does not contain any existing services, then insert the payload service just before the closing application tag in the manifest like so:
+<br></br>
+
+- Before
+Picture Here
+<br></br>
+
+- After
+Picture Here
+</details>
+<br></br>
+
 
 #
 05. Copy the payload *Receiver* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag, then save the file. Follow the dropdown *"Help"* example for further help.
@@ -102,11 +115,11 @@ INFO HERE
 <br></br>
 
 - Before
-Picture here
+Picture Here
 <br></br>
 
 - After
-Picture here
+Picture Here
 </details>
 <br></br>
 
