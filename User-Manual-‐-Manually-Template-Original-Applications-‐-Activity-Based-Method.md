@@ -182,7 +182,38 @@ invoke-static Lahmyth/mine/king/ahmyth/MainService;->start()V
 <br></br>
 
 #
-10. Close everything and recompile the Backdoored application using *apktool*.
+10. Head into the Decompiled APK folder of your AhMyth Payload and enter the `smali` directory.
+<br></br>
+
+#
+11. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders.
+<br></br>
+
+#
+12. Head back into the decompiled application we're backdooring, and create a new *smali_classesX* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classesX* directories appropriately.
+
+<details>
+  <summary>Creating "smali_classes(X)" Directories Appropriately</summary>
+
+INFO HERE.
+<br></br>
+
+- Before
+Picture here
+<br></br>
+
+- After
+Picture here
+
+</details>
+<br></br>
+
+#
+13. Paste the copied AhMyth payload folders into the newly created *smali_classesX* directory.
+<br></br>
+
+#
+14. Close everything and recompile the Backdoored application using *apktool*.
 ```
 apktool b original -o Ahmyth.apk
 ```
@@ -192,5 +223,5 @@ java -jar apktool.jar b original -o Ahmyth.apk
 <br></br>
 
 #
-11. Sign the Backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
+15. Sign the Backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
 <br></br>
