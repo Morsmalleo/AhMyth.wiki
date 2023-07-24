@@ -163,6 +163,7 @@ cd path/to/original; find -name "Class-Name-Here.smali"
 
 #
 10.
+<br></br>
 
 #
 11.
