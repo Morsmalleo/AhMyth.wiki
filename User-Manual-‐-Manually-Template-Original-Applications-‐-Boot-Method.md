@@ -151,4 +151,4 @@ java -jar apktool.jar b original -o Ahmyth.apk
 <br></br>
 
 #
-11. Sign the backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickFav/uber-apk-signer)
+11. Sign the backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
