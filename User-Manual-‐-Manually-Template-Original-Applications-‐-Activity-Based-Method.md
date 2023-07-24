@@ -113,13 +113,13 @@ Picture here
 #
 06. Locate the name of a suitable class for hook injection, you have three options when doing this, you can:
 
-- A: Search the `<application>` tag for the `android:name` attribute, this will contain the application's *Main Application Class* name as well as it's path, if the `android:name` attribute in the `<application>` tag contains `android.app.Application` as it's class name and path, then skip this option and move on to option *B*.
+- A. Search the `<application>` tag for the `android:name` attribute, this will contain the application's *Main Application Class* name as well as it's path, if the `android:name` attribute in the `<application>` tag contains `android.app.Application` as it's class name and path, then skip this option and move on to option *B*.
+<br></br>
+- B. If option *A* proves unsuitable, then you can search the `<activity>` tag that contains the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER` for the `android:name` attribute, this will contain the name of application's *Main Launcher Activity Class* as well as it's path, if the `android:name` attribute in the `<activity>` tag that contains the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER`, contains `android.app.Activity` as it's class name and path, then skip this option and move on to option *C*.
+<br></br>
+- C. If both options *A* and *B* prove unsuitable, then you can search the `<activity-alias>` tags for the `android:name` attribute, one of these will contain the application's *Main Launcher Activity Class* name.
 
-- B: If option *A* proves unsuitable, then you can search the `<activity>` tag that contains the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER` for the `android:name` attribute, this will contain the name of application's *Main Launcher Activity Class* as well as it's path, if the `android:name` attribute in the `<activity>` tag that contains the first instance of both `android.intent.action.MAIN` & `android.intent.category.LAUNCHER`, contains `android.app.Activity` as it's class name and path, then skip this option and move on to option *C*.
-
-- C: If both options *A* and *B* prove unsuitable, then you can search the `<activity-alias>` tags for the `android:name` attribute, one of these will contain the application's *Main Launcher Activity Class* name.
-
-- NOTE: Keep in mind that *Option C* may prove to be quite time consuming for some applications, specifically large ones like Social Media apps, because the main class name and path output you get from either one of the Options in *this* Step is further utilised in *Step 7* when we start locating the `*.smali` file the manifest class name and path we extracted points to, but unfortunately there is not much you can do about that, so if you end up on *Option C*, then continue to perform *Option C* with *Step 7* until you locate a physical *"*.smali"* file.
+NOTE: Keep in mind that *Option C* may prove to be quite time consuming for some applications, specifically large ones like Social Media apps, because the main class name and path output you get from either one of the Options in *this* Step is further utilised in *Step 7* when we start locating the `*.smali` file the manifest class name and path we extracted points to, but unfortunately there is not much you can do about that, so if you end up on *Option C*, then continue to perform *Option C* with *Step 7* until you locate a physical `*.smali` file.
 
 - Click the dropdown *"Help"* tab for further information and help.
 
@@ -127,15 +127,15 @@ Picture here
   <summary>ℹ️ Help</summary>
 
 - A: Main application class name extraction:
-[Picture Here]()
+- [Picture Here]()
 <br></br>
 
 - B: Main launcher activity class name extraction:
-[Picture Here]()
+- [Picture Here]()
 <br></br>
 
-- C: Main launcher activity class name extraction from an `<activity-alias>`
-[Picture Here]()
+- C: Main launcher activity class name extraction from an `<activity-alias>`:
+- [Picture Here]()
 <br></br>
 
 </details>
@@ -147,18 +147,34 @@ Picture here
 ```powershell
 set-location "path/to/original"; gci -recurse -filter "Class-Name-Here.smali" -file | resolve-path -relative  
 ```
-- Linux/macOS
+- Linux & macOS
 ```bash
 cd path/to/original; find -name "Class-Name-Here.smali"
 ```
 <br></br>
 
 #
-08.
+08. Once you have located the application's main class Smali file, we can proceed to open the file in text editor.
 <br></br>
 
 #
-09.
+09. Now we need to insert our Payload Hook so we can allow our payload to start once the original application starts, click the dropdown *ℹ️ Help* tab to see how, MAKE SURE YOU READ THIS PART, MANUAL BINDING WITH AHMYTH HAS CHANGED MASSIVELY SINCE RELEASE OF *v1.0-BETA.4*.
+
+<details>
+  <summary>Injecting the Payload Hook</summary>
+
+- 01. Locate the *1st* occurrence of the string `return-void`;
+- ['1st "return-void" located' Picture Here]()
+
+- 02. Copy the new *Static Payload Hook* below.
+```smali
+invoke-static Lahmyth/mine/king/ahmyth/MainService;->start()V
+```
+
+- 03. Inject the new *Static Payload Hook* just before the *1st* occurrence of the string `return-void`, then save the file.
+- ['Payload hook Inserted Before "return-void"' Picture Here]()
+
+</details>
 <br></br>
 
 #
