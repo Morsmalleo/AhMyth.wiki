@@ -74,26 +74,27 @@ Picture here
 <details>
   <summary>ℹ️ Help</summary>
 <br></br>
+
 If the manifest contains existing services, then insert the payload service below the last service in the manifest like so:
 <br></br>
 
 - Before
-Picture Here
+- [Picture Here]()
 <br></br>
 
 - After
-Picture Here
+- [Picture Here]()
 <br></br>
 
 If the manifest does not contain any existing services, then insert the payload service just before the closing application tag in the manifest like so:
 <br></br>
 
 - Before
-Picture Here
+- [Picture Here]()
 <br></br>
 
 - After
-Picture Here
+- [Picture Here]()
 </details>
 <br></br>
 
@@ -109,27 +110,27 @@ Picture Here
 <details>
   <summary>ℹ️ Help</summary>
 <br></br>
+
 If the manifest contains existing receivers, then insert the payload receiver below the last receiver in the manifest like so:
 <br></br>
 
 - Before
-Picture Here
+- [Picture Here]()
 <br></br>
 
 - After
-Picture Here
+- [Picture Here]()
 <br></br>
 
 If the manifest does not contain any existing receivers, then insert the payload receiver just before the closing application tag in the manifest like so:
 <br></br>
 
 - Before
-Picture Here
+- [Picture Here]()
 <br></br>
 
 - After
-Picture Here
-</details>
+- [Picture Here]()
 <br></br>
 
 #
