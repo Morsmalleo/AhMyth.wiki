@@ -132,6 +132,7 @@ If the manifest does not contain any existing receivers, then insert the payload
 - After
 - [Picture Here]()
 <br></br>
+</details>
 
 #
 06. Locate the name of a suitable class for hook injection, you have three options when doing this, you can:
