@@ -72,6 +72,7 @@ Picture here
 ```
 <details>
   <summary>ℹ️ Help</summary>
+<br></br>
 
 INFO HERE
 <br></br>
@@ -96,6 +97,7 @@ Picture here
 ```
 <details>
   <summary>ℹ️ Help</summary>
+<br></br>
 
 INFO HERE
 <br></br>
@@ -118,20 +120,36 @@ Picture here
 <br></br>
 
 #
-08. Head back into the decompiled application we're backdooring, and create a new *smali_classesX* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classesX* directories appropriately.
+08. Head back into the decompiled original application we're backdooring, and create a new *smali_classes(X)* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classes(X)* directories appropriately.
 
 <details>
   <summary>Creating "smali_classes(X)" Directories Appropriately</summary>
+<br></br>
 
-INFO HERE.
+Creating *smali_classes(X)* directories isn't as hard as it sounds.
+
+If the decompiled original application contains only one smali directory, then this directory will always be titled `"smali"`, in which case all we need to do is create a new `"smali_classes2"` directory and paste our copied AhMyth payload folders in the newly created `"smali_classes2"` directory
 <br></br>
 
 - Before
-Picture here
+- [Picture here]()
 <br></br>
 
 - After
-Picture here
+- [Picture here]()
+<br></br>
+
+If the decompiled original application contains multiple smali directories, then that means that we have a list of *smali_classes(X)* folders on our hands, you'll notice these directories are numbered as well. 
+
+So in order to create our new payload directory, all we need to do is following the numbering of the directories, which simply means that we create a *smali_classes(X)* folder based on the numbering of the last existing *smali_classes(X)* folder, so for example if this last existing *smali_classes(X)* folder is numbered as `smali_classes10`, then we simply create the directory `smali_classes11` and so on, the new directory's numbering should always be 1 more than the last existing *smali_classes(X)* folder.
+
+- Before
+- [Picture here]()
+<br></br>
+
+- After
+- [Picture here]()
+<br></br>
 
 </details>
 <br></br>
