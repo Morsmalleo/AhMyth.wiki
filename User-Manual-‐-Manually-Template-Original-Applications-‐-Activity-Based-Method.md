@@ -196,7 +196,7 @@ cd path/to/original; find -name "Class-Name-Here.smali"
 - 02. Copy the new *Static Payload Hook* below.
 <br></br>
 ```
-invoke-static Lahmyth/mine/king/ahmyth/MainService;->start()V
+invoke-static {}, Lahmyth/mine/king/AhMyth/MainService;->start()V
 ```
 <br></br>
 - 03. Inject the new *Static Payload Hook* just before the *1st* occurrence of the string `return-void`, then save the file.
