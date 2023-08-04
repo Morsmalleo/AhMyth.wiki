@@ -15,6 +15,7 @@
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Kali-Linux)
       - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Parrot-OS)
     - [Arch Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Arch-Linux)
+      - [BlackArch Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-BlackArch-Linux)
 
 ### Binary Setup
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Binary-Setup:-Windows)
@@ -26,3 +27,5 @@
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Kali-Linux)
       - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Parrot-OS)
     - [Arch Linux (Coming Soon)]()
+      - [BlackArch Linux (Coming Soon)]()
+
