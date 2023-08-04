@@ -19,4 +19,4 @@ If you cannot see your OS in the list below, please inform me by opening a blank
   - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Kali-Linux)
   - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Parrot-OS)
 - [Arch Linux](https://GitHub.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Arch-Linux)
-  - BlackArch Linux (Coming Soon)
+  - [BlackArch Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-BlackArch-Linux)
