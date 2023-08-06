@@ -210,7 +210,7 @@ invoke-static {}, Lahmyth/mine/king/AhMyth/MainService;->start()V
 <br></br>
 
 #
-11. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders.
+11. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders, these will be copied over later on.
 <br></br>
 
 #
@@ -253,7 +253,15 @@ So in order to create our new payload directory, all we need to do is following 
 <br></br>
 
 #
-14. Close everything and recompile the Backdoored application using *apktool*.
+14. Head back into the `smali` folder of your decompiled AhMyth Payload, and copy the `android` & `androidx` folders.
+<br></br>
+
+#
+15. Paste the copied `android` & `androidx` folders, into the `smali` folder of the Decompiled original application and replace files if prompted.
+<br></br>
+
+#
+16. Close everything and recompile the Backdoored application using *apktool*.
 ```
 apktool b original -o Ahmyth.apk
 ```
@@ -263,5 +271,5 @@ java -jar apktool.jar b original -o Ahmyth.apk
 <br></br>
 
 #
-15. Sign the Backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
+17. Sign the Backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
 <br></br>
