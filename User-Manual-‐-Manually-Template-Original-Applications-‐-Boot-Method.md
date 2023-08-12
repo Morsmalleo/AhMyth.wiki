@@ -96,13 +96,13 @@ If the manifest does not contain any existing services, then insert the payload 
 
 > Before
 
-<img width="960" alt="Service Injection - APPLICATION TAG - BEFORE" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/5096299f-f839-442b-b72f-46183009735a">
+
 
 <br></br>
 
 > After
 
-![Service Injection - Application Tag - AFTER png](https://github.com/Morsmalleo/AhMyth/assets/64344168/ca6406db-899b-42e7-892e-cf089aa25236)
+
 
 </details>
 
@@ -139,13 +139,13 @@ If the manifest does not contain any existing receivers, then insert the payload
 
 > Before
 
-<img width="960" alt="Receiver Injection - APPLICATION TAG - BEFORE" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/9855999e-5c4d-4049-a7e5-b9b45c1b03ef">
+
 
 <br></br>
 
 > After
 
-![Receiver Injection - Application Tag - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/13cf3efe-e6db-4e59-bc1c-33c76786ee27)
+
 
 </details>
 
