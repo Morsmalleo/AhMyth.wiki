@@ -68,7 +68,7 @@ java -jar apktool.jar d original.apk
 </details>
 
 #
-04. Copy the payload *Service* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag, then save the file. Follow the dropdown *"Help"* example for further help.
+04. Copy the payload *Service* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag (Highlighted in Blue), then save the file. Follow the dropdown *"Help"* example for further help.
 ```xml
 <service android:enabled="true" android:exported="false" android:name="ahmyth.mine.king.ahmyth.MainService"/>
 ```
@@ -107,7 +107,7 @@ If the manifest does not contain any existing services, then insert the payload 
 </details>
 
 #
-05. Copy the payload *Receiver* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag, then save the file. Follow the dropdown *"Help"* example for further help.
+05. Copy the payload *Receiver* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it both before the closing `</application>` tag (Highlighted in blue) but after the previously injected AhMyth Service (Highlighted in Green), then save the file. Follow the dropdown *"Help"* example for further help.
 ```xml
 <receiver android:enabled="true" android:exported="true" android:name="ahmyth.mine.king.ahmyth.MyReceiver">
     <intent-filter>
