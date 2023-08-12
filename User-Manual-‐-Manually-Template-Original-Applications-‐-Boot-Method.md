@@ -57,13 +57,14 @@ java -jar apktool.jar d original.apk
 
 > Before
 
-[Picture Here]()
+<img width="960" alt="Permissions Injection - BEFORE" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/86ae71ea-5c08-421b-9c1d-855002573f77">
 
 <br></br>
 
 > After
 
-![Permissions Injection - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/0321071e-6d4f-493e-96b1-33a904be3623)
+<img width="960" alt="Permissions Injection - AFTER" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/6a2db259-6cc7-4f95-acae-f250fa94823a">
+
 </details>
 
 #
@@ -95,7 +96,7 @@ If the manifest does not contain any existing services, then insert the payload 
 
 > Before
 
-- [Picture Here]()
+<img width="960" alt="Service Injection - APPLICATION TAG - BEFORE" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/5096299f-f839-442b-b72f-46183009735a">
 
 <br></br>
 
@@ -138,7 +139,7 @@ If the manifest does not contain any existing receivers, then insert the payload
 
 > Before
 
-- [Picture Here]()
+<img width="960" alt="Receiver Injection - APPLICATION TAG - BEFORE" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/9855999e-5c4d-4049-a7e5-b9b45c1b03ef">
 
 <br></br>
 
