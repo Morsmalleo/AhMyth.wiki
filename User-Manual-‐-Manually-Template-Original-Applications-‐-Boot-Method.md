@@ -153,7 +153,7 @@ If the manifest does not contain any existing receivers, then insert the payload
 06. Head into the Decompiled APK folder of your AhMyth Payload and enter the `smali` directory.
 
 #
-07. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders.
+07. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders, these will be copied over later on.
 
 #
 08. Head back into the decompiled original application we're backdooring, and create a new *smali_classes(X)* directory (where *"(X)"* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classes(X)* directories appropriately.
@@ -164,7 +164,7 @@ If the manifest does not contain any existing receivers, then insert the payload
 
 Creating *smali_classes(X)* directories isn't as hard as it sounds.
 
-If the decompiled original application contains only one smali directory, then this directory will always be titled `"smali"`, in which case all we need to do is create a new `"smali_classes2"` directory and paste our copied AhMyth payload folders in the newly created `"smali_classes2"` directory
+If the decompiled original application contains only one smali directory, then this directory will always be titled `"smali"`, in which case all we need to do is create a new `"smali_classes2"` directory and paste our copied AhMyth payload folders in the newly created `"smali_classes2"` directory.
 <br></br>
 
 > Before
