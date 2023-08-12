@@ -199,10 +199,10 @@ cd path/to/original; find -name "Class-Name-Here.smali"
 08. Once you have located the application's main class Smali file, we can proceed to open the file in text editor.
 
 #
-09. Now we need to insert our Payload Hook so we can allow our payload to start once the original application starts, click the dropdown *ℹ️ Help* tab to see how, MAKE SURE YOU READ THIS PART, MANUAL BINDING WITH AHMYTH HAS CHANGED MASSIVELY SINCE RELEASE OF *v1.0-BETA.4*.
+09. Now we need to insert our Payload Hook so we can allow our payload to start once the original application starts, click the dropdown *Help* tab to see how, MAKE SURE YOU READ THIS PART, MANUAL BINDING WITH AHMYTH HAS CHANGED MASSIVELY SINCE RELEASE OF *v1.0-BETA.4*.
 
 <details>
-<summary>Injecting the Payload Hook</summary>
+<summary>ℹ️ Help</summary>
 <br></br>
 
 - 01. Locate the *1st* occurrence of the string `return-void` (Highlighted in Blue);
