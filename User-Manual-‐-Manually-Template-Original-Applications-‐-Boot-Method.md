@@ -156,7 +156,7 @@ If the manifest does not contain any existing receivers, then insert the payload
 07. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders.
 
 #
-08. Head back into the decompiled original application we're backdooring, and create a new *smali_classes(X)* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classes(X)* directories appropriately.
+08. Head back into the decompiled original application we're backdooring, and create a new *smali_classes(X)* directory (where *"(X)"* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classes(X)* directories appropriately.
 
 <details>
   <summary>Creating "smali_classes(X)" Directories Appropriately</summary>
@@ -169,38 +169,45 @@ If the decompiled original application contains only one smali directory, then t
 
 > Before
 
-<img width="960" alt="smali_classesX - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/9563412e-6902-4e65-b8d5-44013cf80ba8">
+<img width="780" alt="before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/e40ede71-5cf5-48ef-9f8d-f1bad729be6a">
 
 <br></br>
 
 > After
 
-![smali_classesX - After png](https://github.com/Morsmalleo/AhMyth/assets/64344168/f2e9ed9c-c673-4a6f-9b65-6a36d66ad3e4)
+<img width="780" alt="after" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/47269eab-7a4a-44aa-93ec-5984477425a2"><br></br>
 
+<br></br>
 #
+<br></br>
+
 If the decompiled original application contains multiple smali directories, then that means that we have a list of *smali_classes(X)* folders on our hands, you'll notice these directories are numbered as well. 
 
-So in order to create our new payload directory, all we need to do is following the numbering of the directories, which simply means that we create a *smali_classes(X)* folder based on the numbering of the last existing *smali_classes(X)* folder. 
-
-So for example if this last existing *smali_classes(X)* folder is numbered as `smali_classes10`, then we simply create the directory `smali_classes11` and so on, the new directory's numbering should always be 1 more than the last existing *smali_classes(X)* folder.
+So in order to create our new payload directory, all we need to do is following the numbering of the directories, which simply means that we create a *smali_classes(X)* folder based on the numbering of the last existing *smali_classes(X)* folder, so for example if this last existing *smali_classes(X)* folder is numbered as `smali_classes10`, then we simply create the directory `smali_classes11` and so on, the new directory's numbering should always be 1 more than the last existing *smali_classes(X)* folder.
 
 > Before
 
-- [Picture here]()
-
+- [Insert Picture Here]()
 <br></br>
 
 > After
 
-- [Picture here]()
+- [Insert Picture Here]()
+<br></br>
 
 </details>
 
 #
-09. Paste the copied AhMyth payload folders into the newly created *smali_classesX* directory.
+09. Paste the copied AhMyth payload folders into the newly created *smali_classes(X)* directory.
 
 #
-10. Close everything, and recompile the backdoored application using *Apktool*.
+10. Head back into the `smali` folder of your decompiled AhMyth Payload, and copy the `android` & `androidx` folders.
+
+#
+11. Paste the copied `android` & `androidx` folders, into the `smali` folder of the Decompiled original application and replace files if prompted.
+
+#
+12. Close everything, and recompile the backdoored application using *Apktool*.
 ```
 apktool b original -o Ahmyth.apk
 ```
@@ -209,4 +216,10 @@ java -jar apktool.jar b original -o Ahmyth.apk
 ```
 
 #
-11. Sign the backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
+13. Sign the backdoored application using an APK signer. We recommend [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer) as it not only signs the payload, but also takes care of zipaligning the payload before signing it as well.
+```
+java -jar sign.jar -a path/to/Ahmyth.apk -o ~/path/to/output/folder
+```
+```
+java -jar sign.jar -a path/to/folder/containing/the/payload
+```
