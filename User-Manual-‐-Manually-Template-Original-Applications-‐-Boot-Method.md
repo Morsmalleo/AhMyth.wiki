@@ -12,11 +12,9 @@ apktool d original.apk
 ```
 java -jar apktool.jar d original.apk
 ```
-<br></br>
 
 #
 02. Enter the decompiled application folder and open the *AndroidManifest.xml* file in an editor such as *Visual Studio Code* or *Sublime*.
-<br></br>
 
 #
 03. Copy the payload permissions from the *"Payload Permissions"* dropdown tab below, and inject them with the applications existing permissions, then save the file. Follow the dropdown *"Help"* tab to view an example if you get stuck.
@@ -52,7 +50,7 @@ java -jar apktool.jar d original.apk
 <uses-permission android:name="android.permission.INSTALL_PACKAGE"/>
 ```
 </details>
-
+<br></br>
 <details>
   <summary>ℹ️ Help</summary>
 <br></br>
@@ -66,7 +64,6 @@ java -jar apktool.jar d original.apk
 
 ![Permissions Injection - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/0321071e-6d4f-493e-96b1-33a904be3623)
 </details>
-<br></br>
 
 #
 04. Copy the payload *Service* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag, then save the file. Follow the dropdown *"Help"* example for further help.
@@ -103,7 +100,6 @@ If the manifest does not contain any existing services, then insert the payload 
 ![Service Injection - Application Tag - AFTER png](https://github.com/Morsmalleo/AhMyth/assets/64344168/ca6406db-899b-42e7-892e-cf089aa25236)
 
 </details>
-<br></br>
 
 #
 05. Copy the payload *Receiver* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag, then save the file. Follow the dropdown *"Help"* example for further help.
@@ -148,11 +144,9 @@ If the manifest does not contain any existing receivers, then insert the payload
 
 #
 06. Head into the Decompiled APK folder of your AhMyth Payload and enter the `smali` directory.
-<br></br>
 
 #
 07. Copy the payload folders inside the `smali` directory, excluding the `android` and `androidx` folders.
-<br></br>
 
 #
 08. Head back into the decompiled original application we're backdooring, and create a new *smali_classes(X)* directory (where *X* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classes(X)* directories appropriately.
@@ -193,11 +187,9 @@ So for example if this last existing *smali_classes(X)* folder is numbered as `s
 <br></br>
 
 </details>
-<br></br>
 
 #
 09. Paste the copied AhMyth payload folders into the newly created *smali_classesX* directory.
-<br></br>
 
 #
 10. Close everything, and recompile the backdoored application using *Apktool*.
@@ -207,7 +199,6 @@ apktool b original -o Ahmyth.apk
 ```
 java -jar apktool.jar b original -o Ahmyth.apk
 ```
-<br></br>
 
 #
 11. Sign the backdoored application using an APK signer such as [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer)
