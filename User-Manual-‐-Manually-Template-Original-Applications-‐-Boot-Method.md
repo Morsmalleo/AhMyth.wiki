@@ -193,7 +193,6 @@ So in order to create our new payload directory, all we need to do is following 
 > After
 
 - [Insert Picture Here]()
-<br></br>
 
 </details>
 
