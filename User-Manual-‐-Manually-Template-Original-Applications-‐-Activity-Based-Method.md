@@ -146,8 +146,7 @@ If the manifest does not contain any existing receivers, then insert the payload
 <br></br>
 
 - Option C. If both *Options A and B* prove unsuitable, then you can search the activity aliases for the a hookable class. When doing this you'll want to locate an `<activity-alias>` tag, and then locate the `android:name` attribute within it, one of these will point to a physical file.
-
-NOTE: Keep in mind that *Option C* may prove to be quite time consuming for some applications, specifically large ones like Social Media apps, because the main class name and path output you get from either one of the Options in *this* Step is further utilised in *Step 7* when we start locating the `*.smali` file the manifest class name and path we extracted points to, but unfortunately there is not much you can do about that, so if you end up on *Option C*, then continue to perform *Option C* with *Step 7* until you locate a physical `*.smali` file.
+  - NOTE: Keep in mind that *Option C* may prove to be quite time consuming for some applications, specifically large ones like Social Media apps, because the main class name and path output you get from either one of the Options in *this* Step is further utilised in *Step 7* when we start locating the `*.smali` file the manifest class name and path we extracted points to, but unfortunately there is not much you can do about that, so if you end up on *Option C*, then continue to perform *Option C* with *Step 7* until you locate a physical `*.smali` file.
 
 - Click the dropdown *"Help"* tab for further information and help.
 
