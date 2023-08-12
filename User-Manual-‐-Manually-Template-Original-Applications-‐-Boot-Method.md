@@ -58,8 +58,9 @@ java -jar apktool.jar d original.apk
 > Before
 
 [Picture Here]()
+
 <br></br>
-#
+
 > After
 
 ![Permissions Injection - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/0321071e-6d4f-493e-96b1-33a904be3623)
@@ -80,11 +81,13 @@ If the manifest contains existing services, then insert the payload service belo
 > Before
 
 - [Picture Here]()
+
 <br></br>
 
 > After
 
 - [Picture Here]()
+
 <br></br>
 #
 If the manifest does not contain any existing services, then insert the payload service just before the closing application tag in the manifest like so:
@@ -93,6 +96,7 @@ If the manifest does not contain any existing services, then insert the payload 
 > Before
 
 - [Picture Here]()
+
 <br></br>
 
 > After
@@ -120,11 +124,13 @@ If the manifest contains existing receivers, then insert the payload receiver be
 > Before
 
 - [Picture Here]()
+
 <br></br>
 
 > After
 
 - [Picture Here]()
+
 <br></br>
 #
 If the manifest does not contain any existing receivers, then insert the payload receiver just before the closing application tag in the manifest like so:
@@ -133,13 +139,13 @@ If the manifest does not contain any existing receivers, then insert the payload
 > Before
 
 - [Picture Here]()
+
 <br></br>
 
 > After
 
 ![Receiver Injection - Application Tag - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/13cf3efe-e6db-4e59-bc1c-33c76786ee27)
 
-<br></br>
 </details>
 
 #
@@ -170,7 +176,6 @@ If the decompiled original application contains only one smali directory, then t
 
 ![smali_classesX - After png](https://github.com/Morsmalleo/AhMyth/assets/64344168/f2e9ed9c-c673-4a6f-9b65-6a36d66ad3e4)
 
-<br></br>
 #
 If the decompiled original application contains multiple smali directories, then that means that we have a list of *smali_classes(X)* folders on our hands, you'll notice these directories are numbered as well. 
 
@@ -178,13 +183,15 @@ So in order to create our new payload directory, all we need to do is following 
 
 So for example if this last existing *smali_classes(X)* folder is numbered as `smali_classes10`, then we simply create the directory `smali_classes11` and so on, the new directory's numbering should always be 1 more than the last existing *smali_classes(X)* folder.
 
-- Before
+> Before
+
 - [Picture here]()
+
 <br></br>
 
-- After
+> After
+
 - [Picture here]()
-<br></br>
 
 </details>
 
