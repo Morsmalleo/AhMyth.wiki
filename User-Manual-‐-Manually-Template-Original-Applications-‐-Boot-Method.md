@@ -55,13 +55,16 @@ java -jar apktool.jar d original.apk
 
 <details>
   <summary>ℹ️ Help</summary>
-
-- Original Manifest Before Injection
-Picture here
 <br></br>
 
-- Original Manifest After Injection
-Picture here
+> Before
+
+[Picture Here]()
+<br></br>
+#
+> After
+
+![Permissions Injection - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/0321071e-6d4f-493e-96b1-33a904be3623)
 </details>
 <br></br>
 
@@ -77,23 +80,28 @@ Picture here
 If the manifest contains existing services, then insert the payload service below the last service in the manifest like so:
 <br></br>
 
-- Before
+> Before
+
 - [Picture Here]()
 <br></br>
 
-- After
+> After
+
 - [Picture Here]()
 <br></br>
-
+#
 If the manifest does not contain any existing services, then insert the payload service just before the closing application tag in the manifest like so:
 <br></br>
 
-- Before
+> Before
+
 - [Picture Here]()
 <br></br>
 
-- After
-- [Picture Here]()
+> After
+
+![Service Injection - Application Tag - AFTER png](https://github.com/Morsmalleo/AhMyth/assets/64344168/ca6406db-899b-42e7-892e-cf089aa25236)
+
 </details>
 <br></br>
 
@@ -113,23 +121,28 @@ If the manifest does not contain any existing services, then insert the payload 
 If the manifest contains existing receivers, then insert the payload receiver below the last receiver in the manifest like so:
 <br></br>
 
-- Before
+> Before
+
 - [Picture Here]()
 <br></br>
 
-- After
+> After
+
 - [Picture Here]()
 <br></br>
-
+#
 If the manifest does not contain any existing receivers, then insert the payload receiver just before the closing application tag in the manifest like so:
 <br></br>
 
-- Before
+> Before
+
 - [Picture Here]()
 <br></br>
 
-- After
-- [Picture Here]()
+> After
+
+![Receiver Injection - Application Tag - AFTER](https://github.com/Morsmalleo/AhMyth/assets/64344168/13cf3efe-e6db-4e59-bc1c-33c76786ee27)
+
 <br></br>
 </details>
 
@@ -153,14 +166,18 @@ Creating *smali_classes(X)* directories isn't as hard as it sounds.
 If the decompiled original application contains only one smali directory, then this directory will always be titled `"smali"`, in which case all we need to do is create a new `"smali_classes2"` directory and paste our copied AhMyth payload folders in the newly created `"smali_classes2"` directory
 <br></br>
 
-- Before
-- [Picture here]()
+> Before
+
+<img width="960" alt="smali_classesX - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/9563412e-6902-4e65-b8d5-44013cf80ba8">
+
 <br></br>
 
-- After
-- [Picture here]()
-<br></br>
+> After
 
+![smali_classesX - After png](https://github.com/Morsmalleo/AhMyth/assets/64344168/f2e9ed9c-c673-4a6f-9b65-6a36d66ad3e4)
+
+<br></br>
+#
 If the decompiled original application contains multiple smali directories, then that means that we have a list of *smali_classes(X)* folders on our hands, you'll notice these directories are numbered as well. 
 
 So in order to create our new payload directory, all we need to do is following the numbering of the directories, which simply means that we create a *smali_classes(X)* folder based on the numbering of the last existing *smali_classes(X)* folder. 
