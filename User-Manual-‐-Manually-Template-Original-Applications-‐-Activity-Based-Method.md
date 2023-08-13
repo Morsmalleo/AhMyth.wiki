@@ -58,13 +58,13 @@ java -jar apktool.jar d original.apk
 
 > Before
 
-<img width="960" alt="Permissions Injection - BEFORE" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/86ae71ea-5c08-421b-9c1d-855002573f77">
+<img width="1280" alt="Permissions Injection - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/f13ca5fc-a1db-4a3e-83c3-3d27bffe0be5">
 
 <br></br>
 
 > After
 
-<img width="960" alt="Permissions Injection - AFTER" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/6a2db259-6cc7-4f95-acae-f250fa94823a">
+<img width="1280" alt="Permissions Injection - After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/a9337266-1755-4933-824a-9ca9ec2899e7">
 
 </details>
 
@@ -82,7 +82,7 @@ If the manifest contains existing services, then insert the payload service belo
 
 > Before
 
-- [Picture Here]()
+<img width="1280" alt="Service Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/40d39154-be49-4c1e-a4e4-b704a08a5895">
 
 <br></br>
 
@@ -97,13 +97,13 @@ If the manifest does not contain any existing services, then insert the payload 
 
 > Before
 
-<img width="960" alt="Service Injection - before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/6f2ae2f7-bdf2-46b4-8608-a7f38620d970">
+<img width="1280" alt="Service Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/40d39154-be49-4c1e-a4e4-b704a08a5895">
 
 <br></br>
 
 > After
 
-<img width="960" alt="Service Injection - after" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/ee04bce3-413d-40a7-bbe9-d12f38315215">
+<img width="1280" alt="Service Injection - Application Tag- After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/ebfae451-ec2b-4ebe-8840-0d981a6b8bd4">
 
 </details>
 
@@ -125,7 +125,7 @@ If the manifest contains existing receivers, then insert the payload receiver be
 
 > Before
 
-- [Picture Here]()
+<img width="1280" alt="Receiver Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/9320be66-43b0-46fe-9963-2d7390dc9bef">
 
 <br></br>
 
@@ -140,13 +140,13 @@ If the manifest does not contain any existing receivers, then insert the payload
 
 > Before
 
-<img width="960" alt="Receiver Injection - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/70c94c9d-4998-457e-b9ed-e7afbc3ea984">
+<img width="1280" alt="Receiver Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/ae4df413-cba9-4a45-902f-698e776c6b2b">
 
 <br></br>
 
 > After
 
-<img width="960" alt="Receiver Injection - After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/25603a09-4fc0-4729-afa5-f0c3d098947c">
+<img width="1280" alt="Receiver Injection - Application Tag - After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/0921d20d-2642-44e9-9c4b-5bab1d8e5a8b">
 
 </details>
 
@@ -208,21 +208,21 @@ cd path/to/original; find -name "Class-Name-Here.smali"
 - 01. Locate the *1st* occurrence of the string `return-void` (Highlighted in Blue);
 <br></br>
 
-<img width="408" alt="Hook Point" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/acf3d046-5fd1-40b3-923c-02e4caddc9bd">
+<img width="880" alt="Hook Point" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/251009d1-366a-4cf0-adfa-34fb79a62aa7">
 
 <br></br>
 
 - 02. Copy the new *Static Payload Hook* below.
 <br></br>
 ```
-invoke-static {}, Lahmyth/mine/king/AhMyth/MainService;->start()V
+invoke-static {}, Lahmyth/mine/king/ahmyth/MainService;->start()V
 ```
 <br></br>
 
 - 03. Inject the new *Static Payload Hook* (Highlighted in Red) just before the *1st* occurrence of the string `return-void` (Highlighted in Blue), then save the file.
 <br></br>
 
-<img width="384" alt="Hook Injection" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/b9e73548-2d19-48bd-a00e-9e19af09847f">
+<img width="880" alt="Hook Injection" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/40485b43-bcd2-4858-9820-52198c50d6a9">
 
 </details>
 
@@ -236,7 +236,7 @@ invoke-static {}, Lahmyth/mine/king/AhMyth/MainService;->start()V
 12. Head back into the decompiled original application we're backdooring, and create a new *smali_classes(X)* directory (where *"(X)"* refers to the directory's respective numbering), click to the dropdown tab below to see more information about creating *smali_classes(X)* directories appropriately.
 
 <details>
-  <summary>Creating "smali_classes(X)" Directories Appropriately</summary>
+  <summary>ℹ️ Creating "smali_classes(X)" Directories Appropriately</summary>
 <br></br>
 
 Creating *smali_classes(X)* directories isn't as hard as it sounds.
@@ -246,13 +246,13 @@ If the decompiled original application contains only one smali directory, then t
 
 > Before
 
-<img width="780" alt="before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/e40ede71-5cf5-48ef-9f8d-f1bad729be6a">
+<img width="1080" alt="before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/e40ede71-5cf5-48ef-9f8d-f1bad729be6a">
 
 <br></br>
 
 > After
 
-<img width="780" alt="after" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/47269eab-7a4a-44aa-93ec-5984477425a2">
+<img width="1080" alt="after" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/47269eab-7a4a-44aa-93ec-5984477425a2">
 
 <br></br>
 #
