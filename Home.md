@@ -48,7 +48,6 @@ When deployed on a target device this tool can be used to access personal inform
 
 # <div align="center">Supported Platforms</div>
 - Windows
-  - 7 (after Win v7 SP1)
   - 10
   - 11
 - Linux 
@@ -57,6 +56,8 @@ When deployed on a target device this tool can be used to access personal inform
       - Mint
     - Kali 
     - Parrot OS
+  - Arch Linux
+    - BlackArch Linux
 - macOS
   - Catalina
   - Big Sur
