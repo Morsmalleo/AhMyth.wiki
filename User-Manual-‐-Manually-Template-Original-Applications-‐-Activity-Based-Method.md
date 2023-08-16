@@ -18,7 +18,7 @@ java -jar apktool.jar d original.apk
 02. Enter the decompiled application folder and open the *AndroidManifest.xml* file in an editor such as *Visual Studio Code* or *Sublime*.
 
 #
-03. Copy the payload permissions from the *"Payload Permissions"* dropdown tab below, and inject them with the applications existing permissions, then save the file. Follow the dropdown *"Help"* tab to view an example if you get stuck.
+03. Copy the payload permissions from the *"Payload Permissions"* dropdown tab below, and inject them with the original application's existing permissions, then save the file. Follow the dropdown *"Help"* tab to view an example if you get stuck.
 <details>
   <summary>Payload Permissions</summary>
 
@@ -56,20 +56,20 @@ java -jar apktool.jar d original.apk
   <summary>ℹ️ Help</summary>
 <br></br>
 
-> Before
+> Original Manifest Before Payload Permissions Injection
 
 <img width="1280" alt="Permissions Injection - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/f13ca5fc-a1db-4a3e-83c3-3d27bffe0be5">
 
 <br></br>
 
-> After
-
+> Original Manifest After Payload Permissions Injection
+>> The Injected Payload Permissions are Highlighted in Red 🔴
 <img width="1280" alt="Permissions Injection - After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/a9337266-1755-4933-824a-9ca9ec2899e7">
 
 </details>
 
 #
-04. Copy the payload *Service* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag (Highlighted in Blue), then save the file. Follow the dropdown *"Help"* example for further help.
+04. Copy the payload *Service* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it before the closing `</application>` tag in the original application's manifest, then save the file. Follow the dropdown *"Help"* example for further help.
 ```xml
 <service android:enabled="true" android:exported="false" android:name="ahmyth.mine.king.ahmyth.MainService"/>
 ```
@@ -77,38 +77,40 @@ java -jar apktool.jar d original.apk
   <summary>ℹ️ Help</summary>
 <br></br>
 
-If the manifest contains existing services, then insert the payload service below the last service in the manifest like so:
+If the manifest contains existing services, then we're going to need to insert the payload service just after the original application's last existing service in the manifest like so:
 <br></br>
 
-> Before
+> Original Manifest With Existing Services, Before Payload Service Injection
 
 <img width="1280" alt="Service Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/40d39154-be49-4c1e-a4e4-b704a08a5895">
 
 <br></br>
 
-> After
+> Original Manifest With Existing Services, After Payload Injection
+>> The Injected Payload Service is highlighted in Red 🔴 while the application's last existing Service is highlighted in Blue 🔵
 
 - [Picture Here]()
 
 <br></br>
 #
-If the manifest does not contain any existing services, then insert the payload service just before the closing application tag in the manifest like so:
+If the manifest does not contain any existing services, then insert the payload service just before the closing `</application>` tag in the manifest like so:
 <br></br>
 
-> Before
+> Original Manifest Without Existing Services, Before Payload Service Injection
 
 <img width="1280" alt="Service Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/40d39154-be49-4c1e-a4e4-b704a08a5895">
 
 <br></br>
 
-> After
+> Original Manifest Without Existing Services, After Payload Service Injection
+>> The Injected Payload Service is Highlighted in Red 🔴 while the application's closing `</application>` tag is highlighted in Blue 🔵
 
 <img width="1280" alt="Service Injection - Application Tag- After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/ebfae451-ec2b-4ebe-8840-0d981a6b8bd4">
 
 </details>
 
 #
-05. Copy the payload *Receiver* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it both before the closing `</application>` tag (Highlighted in blue) but after the previously injected AhMyth Service (Highlighted in Green), then save the file. Follow the dropdown *"Help"* example for further help.
+05. Copy the payload *Receiver* below, and inject it with the applications existing services, if there are no existing services in the original application's manifest then inject it both before the closing `</application>` tag but after the previously injected payload receiver, then save the file. Follow the dropdown *"Help"* example for further help.
 ```xml
 <receiver android:enabled="true" android:exported="true" android:name="ahmyth.mine.king.ahmyth.MyReceiver">
     <intent-filter>
@@ -120,31 +122,33 @@ If the manifest does not contain any existing services, then insert the payload 
   <summary>ℹ️ Help</summary>
 <br></br>
 
-If the manifest contains existing receivers, then insert the payload receiver below the last receiver in the manifest like so:
+If the original application's manifest contains existing receivers, then insert the payload receiver just after the application's last existing receiver like so:
 <br></br>
 
-> Before
+> Original Manifest With Existing Receivers, Before Payload Receiver Injection
 
 <img width="1280" alt="Receiver Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/9320be66-43b0-46fe-9963-2d7390dc9bef">
 
 <br></br>
 
-> After
+> Original Manifest With Existing Receivers, After Payload Receiver Injection
+>> The Injected Payload Receiver is highlighted in Red 🔴 while the application's last existing receiver tag is highlighted in Blue 🔵 along with the previously injected payload Service which is highlighted in Green 🟢
 
 - [Picture Here]()
 
 <br></br>
 #
-If the manifest does not contain any existing receivers, then insert the payload receiver just before the closing application tag in the manifest like so:
+If the manifest does not contain any existing receivers, then insert the payload receiver just before the closing `</application>` tag in the manifest like so:
 <br></br>
 
-> Before
+> Original Manifest Without Existing Receivers, Before Payload Receiver Injection
 
 <img width="1280" alt="Receiver Injection - Application Tag - Before" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/ae4df413-cba9-4a45-902f-698e776c6b2b">
 
 <br></br>
 
-> After
+> Original Manifest Without Existing Receivers, After Payload Receiver Injection
+>> The Injected Payload Receiver is highlighted in Red 🔴 while the closing `</application>` tag is highlighted in Blue 🔵 along with the previously injected payload Service which is highlighted in Green 🟢
 
 <img width="1280" alt="Receiver Injection - Application Tag - After" src="https://github.com/Morsmalleo/AhMyth/assets/64344168/0921d20d-2642-44e9-9c4b-5bab1d8e5a8b">
 
