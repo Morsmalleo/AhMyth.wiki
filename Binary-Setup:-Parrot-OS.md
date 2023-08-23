@@ -37,6 +37,9 @@ sudo apt-get install ./AhMyth-Setup_ia32.deb
 ```zsh
 ahmyth
 ```
+```bash
+ahmyth --no-sandbox
+```
 
 <br>
 </br>
