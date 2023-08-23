@@ -316,7 +316,10 @@ So in order to create our new payload directory, all we need to do is following 
 15. Paste the copied `android` & `androidx` folders, into the `smali` folder of the Decompiled original application and replace files if prompted.
 
 #
-16. Close everything and recompile the Backdoored application using *apktool*.
+16. After copying and pasting the `android` and `androidx` folders over to the `smali` directory in the Decompiled original application, you'll want to then edit IP:PORT file titled `e.smali` which is located at `smali_classesX/ahmyth/mine/king/ahmyth` (where `smali_classesX` corresponds to the payload directory we created for storing AhMyth payload files previously) and apply your own IP address and Port number, once you've done this, save the file.
+
+#
+17. Close everything (make sure all modifications have been saved) and recompile the Backdoored application using *apktool*.
 ```
 apktool b original -o Ahmyth.apk
 ```
@@ -325,7 +328,7 @@ java -jar apktool.jar b original -o Ahmyth.apk
 ```
 
 #
-17. Sign the backdoored application using an APK signer. We recommend [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer) as it not only signs the payload, but also takes care of zipaligning the payload before signing it as well.
+18. Sign the backdoored application using an APK signer. We recommend [Uber APK Signer](https://GitHub.com/patrickfav/uber-apk-signer) as it not only signs the payload, but also takes care of zipaligning the payload before signing it as well.
 ```
 java -jar sign.jar -a path/to/Ahmyth.apk -o ~/path/to/output/folder
 ```
