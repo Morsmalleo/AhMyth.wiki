@@ -18,7 +18,7 @@ sudo apt-get install nodejs npm -y
 #
 - [Zipalign](https://developer.android.com/studio/command-line/zipalign)
 > Required for Signing
->> 32bit Linux Only, Do not install this for 64bit Linux
+>> 32bit Linux Only
 ```zsh
 sudo apt-get install zipalign -y
 ```
