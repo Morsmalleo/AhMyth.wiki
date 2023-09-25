@@ -1,26 +1,23 @@
+# <div align="center">Currently Under Maintenance</div>
+
 ## <div align="center"><ins>Table of Errors</ins></div>
 
 All fixes for these errors must be run from either the `Linux/Unix Terminal` or `Command Prompt/Powershell` over the `AhMyth/AhMyth-Server` directory!
 <!--ts-->
-
-   * [Errors & Fixes](#-errors--fixes)
-      * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
-      * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
-      * [libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed](#libva-error-usrlibx86_64-linux-gnudriihd_drv_videoso-init-failed)
-      * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
-      * [Broken AhMyth Interface](#broken-ahmyth-interface)
-      * [Decompiling Failed](#decompiling-failed)
-      * [Adding Source IP: PORT Failed](#adding-source-ipport-failed)
-      * [Cannot find the Launcher Activity in the Manifest](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
-      * [Unable to locate the Launcher Activity](#unable-to-locate-the-launcher-activity-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
-      * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
-      * [Building Failed](#building-failed)
-      * [Signing Failed](#signing-failed)
-
+ * [Running as root without --no-sandbox is not permitted](#running-as-root-without---no-sandbox-is-not-supported)
+ * [libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
+ * [libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed](#libva-error-usrlibx86_64-linux-gnudriihd_drv_videoso-init-failed)
+ * [sandbox_linux.cc(377) InitializeSandbox() called with multiple threads in process gpu-process](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
+ * [Broken AhMyth Interface](#broken-ahmyth-interface)
+ * [Decompiling Failed](#decompiling-failed)
+ * [Adding Source IP: PORT Failed](#adding-source-ipport-failed)
+ * [Cannot find the Launcher Activity in the Manifest](#cannot-find-the-launcher-activity-in-the-manifest-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
+ * [Unable to locate the Launcher Activity](#unable-to-locate-the-launcher-activity-please-use-the-on-boot-method-to-use-this-apk-as-a-template)
+ * [Reading Launcher Activity Failed](#reading-launcher-activity-failed)
+ * [Building Failed](#building-failed)
+ * [Signing Failed](#signing-failed)
 <!--te-->
-#
-
-# <div align="center"><ins> Errors & Fixes</ins></div>
+<br></br>
 
 ## <div align="center"><ins>Running as root without --no-sandbox is not supported</ins></div>
 
@@ -30,7 +27,6 @@ To run AhMyth as root out of the chrome sandbox, run the following command;
 ```bash
 npx electron ./app --no-sandbox start
 ```
-
 <br></br>
 
 ## <div align="center"><ins>libva error: vaGetDriverNameByIndex() failed with unknown libva error, driver_name = (null)</ins></div>
@@ -42,7 +38,6 @@ npm uninstall electron; npm uninstall -g electron; npm install -g electron@11.5.
 ```bash
 npm uninstall electron; npm uninstall -g electron; npm install -g electron@11.0.0
 ```
-
 <br></br>
 
 ## <div align="center"><ins>sandbox_linux.cc(377)] InitializeSandbox() called with multiple threads in process gpu-process</ins></div>
@@ -64,7 +59,6 @@ or you may choose to remove electron locally with;
 rm -rf AhMyth/AhMyth-Server/node_modules
 ```
 Removing either one will fix the problem, but it is recommended that you remove electron locally by removing the *node_modules* folder, instead of removing electron globally.
-
 <br></br>
 
 ## <div align="center"><ins>libva error: /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so init failed</ins></div>
@@ -85,7 +79,6 @@ A. You have the wrong electron version installed in which case you need to refer
 B. You have two electron installations trying to start AhMyth, in which case you need to refer to the [sandbox_linux.cc error fix](#sandbox_linuxcc377-initializesandbox-called-with-multiple-threads-in-process-gpu-process)
 
 C. You are running a more recent version of electron inside a Virtual Machine, in which case you'll need to refer to the [libva error: vaGetDriverNameByIndex error fix](#libva-error-vagetdrivernamebyindex-failed-with-unknown-libva-error-driver_name--null)
-
 <br></br>
 
 ## <div align="center"><ins>Decompiling Failed</ins></div>
@@ -95,7 +88,6 @@ This isn't a problem with AhMyth, it's a problem with [Apktool](https://GitHub.c
 Most of the time this happens when you are trying to decompile an APK that is obfuscated or protected, other times the problem is related to Apktool.
 
 The error log file generated by a failed Decompiling Process will determine why Decompiling fails, they are generated in the `AhMyth/Logs` folder, whatever the error with Decompiling is in the log file, just copy it and open an issue ticket about it.
-
 <br></br>
 
 ## <div align="center"><ins>Adding Source IP:PORT Failed</ins></div>
@@ -109,13 +101,11 @@ Remove AhMyth completely and reinstall it following the Binary Setup Instruction
 - For Linux based Systems, install the Application using *sudo* and launch the application normally, or install it using the root account and launch it as root.
 
 If the problem still persists then post and issue ticket containing the contents of the "*IP:PORT.log*" file which becomes generated at `AhMyth/Logs` after this error gets thrown.
-
 <br></br>
 
 ## <div align="center">Cannot Find the Launcher Activity in the Manifest, Please use the "On Boot" Method to use this APK as a Template</ins></div>
 
 Similar to the problem below, however this error happens when AhMyth tries to read the manifest of the original APK in order to find a Smali point to inject its hook, but unfortunately cannot find a Smali point to hook at all from reading the said manifest, therefore it doesn't bother searching for it, so when that happens that means that AhMyth *"Cannot find the launcher activity in the Manifest"* and you should *"Please use the On Boot method*" instead for a workaround.
-
 <br></br>
 
 ## <div align="center">Unable to locate the Launcher Activity, Please use the "On Boot" Method to use this APK as a Template</ins></div>
@@ -124,7 +114,6 @@ This happens because the Main Launcher Activity for the Original APK being bound
 directories indicating that it's a weirdly modified APK.
 
 There's nothing you can do about this other than use *The Boot* method until further research is conducted into APK's like this.
-
 <br></br>
 
 ## <div align="center"><ins>Reading Launcher Activity Failed</ins></div>
@@ -132,7 +121,6 @@ There's nothing you can do about this other than use *The Boot* method until fur
 This error arises when using the *On Launch* Binding method, this happens because the Main Launcher Activity is not being converted to readable UTF8 format indicating that the APK is highly obfuscated.
 
 There's nothing you can do about this other than use *The Boot* method until further research is conducted into APK's like this.
-
 <br></br>
 
 ## <div align="center"><ins>Modifying Launcher Activity Failed</ins></div>
@@ -140,7 +128,6 @@ There's nothing you can do about this other than use *The Boot* method until fur
 This error is quite a rare one as of AhMyth v1.0-beta.4, however if this error were to arise, it would be when using the *On Launch* Binding method because there is no point in the Launcher Activity with the string `return-void`, which is mostly never the case.
 
 If this error ever does arise, then please open an issue ticket about it immediately, otherwise there's nothing you can do about this other than use *The Boot* method for the time being.
-
 <br></br>
 
 ## <div align="center"><ins>Building Failed</ins></div>
@@ -159,7 +146,6 @@ java -jar path/to/AhMyth/AhMyth-Server/app/app/Factory/./apktool.jar empty-frame
 > If this is the case then you'll need to fix it yourself as this is problem that's not related to AhMyth but your OS.
 #
 4. AhMyth can't build the APK because Apktool is throwing an `Unsigned Short Value error` in which case you'll need to use another APK as a Template until further updates are implemented to fix this.
-
 <br></br>
 
 ## <div align="center"><ins>Signing Failed</ins></div>
