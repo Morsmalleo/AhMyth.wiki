@@ -93,4 +93,4 @@ npx electron ./app --no-sandbox start
 </br>
 
 ## <div align="center"><ins>Notes</ins></div>
-- This setup Guide was written for Arch Linux and other *Pacman* based distro's.
+- This setup Guide was written for Manjaro Linux and other Arch based distro's.
