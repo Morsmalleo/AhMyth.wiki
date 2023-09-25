@@ -16,7 +16,7 @@
       - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Parrot-OS)
     - [Arch Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Arch-Linux)
       - [BlackArch Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-BlackArch-Linux)
-
+      - [Manjaro Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Manjaro-Linux)
 ### Binary Setup
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Binary-Setup:-Windows)
 - [macOS (Coming Soon)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-macOS)
