@@ -1,4 +1,4 @@
-# Currently Under Maintenance 
+# <div align="center">Currently Under Maintenance</div>
 
 ## <div align="center"><ins>Table of Errors</ins></div>
 
