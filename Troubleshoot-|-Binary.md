@@ -80,7 +80,7 @@ sudo update-alternatives --set javac /usr/lib/jvm/java-11-openjdk-amd64/bin/java
 ```
 sudo update-alternatives --set javaws /usr/lib/jvm/java-11-openjdk-amd64/jre/bin/javaws
 ```
-  - Arch & Manjaro based Linux
+- Arch & Manjaro based Linux
 ```
 sudo pacman -Sy archLinux-java
 ```
@@ -103,7 +103,7 @@ brew install openjdk@11
 When this error arises this means that the `e.smali` file in the AhMyth Payload that handles connecting back to the Server based on the allocated IP address and Port, cannot be read, this is always due to running AhMyth without the correct permissions.
 
 - Windows
-  Install AhMyth as Administrator and launch it with Administrator Privileges 
+  - Install AhMyth as Administrator and launch it with Administrator Privileges 
 
 - Linux
   - Root Users
