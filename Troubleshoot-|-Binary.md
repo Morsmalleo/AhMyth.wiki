@@ -41,13 +41,11 @@ When you see this error arise, that means you've tried to initiate Building a St
 
 - Linux
   - Debian & Ubuntu Based Linux
-```
-sudo apt install openjdk-11-jdk* -y
-```
+  <pre><code>sudo apt install openjdk-11-jdk* -y</code></pre>
+
   - Arch & Manjaro based Linux
-```
-sudo pacman -Sy jdk11-openjdk 
-```
+  <pre><code>sudo pacman -Sy jdk11-openjdk</code></pre>
+
 - macOS
 ```
 brew install openjdk@11
@@ -65,28 +63,15 @@ As pointed out by this error with the yellow information text "`[¡] AhMyth Depe
 
 - Linux
   - Debian & Ubuntu based Linux
-```
-sudo apt install openjdk-11-jdk* -y
-```
-```
-sudo update-java-alternatives -s java-11.x.x.x-openjdk-amd64
-```
-```
-sudo update-alternatives --set java /usr/lib/jvm/java-11-openjdk-amd64/jre/bin/java
-```
-```
-sudo update-alternatives --set javac /usr/lib/jvm/java-11-openjdk-amd64/bin/javac
-```
-```
-sudo update-alternatives --set javaws /usr/lib/jvm/java-11-openjdk-amd64/jre/bin/javaws
-```
-- Arch & Manjaro based Linux
-```
-sudo pacman -Sy archLinux-java
-```
-```
-sudo archlinux-java set java-11-openjdk
-```
+  <pre><code>sudo apt install openjdk-11-jdk* -y</code></pre>
+  <pre><code>sudo update-java-alternatives -s java-11.x.x.x-openjdk-amd64</code></pre>
+   <pre><code>sudo update-alternatives --set java /usr/lib/jvm/java-11-openjdk-amd64/jre/bin/java</code></pre>
+   <pre><code>sudo update-alternatives --set javac /usr/lib/jvm/java-11-openjdk-amd64/bin/javac</code></pre>
+   <pre><code>sudo update-alternatives --set javaws /usr/lib/jvm/java-11-openjdk-amd64/jre/bin/javaws</code></pre>
+
+  - Arch & Manjaro based Linux
+  <pre><code>sudo pacman -Sy archLinux-java</code></pre>
+  <pre><code>sudo archlinux-java set java-11-openjdk</code></pre>
 
 - macOS
 ```
