@@ -30,4 +30,4 @@
 09. Paste the *Tunnel PORT Number* into the AhMyth *Server Port* box in the APK Builder Tab.
 10. Click the *Build/Bind* button and wait for the *Building* and *Signing* process to finish.
 11. Install the generated payload on to the victim android device
-12. THIS STEP IS IMPORTANT - Input port number `80` or `8080` (depending on which one you you chose to use) into the *Port* box in the main "Victims" Tab in AhMyth and click the Listen button.
+12. THIS STEP IS IMPORTANT - Input port number `80` or `8080` (depending on which one you chose to use) into the *Port* box in the main "Victims" Tab in AhMyth and click the Listen button.
