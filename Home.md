@@ -58,6 +58,7 @@ When deployed on a target device this tool can be used to access personal inform
     - Parrot OS
   - Arch Linux
     - BlackArch Linux
+    - Manjaro Linux
 - macOS
   - Catalina
   - Big Sur
