@@ -28,22 +28,21 @@ git clone https://GitHub.com/Morsmalleo/AhMyth
 ```
 #
 2. Open *"File Browser"* or use PowerShell/Command Prompt, and change directories to the `AhMyth/AhMyth-Server` directory.
-```bash
+- PowerShell
+```ps
 set-location path/to/AhMyth/AhMyth-Server
 ```
-```bash
+- Command Prompt
+```cmd
 cd path/to/AhMyth/AhMyth-Server
 ```
 #
-3. Double Click & Run the `autoinstall_win.bat` file to install *electron v11.5.0* or use PowerShell/Command Prompt to either run the batch installer, or install electron yourself.
-```bash
-./autoinstall_win.bat
-```
+3. Double Click & Run the `autoinstall_win.bat` file to install *electron v11.5.0* or use PowerShell or Command Prompt to install electron yourself.
 ```bash
 npm install electron@11.5.0
 ```
 #
-4. Double Click & Run the `start_win.bat` file to start AhMyth or launch it manually yourself AhMyth using `npm`.
+4. Double Click & Run the `start_win.bat` file if you're using the *File Browser* to start AhMyth, or launch AhMyth from the Command Line using `npm`.
 ```bash
 npm start
 ```
