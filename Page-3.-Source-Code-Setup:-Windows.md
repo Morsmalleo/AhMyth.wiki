@@ -37,8 +37,8 @@ set-location path/to/AhMyth/AhMyth-Server
 cd path/to/AhMyth/AhMyth-Server
 ```
 #
-3. Double Click & Run the `autoinstall_win.bat` file to install *electron v11.5.0* or use PowerShell or Command Prompt to install electron yourself.
-```bash
+3. Double Click & Run the `autoinstall_win.bat` file to install *electron v11.5.0* if you are using a file browser, or if you're using PowerShell or Command Prompt you can install electron yourself.
+```
 npm install electron@11.5.0
 ```
 #
