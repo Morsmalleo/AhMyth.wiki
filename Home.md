@@ -4,24 +4,60 @@
     <tr>
       <td>
         <picture>
-          <source media="(prefers-color-scheme: dark)"
-                  srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png">
-          <img alt="switches banner from light to dark"
-               src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png">
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png">
+          <img
+            alt="switches banner from light to dark"
+            src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png" width="550px">
         </picture>
       </td>
     </tr>
     <tr>
-      <td>Creator:</td>
+      <td>Creator: Ahmed Al "AhMyth" Hadjri</td>
     </tr>
     <tr>
-      <td>Maintainer:</td>
+      <td> Maintainer: Morsmalleo</td>
     </tr>
     <tr>
       <td>First Release: 1.0-beta.1</td>
     </tr>
     <tr>
       <td>Latest Release: 1.0-beta.5a</td>
+    </tr>
+    <tr>
+      <td>Server OS: Windows, Linux, macOS</td>
+    </tr>
+    <tr>
+      <td>Client/Payload OS: Android</td>
+    </tr>
+    <tr>
+      <td>
+        <strong>Language(s):</strong>
+        <ul>
+          <li>Server: JavaScript, HTML, CSS</li>
+          <li>Client: Java (and Smali for the compiled APK)</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>Framework(s):</strong>
+        <ul>
+          <li>Server: Electron (built on Node.js + Chromium)</li>
+          <li>Web UI: AngularJS</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>Library / Runtime:</strong>
+        <ul>
+          <li>Node.js (JavaScript runtime used by Electron)</li>
+          <li>AngularJS (front-end framework/library)</li>
+          <li>Socket.io (real-time bidirectional communication)</li>
+        </ul>
+      </td>
     </tr>
   </table>
 
