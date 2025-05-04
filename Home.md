@@ -111,43 +111,41 @@ When deployed on a target device this tool can be used to access personal inform
 
 # <div align="center">Features</div>
 <div align="center">
+
 <details>
   <summary>Explanation</summary>
-<br></br>
+  <br>
 
-<div align="left">
-
-- APK Payload Binder.
-> Capable of Backdooring original APK files (save for some exceptions) using some of the same methods used by Metasploit's `msfvenom -x` template option for APK Files.
-
-<br></br>
-
-- File Manager 
-> Allows the attacker to view contents in the target device including the firmware.
-
-<br></br>
-
-- Remote access to Mic and Camera.
-> Allows the option to remotely Snap Pictures without previews from the Victims Device Camera, and remotely record audio from the Victim device Microphone.
-
-<br></br>
-
-- Access to Call Logs.
-> Allows option to view a list of the victims Call Logs
-
-<br></br>
-
-- SMS access
-> Allows the attacker to read and send messages from the target device.
-
-<br></br>
-
-- Device GPS Location 
-> Enables the attacker to know the geographical location of the victim.
-
-</div>
-
+  <div align="center">
+    <table>
+      <tr>
+        <td><strong>APK Payload Binder</strong></td>
+        <td>Capable of backdooring original APK files (with some exceptions) using methods similar to Metasploit’s <code>msfvenom -x</code> template for APKs.</td>
+      </tr>
+      <tr>
+        <td><strong>File Manager</strong></td>
+        <td>View and browse the target device’s file system, including firmware.</td>
+      </tr>
+      <tr>
+        <td><strong>Remote Mic &amp; Camera Access</strong></td>
+        <td>Snap pictures without preview and record audio remotely from the victim’s device.</td>
+      </tr>
+      <tr>
+        <td><strong>Call Logs Access</strong></td>
+        <td>Retrieve and view the victim’s call history.</td>
+      </tr>
+      <tr>
+        <td><strong>SMS Access</strong></td>
+        <td>Read and send SMS messages from the target device.</td>
+      </tr>
+      <tr>
+        <td><strong>Device GPS Location</strong></td>
+        <td>Track the victim’s geographical location in real time.</td>
+      </tr>
+    </table>
+  </div>
 </details>
+
 </div>
 
 <br></br>
