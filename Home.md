@@ -26,17 +26,30 @@
       <td>Latest Release: 1.0-beta.5a</td>
     </tr>
     <tr>
-      <td>Server OS: Windows, Linux, macOS</td>
+      <td>
+        <strong>Server OS:</strong>
+        <ul>
+          <li>Windows 10 (64bit)</li>
+          <li>Linux (see "Supported Platforms" section for more info)</li>
+          <li>macOS (see "Supported Platforms" section for more info)</li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <td>Client/Payload OS: Android</td>
+      <td>
+        <strong>Client/Payload OS:</strong>
+        <ul>
+          <li>Android</li>
+          <li>Windows (Coming Soon)</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td>
         <strong>Language(s):</strong>
         <ul>
           <li>Server: JavaScript, HTML, CSS</li>
-          <li>Client: Java (and Smali for the compiled APK)</li>
+          <li>Client/Payload: Java</li>
         </ul>
       </td>
     </tr>
