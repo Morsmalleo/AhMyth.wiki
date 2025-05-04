@@ -14,11 +14,11 @@
       </td>
     </tr>
       <td> 
-        Creator: <a href "https://GitHub.com/AhMyth">Ahmed Al "AhMyth" Hadjri</a>
+        Creator: <a href="https://GitHub.com/AhMyth">Ahmed Al "AhMyth" Hadjri</a>
       </td>
     <tr>
       <td> 
-        Maintainer: <a href "https://GitHub.com/Morsmalleo">Morsmalleo</a>
+        Maintainer: <a href="https://GitHub.com/Morsmalleo">Morsmalleo</a>
       </td>
     </tr>
     <tr>
