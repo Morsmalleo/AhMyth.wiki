@@ -13,11 +13,13 @@
         </picture>
       </td>
     </tr>
+      <td> 
+        Creator: <a href "https://GitHub.com/AhMyth>Ahmed Al "AhMyth" Hadjri</a>
+      </td>
     <tr>
-      <td>Creator: Ahmed Al "AhMyth" Hadjri</td>
-    </tr>
-    <tr>
-      <td> Maintainer: Morsmalleo</td>
+      <td> 
+        Maintainer: <a href "https://GitHub.com/Morsmalleo>Morsmalleo</a>
+      </td>
     </tr>
     <tr>
       <td>First Release: 1.0-beta.1</td>
@@ -83,97 +85,91 @@ As a remote administration tool, AhMyth has two parts which enable it to effecti
 <br></br>
 
 # <div align="center">Ease of Use</div>
-<div align="center">
-  <details>
-    <summary>Explanation</summary>
-    <br></br>
 
 AhMyth was designed with a [GUI](https://en.m.wikipedia.org/wiki/Graphical_user_interface) interface which makes use of [HTML](https://en.m.wikipedia.org/wiki/HTML) & [CSS](https://en.m.wikipedia.org/wiki/CSS) to render its Tabs, as well as [JavaScript](https://en.m.wikipedia.org/wiki/JavaScript) to allow the user to control the GUI and its functions, making AhMyth one of the easiest RATs to use. 
-
-  </details>
-</div>
 
 <br></br>
 
 # <div align="center">How it Works?</div>
-<div align="center">
-  <details>
-    <summary>Explanation</summary>
-    <br></br>
+
 For this tool to be used to carry an attack, the client-side must be installed on the targeted Android device. Upon successful installation as well as launch by the victim, the attacker will be able to have a view of the victim's device from the tool's target menu. After this, the attacker simply selects a favorable port from which an attack can be launched and begins to listen on the targeted Android device.
 
 When deployed on a target device this tool can be used to access personal information such as the victim's passwords and call logs. The attacker can also gain access to the victim's browser cookies and know the web pages that have been visited using the device. Apart from allowing an attacker to view the victim's personal messages, AhMyth can also enable messages to be sent from the victim's Android device to another phone without the consent of the victim.
 
-  </details>
-</div>
-
 <br></br>
 
 # <div align="center">Features</div>
+
 <div align="center">
-
-<details>
-  <summary>Explanation</summary>
-  <br>
-
-  <div align="center">
-    <table>
-      <tr>
-        <td><strong>APK Payload Binder</strong></td>
-        <td>Capable of backdooring original APK files (with some exceptions) using methods similar to Metasploit’s <code>msfvenom -x</code> template for APKs.</td>
-      </tr>
-      <tr>
-        <td><strong>File Manager</strong></td>
-        <td>View and browse the target device’s file system, including firmware.</td>
-      </tr>
-      <tr>
-        <td><strong>Remote Mic &amp; Camera Access</strong></td>
-        <td>Snap pictures without preview and record audio remotely from the victim’s device.</td>
-      </tr>
-      <tr>
-        <td><strong>Call Logs Access</strong></td>
-        <td>Retrieve and view the victim’s call history.</td>
-      </tr>
-      <tr>
-        <td><strong>SMS Access</strong></td>
-        <td>Read and send SMS messages from the target device.</td>
-      </tr>
-      <tr>
-        <td><strong>Device GPS Location</strong></td>
-        <td>Track the victim’s geographical location in real time.</td>
-      </tr>
-    </table>
-  </div>
-</details>
-
+  <table>
+    <tr>
+      <td><strong>APK Payload Binder</strong></td>
+      <td>Capable of backdooring original APK files (with some exceptions) using methods similar to Metasploit’s <code>msfvenom -x</code> template for APKs.</td>
+    </tr>
+    <tr>
+      <td><strong>File Manager</strong></td>
+      <td>View and browse the target device’s file system, including firmware.</td>
+    </tr>
+    <tr>
+      <td><strong>Remote Mic &amp; Camera Access</strong></td>
+      <td>Snap pictures without preview and record audio remotely from the victim’s device.</td>
+    </tr>
+    <tr>
+      <td><strong>Call Logs Access</strong></td>
+      <td>Retrieve and view the victim’s call history.</td>
+    </tr>
+    <tr>
+      <td><strong>SMS Access</strong></td>
+      <td>Read and send SMS messages from the target device.</td>
+    </tr>
+    <tr>
+      <td><strong>Device GPS Location</strong></td>
+      <td>Track the victim’s geographical location in real time.</td>
+    </tr>
+  </table>
 </div>
 
 <br></br>
 
 # <div align="center">Supported Platforms</div>
+
 <div align="center">
-<details>
-  <summary>Platforms</summary>
+  <table>
+    <thead>
+      <tr>
+        <th><strong>OS</strong></th>
+        <th><strong>Version / Distribution</strong></th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Windows -->
+      <tr>
+        <td rowspan="2"><strong>Windows</strong></td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>11</td>
+      </tr>
+      <!-- Linux -->
+      <tr>
+        <td rowspan="8"><strong>Linux</strong></td>
+        <td>Debian</td>
+      </tr>
+      <tr><td>Ubuntu</td></tr>
+      <tr><td>Mint</td></tr>
+      <tr><td>Kali</td></tr>
+      <tr><td>Parrot OS</td></tr>
+      <tr><td>Arch Linux</td></tr>
+      <tr><td>BlackArch Linux</td></tr>
+      <tr><td>Manjaro Linux</td></tr>
+      <!-- macOS -->
+      <tr>
+        <td rowspan="3"><strong>macOS</strong></td>
+        <td>Catalina</td>
+      </tr>
+      <tr><td>Big Sur</td></tr>
+      <tr><td>Monterey</td></tr>
+    </tbody>
+  </table>
 
-<div align="left">
-
-- Windows
-  - 10
-  - 11
-- Linux 
-  - Debian
-    - Ubuntu
-      - Mint
-    - Kali 
-    - Parrot OS
-  - Arch Linux
-    - BlackArch Linux
-    - Manjaro Linux
-- macOS
-  - Catalina
-  - Big Sur
-  - Monterey
-</div>
-
-</details>
 </div>
