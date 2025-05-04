@@ -9,7 +9,7 @@
             srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png">
           <img
             alt="switches banner from light to dark"
-            src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png" width="550px">
+            src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png" width="600px">
         </picture>
       </td>
     </tr>
