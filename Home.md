@@ -6,10 +6,10 @@
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png">
+            srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png" width="650">
           <img
             alt="switches banner from light to dark"
-            src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png" width="600px">
+            src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png" width="650px">
         </picture>
       </td>
     </tr>
