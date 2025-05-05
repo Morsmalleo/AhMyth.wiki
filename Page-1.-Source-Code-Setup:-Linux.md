@@ -5,9 +5,7 @@
 <br>
 </br>
 
-Below is a list that ultimately point to Wiki Pages containing information on how to install AhMyth from Source for specific Linux distributions, some Linux setup pages are currently still being written.
-
-Please find & click the Distro that matches your own Linux distribution in order to view the correct setup instructions for AhMyth.
+Please find & click the Distro Name that matches your own Linux distribution in order to view the correct setup instructions for AhMyth. Note that some Setup pages for certain other Linux Distros are still being written.
 
 If you cannot see your Distro in the list below, please inform me by opening a blank non-template issue about it.
 #
