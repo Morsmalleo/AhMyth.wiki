@@ -5,7 +5,7 @@
 <br>
 </br>
 
-Please find & click the Distro Name that matches your own Linux distribution in order to view the correct setup instructions for AhMyth. Note that some Setup pages for certain other Linux Distros are still being written.
+Please find & click the Distro Name that matches your own Linux distribution in order to view the correct setup instructions for AhMyth. Take note that the setup pages for other certain Linux Distros are still being written.
 
 If you cannot see your Distro in the list below, please inform me by opening a blank non-template issue about it.
 #
