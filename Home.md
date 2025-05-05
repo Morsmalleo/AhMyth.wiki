@@ -1,82 +1,103 @@
-<div align="center">
 
-  <table>
-    <tr>
-      <td>
-        <picture>
-          <source
-            media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png" width="650">
-          <img
-            alt="switches banner from light to dark"
-            src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png" width="650px">
-        </picture>
-      </td>
-    </tr>
-      <td> 
-        Creator: <a href="https://GitHub.com/AhMyth">Ahmed Al "AhMyth" Hadjri</a>
-      </td>
-    <tr>
-      <td> 
-        Maintainer: <a href="https://GitHub.com/Morsmalleo">Morsmalleo</a>
-      </td>
-    </tr>
-    <tr>
-      <td>First Release: 1.0-beta.1</td>
-    </tr>
-    <tr>
-      <td>Latest Release: 1.0-beta.5a</td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Server OS:</strong>
-        <ul>
-          <li>Windows 10 (64bit)</li>
-          <li>Linux (see "Supported Platforms" section for more info)</li>
-          <li>macOS (see "Supported Platforms" section for more info)</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Client/Payload OS:</strong>
-        <ul>
-          <li>Android</li>
-          <li>Windows (Coming Soon)</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Language(s):</strong>
-        <ul>
-          <li>Server: JavaScript, HTML, CSS</li>
-          <li>Client/Payload: Java</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Framework(s):</strong>
-        <ul>
-          <li>Server: Electron (built on Node.js + Chromium)</li>
-          <li>Web UI: AngularJS</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <strong>Library / Runtime:</strong>
-        <ul>
-          <li>Node.js (JavaScript runtime used by Electron)</li>
-          <li>AngularJS (front-end framework/library)</li>
-          <li>Socket.io (real-time bidirectional communication)</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
+<table align="center">
+  <!-- Banner spans both columns -->
+  <tr>
+    <td colspan="2">
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-light-banner.png"
+          style="width:100%">
+        <img
+          alt="switches banner from light to dark"
+          src="https://raw.githubusercontent.com/Morsmalleo/AhMyth/master/.github/IMG/AhMyth-dark-banner.png"
+          style="width:100%"
+      </picture>
+    </td>
+  </tr>
 
-</div>
+  <!-- Creator -->
+  <tr>
+    <td><strong>Creator:</strong></td>
+    <td><a href="https://GitHub.com/AhMyth">Ahmed Al "AhMyth" Hadjri</a></td>
+  </tr>
+ 
+  <!-- Maintainer -->
+  <tr>
+    <td><strong>Maintainer:</strong></td>
+    <td><a href="https://GitHub.com/Morsmalleo">Morsmalleo</a></td>
+  </tr>
+
+  <!-- First Release -->
+  <tr>
+    <td><strong>First Release:</strong></td>
+    <td>1.0-beta.1</td>
+  </tr>
+
+  <!-- Latest Release -->
+  <tr>
+    <td><strong>Latest Release:</strong></td>
+    <td>1.0-beta.5a</td>
+  </tr>
+
+  <!-- Server OS -->
+  <tr>
+    <td><strong>Server OS:</strong></td>
+    <td>
+      <ul>
+        <li>Windows 10 (64bit)</li>
+        <li>Linux (see "Supported Platforms" section for more info)</li>
+        <li>macOS (see "Supported Platforms" section for more info)</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- Client/Payload OS -->
+  <tr>
+    <td><strong>Client/Payload OS:</strong></td>
+    <td>
+      <ul>
+        <li>Android</li>
+        <li>Windows (Coming Soon)</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- Languages -->
+  <tr>
+    <td><strong>Language(s):</strong></td>
+    <td>
+      <ul>
+        <li>Server: JavaScript, HTML, CSS</li>
+        <li>Client/Payload: Java</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- Frameworks -->
+  <tr>
+    <td><strong>Framework(s):</strong></td>
+    <td>
+      <ul>
+        <li>Server: Electron (built on Node.js + Chromium)</li>
+        <li>Web UI: AngularJS</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- Libraries / Runtimes -->
+  <tr>
+    <td><strong>Library / Runtime:</strong></td>
+    <td>
+      <ul>
+        <li>Node.js (JavaScript runtime used by Electron)</li>
+        <li>AngularJS (front-end framework/library)</li>
+        <li>Socket.io (real-time bidirectional communication)</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 
 AhMyth is a powerful open-source [Remote Administration Tool](https://www.checkpoint.com/cyber-hub/threat-prevention/what-is-remote-access-trojan/#:~:text=Remote%20access%20trojans%20(RATs)%20are,Report%20Demo%20Endpoint%20RAT%20Protection) that can be used to access informational data from an Android device. Through it, an attacker can access critical information such as the current geographical location of the device being attacked. In advanced use cases, it can be used to hack the victim’s microphone, launch recordings, get camera snapshots, and also read personal messages on the attacked device.
 
@@ -100,76 +121,71 @@ When deployed on a target device this tool can be used to access personal inform
 
 # <div align="center">Features</div>
 
-<div align="center">
-  <table>
-    <tr>
-      <td><strong>APK Payload Binder</strong></td>
-      <td>Capable of backdooring original APK files (with some exceptions) using methods similar to Metasploit’s <code>msfvenom -x</code> template for APKs.</td>
-    </tr>
-    <tr>
-      <td><strong>File Manager</strong></td>
-      <td>View and browse the target device’s file system, including firmware.</td>
-    </tr>
-    <tr>
-      <td><strong>Remote Mic &amp; Camera Access</strong></td>
-      <td>Snap pictures without preview and record audio remotely from the victim’s device.</td>
-    </tr>
-    <tr>
-      <td><strong>Call Logs Access</strong></td>
-      <td>Retrieve and view the victim’s call history.</td>
-    </tr>
-    <tr>
-      <td><strong>SMS Access</strong></td>
-      <td>Read and send SMS messages from the target device.</td>
-    </tr>
-    <tr>
-      <td><strong>Device GPS Location</strong></td>
-      <td>Track the victim’s geographical location in real time.</td>
-    </tr>
-  </table>
-</div>
+<table align="center">
+  <tr>
+    <td><strong>APK Payload Binder</strong></td>
+    <td>Capable of backdooring original APK files (with some exceptions) using methods similar to Metasploit’s <code>msfvenom -x</code> template for APKs.</td>
+  </tr>
+  <tr>
+    <td><strong>File Manager</strong></td>
+    <td>View and browse the target device’s file system, including firmware.</td>
+  </tr>
+  <tr>
+    <td><strong>Remote Mic &amp; Camera Access</strong></td>
+    <td>Snap pictures without preview and record audio remotely from the victim’s device.</td>
+  </tr>
+  <tr>
+    <td><strong>Call Logs Access</strong></td>
+    <td>Retrieve and view the victim’s call history.</td>
+  </tr>
+  <tr>
+    <td><strong>SMS Access</strong></td>
+    <td>Read and send SMS messages from the target device.</td>
+  </tr>
+  <tr>
+    <td><strong>Device GPS Location</strong></td>
+    <td>Track the victim’s geographical location in real time.</td>
+  </tr>
+</table>
 
 <br></br>
 
 # <div align="center">Supported Platforms</div>
 
-<div align="center">
-  <table>
-    <thead>
-      <tr>
-        <th><strong>OS</strong></th>
-        <th><strong>Version / Distribution</strong></th>
-      </tr>
-    </thead>
-    <tbody>
-      <!-- Windows -->
-      <tr>
-        <td rowspan="2"><strong>Windows</strong></td>
-        <td>10</td>
-      </tr>
-      <tr>
-        <td>11</td>
-      </tr>
-      <!-- Linux -->
-      <tr>
-        <td rowspan="8"><strong>Linux</strong></td>
-        <td>Debian</td>
-      </tr>
-      <tr><td>Ubuntu</td></tr>
-      <tr><td>Mint</td></tr>
-      <tr><td>Kali</td></tr>
-      <tr><td>Parrot OS</td></tr>
-      <tr><td>Arch Linux</td></tr>
-      <tr><td>BlackArch Linux</td></tr>
-      <tr><td>Manjaro Linux</td></tr>
-      <!-- macOS -->
-      <tr>
-        <td rowspan="3"><strong>macOS</strong></td>
-        <td>Catalina</td>
-      </tr>
-      <tr><td>Big Sur</td></tr>
-      <tr><td>Monterey</td></tr>
-    </tbody>
-  </table>
-
-</div>
+<table align="center">
+  <thead>
+    <tr>
+      <th><strong>OS</strong></th>
+      <th><strong>Version / Distribution</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Windows -->
+    <tr>
+      <td rowspan="2"><strong>Windows</strong></td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>11</td>
+    </tr>
+    <!-- Linux -->
+    <tr>
+      <td rowspan="8"><strong>Linux</strong></td>
+      <td>Debian</td>
+    </tr>
+    <tr><td>Ubuntu</td></tr>
+    <tr><td>Mint</td></tr>
+    <tr><td>Kali</td></tr>
+    <tr><td>Parrot OS</td></tr>
+    <tr><td>Arch Linux</td></tr>
+    <tr><td>BlackArch Linux</td></tr>
+    <tr><td>Manjaro Linux</td></tr>
+    <!-- macOS -->
+    <tr>
+      <td rowspan="3"><strong>macOS</strong></td>
+      <td>Catalina</td>
+    </tr>
+    <tr><td>Big Sur</td></tr>
+    <tr><td>Monterey</td></tr>
+  </tbody>
+</table>
