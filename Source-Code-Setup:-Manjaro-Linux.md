@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Manjaro-logo.jpeg">
+  <img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Manjaro-logo.jpeg">
 </p>
 
 ## <div align="center"><ins>Prerequisites</ins></div>
