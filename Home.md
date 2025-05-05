@@ -155,7 +155,7 @@ When deployed on a target device this tool can be used to access personal inform
 <table align="center">
   <thead>
     <tr>
-      <th><strong>OS</strong></th>
+      <th><strong>Supported Operating System/Platform</strong></th>
       <th><strong>Version / Distribution</strong></th>
     </tr>
   </thead>
