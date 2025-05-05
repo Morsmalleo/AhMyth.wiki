@@ -1,15 +1,13 @@
 <p align="center">
-  <img width="1280" height="560" src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-Binary-Logo.jpeg">
+  <img src="https://github.com/Morsmalleo/AhMyth/blob/master/.github/IMG/Linux-Binary-Logo.jpeg">
 </p>
 
 <br>
 </br>
 
-Below is a list containing information on how to install AhMyth using the Binary files for specific Linux distributions, some Linux setup pages are currently still being written.
+Please find & click the Distro Name that matches your own Linux distribution in order to view the correct setup instructions for AhMyth. Take note that the setup pages for other certain Linux Distros are still being written.
 
-Please find & click the OS that matches your own Linux distribution in order to view the correct setup instructions for AhMyth.
-
-If you cannot see your OS in the list below, please inform me by opening a blank non-template issue about it.
+If you cannot see your Distro in the list below, please inform me by opening a blank non-template issue about it.
 
 #
 - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-GNU-Linux)
