@@ -58,7 +58,7 @@ To use a legit APK as a Template for your next AhMyth payload, all you need to d
 
 - On Boot Method - This method requires the victim device to restart in order for the client to establish a connection to the server upon the infected APK being launched.
 
-- On Launch Method - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method.
+- On Activity Method - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method.
 
 6. Click the Green `🔨|Bind` Button.
 
