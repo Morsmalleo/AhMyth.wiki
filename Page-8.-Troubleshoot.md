@@ -7,9 +7,9 @@ The Troubleshoot pages are currently being updated to reflect on new updates mad
 The Troubleshoot Bulletins below contain Troubleshoot Sections for fixing errors that arise when running AhMyth using either the Source Code, or the Binary Files.
 
 <br></br>
-- [Troubleshoot - Source Code](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%7C-Source-Code)
+- [Source Code](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%E2%80%90-Source-Code)
+- [Binary](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%E2%80%90-Binary)
 
-- [Troubleshoot - Binary](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%7C-Binary)
 
 <br></br>
 ## <div align="center">NOTE</div>
