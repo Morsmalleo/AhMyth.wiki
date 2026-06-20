@@ -2,8 +2,8 @@
 - [Home](https://github.com/Morsmalleo/AhMyth/wiki)
 - [User Manual](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual)
 - [Troubleshoot](https://github.com/Morsmalleo/AhMyth/wiki/Page-8.-Troubleshoot)
-   - [Source Code](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%7C-Source-Code)
-   - [Binary](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%7C-Binary)
+   - [Source Code](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%E2%80%90-Source-Code)
+   - [Binary](https://github.com/Morsmalleo/AhMyth/wiki/Troubleshoot-%E2%80%90-Binary)
 - [Dissecting a Rat: Analysis of AhMyth](https://github.com/Morsmalleo/AhMyth/wiki/Page-9.-Dissecting-a-RAT-%E2%80%90-Analysis-of-AhMyth)
 
 ### Source Code Setup
