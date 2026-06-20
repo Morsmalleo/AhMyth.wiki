@@ -9,7 +9,7 @@
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-3.-Source-Code-Setup:-Windows)
 - [macOS](https://github.com/Morsmalleo/AhMyth/wiki/Page-2.-Source-Code-Setup:-macOS)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-1.-Source-Code-Setup:-Linux)
-   - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Debian-GNU-Linux)
+   - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup---Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Ubuntu-GNU-Linux)
          - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Linux-Mint)
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Source-Code-Setup:-Kali-Linux)
