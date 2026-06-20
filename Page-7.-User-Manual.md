@@ -6,7 +6,7 @@
       * [🪲 Template an Original APK](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual/#-template-an-original-apk)
    * [📶 Configuring Payloads With Tunneling Services](#-configuring-payloads-with-tunneling-services)
    * [👂 Listening](#-listening)
-   * [🔬 Victims Lab](#-victims-lab)
+   * [🔬 Laboratory](#-laboratory)
       * [📷 Camera Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual#-camera-manager)
       * [📂 File Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual#-file-manager)
       * [🎙️ Microphone Manager](https://github.com/Morsmalleo/AhMyth/wiki/Page-7.-User-Manual#%EF%B8%8F-microphone-manager)
@@ -56,9 +56,9 @@ To use a legit APK as a Template for your next AhMyth payload, all you need to d
 
 5. Select a Binding Method. 
 
-- On Boot Method - This method requires the victim device to restart in order for the client to establish a connection to the server upon the infected APK being launched.
+- On Boot Method - This method requires the remote device to restart in order for the client to establish a connection to the server upon the infected APK being launched.
 
-- On Activity Method - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the victim device using this method.
+- On Activity Method - This method establishes connection from the client to the server upon the infected APK being launched at any time after installation, No restart is required for the remote device using this method.
 
 6. Click the Green `🔨|Bind` Button.
 
@@ -83,8 +83,8 @@ AhMyth is very unique in the sense that it contains a MultiPort Listener which i
 Using the MultiPort Listener is very simple.
 
 1. Type the Port number that was used when you built the payload APK and Click `>_ Listen`.
-2. Wait for the infected APK to be launched/opened on the Victim Device.
-3. Once you are done with your victims, you can go ahead and click the `>_ Stop` button to disconnect 
+2. Wait for the infected APK to be launched/opened on the Remote Device.
+3. Once you are done with the all of the remote client's, you can go ahead and click the `>_ Stop` button to disconnect 
 the Server from all active clients/payloads on any specific port, make sure you type the port you want to drop client connections from beforehand.
 
 Standalone payloads will connect straight away, both on Boot and on Launch! 
@@ -93,14 +93,14 @@ Bound payloads however, will only connect based on the Binding method you chose.
 <br>
 </br>
 
-# <div align="center">🔬 VICTIMS LAB</div>
+# <div align="center">🔬 LABORATORY</div>
 ## <div align="center"><ins>📷 Camera Manager</ins></div>
 
-The Camera option in the *Victims Lab*, allows the user to snap photos using the Victim Devices camera without a Preview.
+The Camera option in the *Laboratory*, allows the user to snap photos using the Remote Devices camera without a Preview.
 
-It's simple, to snap photos from the Victim Device, just do the following;
+It's simple, to snap photos from the Remote Device, just do the following;
 
-1. Click the `Camera Tab` in the Victims Lab
+1. Click the `Camera Tab` in the Laboratory
 
 2. In the Top-middle of the `Camera Tab`, click the small drop menu to select the Camera you want to snap from.
 
@@ -120,9 +120,9 @@ Do take note that the payload APK must be in use (AKA open and running) for the 
 
 ## <div align="center"><ins>📂 File Manager</ins></div>
 
-1. Click the `File Browser` tab next to the `Camera` Tab in the Victims Lab, 
+1. Click the `File Browser` tab next to the `Camera` Tab in the Laboratory, 
 
-2. Start browsing the Victim Device's storage 
+2. Start browsing the Remote Device's storage 
 
 3. If you find a file you want to save then double click it, and click the red *Save* button.
 
@@ -133,7 +133,7 @@ Take note this feature is still beta, as it only grants access to `storage/emula
 
 ## <div align="center"><ins>🎙️ Microphone Manager</ins></div>
 
-To record from the Victim Device Microphone, just do the following
+To record from the Remote Device Microphone, just do the following
 
 1. Input the amount of seconds to record in the *Duration* box
 
@@ -146,9 +146,9 @@ To record from the Victim Device Microphone, just do the following
 
 ## <div align="center"><ins>📍 Geolocation Manager</ins></div>
 
-The Geolocation Manager will automatically display the current geographical whereabouts of the victim device while also displaying the Longitude and Latitude of the devices whereabouts in the black Log box.
+The Geolocation Manager will automatically display the current geographical whereabouts of the remote device while also displaying the Longitude and Latitude of the devices whereabouts in the black Log box.
 
-Take note that the Labs location feature only works when the Victim Device's GPS is turned on.
+Take note that the Labs location feature only works when the remote Device's GPS is turned on.
 
 If the Geolocation Manager fails to find the devices whereabouts, and you know for sure that devices GPS is active, then click the Black *Refresh Button*, if it still fails then open an Issue Ticket.
 
@@ -167,7 +167,7 @@ The SMS manager has 2 features;
 2. Input the Phone Number the message will be sent to, then click the *"Send"* button
 
 #### Reading Messages:
-1. Click the *"SMS List"* Tab within the SMS tab in the Victims Lab
+1. Click the *"SMS List"* Tab within the SMS tab in the Laboratory
 
 2. Click any of the messages you see to read them
 
@@ -180,7 +180,7 @@ The SMS manager has 2 features;
 
 The Contacts Manager is very simple, to use the contacts manager just do the following; 
 
-1. Click the *Contacts* Tab in the Victims Lab
+1. Click the *Contacts* Tab in the Laboratory
 
 2. Click the Red *Save* Button to save any number you see.
 
