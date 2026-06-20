@@ -10,10 +10,10 @@ Please find & click the Distro Name that matches your own Linux distribution in 
 If you cannot see your Distro in the list below, please inform me by opening a blank non-template issue about it.
 
 #
-- [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Debian-GNU-Linux)
-  - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Ubuntu-GNU-Linux)
-    - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Linux-Mint)
-  - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Kali-Linux)
-  - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Parrot-OS)
+- [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup-%E2%80%90-Debian-GNU-Linux)
+  - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup-%E2%80%90-Ubuntu-GNU-Linux)
+     - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup-%E2%80%90-Linux-Mint)
+  - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup-%E2%80%90-Kali-Linux)
+  - [Parrot OS](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup-%E2%80%90-Parrot-OS)
 - Arch (Coming Soon)
   - BlackArch (Coming Soon)
