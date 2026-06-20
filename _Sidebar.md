@@ -21,7 +21,7 @@
 - [Windows](https://github.com/Morsmalleo/AhMyth/wiki/Page-6.-Binary-Setup:-Windows)
 - [macOS (Coming Soon)](https://github.com/Morsmalleo/AhMyth/wiki/Page-5.-Binary-Setup:-macOS)
 - [Linux](https://github.com/Morsmalleo/AhMyth/wiki/Page-4.-Binary-Setup:-Linux)
-   - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup---Debian-GNU-Linux)
+   - [Debian](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup-%E2%80%90-Debian-GNU-Linux)
       - [Ubuntu](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Ubuntu-GNU-Linux)
          - [Linux Mint](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Linux-Mint)
       - [Kali Linux](https://github.com/Morsmalleo/AhMyth/wiki/Binary-Setup:-Kali-Linux)
